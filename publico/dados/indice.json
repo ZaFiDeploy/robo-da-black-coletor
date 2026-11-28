@@ -1,8 +1,8 @@
 {
- "geradoEm": "2026-11-28T14:56:14.901Z",
- "checadoEm": "28/11, 11:56",
- "total": 10696,
- "monitorados": 21066,
+ "geradoEm": "2026-11-28T23:23:00.025Z",
+ "checadoEm": "28/11, 20:23",
+ "total": 10840,
+ "monitorados": 21340,
  "lojasMonitoradas": [
   "Decathlon",
   "Polishop",
@@ -15,13 +15,13 @@
   "Americanas",
   "Carrefour"
  ],
- "checadas": 494,
+ "checadas": 495,
  "porClasse": {
-  "imperdivel": 25,
-  "otimo": 62,
-  "bom": 111,
-  "nao_checado": 10202,
-  "falso": 296
+  "imperdivel": 26,
+  "otimo": 59,
+  "bom": 112,
+  "nao_checado": 10345,
+  "falso": 298
  },
  "lojas": [
   "Decathlon",
@@ -45,8 +45,8 @@
   "MLB1430": {
    "nome": "Calçados, Roupas e Bolsas",
    "arquivo": "ofertas-MLB1430.json",
-   "n": 4945,
-   "checadas": 105,
+   "n": 5017,
+   "checadas": 106,
    "lojas": [
     "Decathlon",
     "Renner",
@@ -59,7 +59,7 @@
   "MLB1246": {
    "nome": "Beleza e Cuidado Pessoal",
    "arquivo": "ofertas-MLB1246.json",
-   "n": 345,
+   "n": 351,
    "checadas": 17,
    "lojas": [
     "Polishop",
@@ -72,7 +72,7 @@
   "outros": {
    "nome": "Outros",
    "arquivo": "ofertas-outros.json",
-   "n": 2210,
+   "n": 2263,
    "checadas": 49,
    "lojas": [
     "Ri Happy",
@@ -98,8 +98,8 @@
   "MLB5726": {
    "nome": "Eletrodomésticos",
    "arquivo": "ofertas-MLB5726.json",
-   "n": 81,
-   "checadas": 39,
+   "n": 83,
+   "checadas": 40,
    "lojas": [
     "Mercado Livre",
     "KaBuM!",
@@ -113,7 +113,7 @@
   "MLB1403": {
    "nome": "Alimentos e Bebidas",
    "arquivo": "ofertas-MLB1403.json",
-   "n": 57,
+   "n": 58,
    "checadas": 3,
    "lojas": [
     "Mercado Livre",
@@ -126,7 +126,7 @@
   "MLB1574": {
    "nome": "Casa, Móveis e Decoração",
    "arquivo": "ofertas-MLB1574.json",
-   "n": 297,
+   "n": 298,
    "checadas": 76,
    "lojas": [
     "Tok&Stok",
@@ -142,7 +142,7 @@
   "MLB1071": {
    "nome": "Pet Shop",
    "arquivo": "ofertas-MLB1071.json",
-   "n": 160,
+   "n": 162,
    "checadas": 57,
    "lojas": [
     "Cobasi",
@@ -192,8 +192,8 @@
   "MLB1648": {
    "nome": "Informática",
    "arquivo": "ofertas-MLB1648.json",
-   "n": 1275,
-   "checadas": 87,
+   "n": 1271,
+   "checadas": 86,
    "lojas": [
     "KaBuM!",
     "Mercado Livre",
@@ -204,7 +204,7 @@
   "MLB264586": {
    "nome": "Saúde",
    "arquivo": "ofertas-MLB264586.json",
-   "n": 147,
+   "n": 148,
    "checadas": 5,
    "lojas": [
     "Americanas",
@@ -254,7 +254,7 @@
   "MLB3937": {
    "nome": "Joias e Relógios",
    "arquivo": "ofertas-MLB3937.json",
-   "n": 489,
+   "n": 499,
    "checadas": 0,
    "lojas": [
     "Decathlon",
