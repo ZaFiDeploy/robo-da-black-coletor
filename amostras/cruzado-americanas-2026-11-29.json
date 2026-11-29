@@ -382,5 +382,77 @@
    "disponivel": true,
    "coletadoEm": "2026-11-29T14:56:24.236Z"
   }
+ },
+ {
+  "url": "https://www.rihappy.com.br/brinquedo-educativo-laptop-fisher-price-33cm-azul/p",
+  "loja": "Ri Happy",
+  "titulo": "Brinquedo Educativo - Laptop - Fisher-Price - 33Cm - Azul",
+  "preco": 167.99,
+  "de": 259.99,
+  "ean": "0194735059744",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Laptop Infantil Educativo Fisher-Price Aprender e Brincar com Som e Luz Colorido",
+   "ean": "0194735059744",
+   "marca": "Fisher Price",
+   "modelo": "235186400",
+   "preco": 204.99,
+   "de": 233.99,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/laptop-infantil-aprender-e-brincar-emite-som-8377043/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37465163/image-f3314dbab6a347339826c8385a75e33e.jpg?v=639135903858530000",
+   "disponivel": true,
+   "coletadoEm": "2026-11-29T23:46:31.698Z"
+  }
+ },
+ {
+  "url": "https://www.rihappy.com.br/figura-disney-pixar-toy-story-woody-alto-falante-mattel/p",
+  "loja": "Ri Happy",
+  "titulo": "Figura - Disney - Pixar - Toy Story - Woody - Alto Falante - Mattel",
+  "preco": 193.99,
+  "de": 299.99,
+  "ean": "0194735387113",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Boneco de Ação Infantil Woody Toy Story 5 Mattel com Som e Articulado 18cm",
+   "ean": "0194735387113",
+   "marca": "Mattel",
+   "modelo": "241253400",
+   "preco": 219.99,
+   "de": 269.99,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/boneco-toy-story-5-woody-18cm-8387976/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37553611/image-fb3cc5825ccc4ba9bd300b1b8fa533e8.jpg?v=639178368882630000",
+   "disponivel": true,
+   "coletadoEm": "2026-11-29T23:46:33.412Z"
+  }
+ },
+ {
+  "url": "https://www.rihappy.com.br/figura-disney-pixar-toy-story-buzz-lightyear-altofalante-mattel/p",
+  "loja": "Ri Happy",
+  "titulo": "Figura - Disney - Pixar - Toy Story - Buzz Lightyear - Alto-Falante - Mattel",
+  "preco": 193.99,
+  "de": 299.99,
+  "ean": "0194735386956",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Boneco de Ação Infantil Buzz Lightyear Toy Story 5 Mattel com Som 18cm",
+   "ean": "0194735386956",
+   "marca": "Mattel",
+   "modelo": "241253500",
+   "preco": 174.99,
+   "de": 269.99,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/boneco-toy-story-5-buzz-lightyear-8387980/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37553636/image-5d43c52285a247a18922e2fe7408faf7.jpg?v=639178368925800000",
+   "disponivel": true,
+   "coletadoEm": "2026-11-29T23:46:35.136Z"
+  }
  }
 ]
