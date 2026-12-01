@@ -1,8 +1,8 @@
 {
- "geradoEm": "2026-11-30T17:50:41.342Z",
- "checadoEm": "30/11, 14:50",
- "total": 11526,
- "monitorados": 22723,
+ "geradoEm": "2026-12-01T08:21:55.493Z",
+ "checadoEm": "01/12, 05:21",
+ "total": 11610,
+ "monitorados": 22991,
  "lojasMonitoradas": [
   "Renner",
   "Decathlon",
@@ -15,13 +15,13 @@
   "Americanas",
   "Carrefour"
  ],
- "checadas": 507,
+ "checadas": 485,
  "porClasse": {
-  "imperdivel": 29,
-  "otimo": 53,
-  "bom": 77,
-  "nao_checado": 11019,
-  "falso": 348
+  "imperdivel": 31,
+  "otimo": 52,
+  "bom": 69,
+  "nao_checado": 11125,
+  "falso": 333
  },
  "lojas": [
   "Renner",
@@ -45,8 +45,8 @@
   "outros": {
    "nome": "Outros",
    "arquivo": "ofertas-outros.json",
-   "n": 2433,
-   "checadas": 58,
+   "n": 2467,
+   "checadas": 52,
    "lojas": [
     "Renner",
     "Ri Happy",
@@ -59,7 +59,7 @@
   "MLB1430": {
    "nome": "Calçados, Roupas e Bolsas",
    "arquivo": "ofertas-MLB1430.json",
-   "n": 5403,
+   "n": 5457,
    "checadas": 105,
    "lojas": [
     "Decathlon",
@@ -73,7 +73,7 @@
   "MLB1246": {
    "nome": "Beleza e Cuidado Pessoal",
    "arquivo": "ofertas-MLB1246.json",
-   "n": 368,
+   "n": 370,
    "checadas": 16,
    "lojas": [
     "Polishop",
@@ -86,8 +86,8 @@
   "MLB1132": {
    "nome": "Brinquedos e Hobbies",
    "arquivo": "ofertas-MLB1132.json",
-   "n": 134,
-   "checadas": 30,
+   "n": 133,
+   "checadas": 31,
    "lojas": [
     "Ri Happy",
     "Americanas",
@@ -98,8 +98,8 @@
   "MLB5726": {
    "nome": "Eletrodomésticos",
    "arquivo": "ofertas-MLB5726.json",
-   "n": 82,
-   "checadas": 35,
+   "n": 80,
+   "checadas": 33,
    "lojas": [
     "Mercado Livre",
     "KaBuM!",
@@ -126,23 +126,23 @@
   "MLB1071": {
    "nome": "Pet Shop",
    "arquivo": "ofertas-MLB1071.json",
-   "n": 168,
-   "checadas": 58,
+   "n": 162,
+   "checadas": 52,
    "lojas": [
+    "Ri Happy",
     "Cobasi",
     "Americanas",
     "Decathlon",
     "Renner",
     "Mercado Livre",
-    "Polishop",
-    "Ri Happy"
+    "Polishop"
    ]
   },
   "MLB1574": {
    "nome": "Casa, Móveis e Decoração",
    "arquivo": "ofertas-MLB1574.json",
-   "n": 322,
-   "checadas": 76,
+   "n": 321,
+   "checadas": 74,
    "lojas": [
     "Tok&Stok",
     "Mercado Livre",
@@ -157,7 +157,7 @@
   "MLB1276": {
    "nome": "Esportes e Fitness",
    "arquivo": "ofertas-MLB1276.json",
-   "n": 109,
+   "n": 108,
    "checadas": 2,
    "lojas": [
     "Americanas",
@@ -170,7 +170,7 @@
   "MLB5672": {
    "nome": "Acessórios para Veículos",
    "arquivo": "ofertas-MLB5672.json",
-   "n": 55,
+   "n": 53,
    "checadas": 6,
    "lojas": [
     "Mercado Livre",
@@ -193,25 +193,13 @@
   "MLB1144": {
    "nome": "Games",
    "arquivo": "ofertas-MLB1144.json",
-   "n": 68,
-   "checadas": 9,
+   "n": 66,
+   "checadas": 8,
    "lojas": [
     "KaBuM!",
     "Renner",
     "Ri Happy",
     "Mercado Livre"
-   ]
-  },
-  "MLB1648": {
-   "nome": "Informática",
-   "arquivo": "ofertas-MLB1648.json",
-   "n": 1276,
-   "checadas": 91,
-   "lojas": [
-    "KaBuM!",
-    "Mercado Livre",
-    "Americanas",
-    "Renner"
    ]
   },
   "MLB264586": {
@@ -229,10 +217,22 @@
     "Renner"
    ]
   },
+  "MLB1648": {
+   "nome": "Informática",
+   "arquivo": "ofertas-MLB1648.json",
+   "n": 1268,
+   "checadas": 85,
+   "lojas": [
+    "KaBuM!",
+    "Mercado Livre",
+    "Americanas",
+    "Renner"
+   ]
+  },
   "MLB1051": {
    "nome": "Celulares e Telefones",
    "arquivo": "ofertas-MLB1051.json",
-   "n": 30,
+   "n": 29,
    "checadas": 2,
    "lojas": [
     "Mercado Livre",
@@ -242,7 +242,7 @@
   "MLB1500": {
    "nome": "Construção",
    "arquivo": "ofertas-MLB1500.json",
-   "n": 94,
+   "n": 97,
    "checadas": 4,
    "lojas": [
     "KaBuM!",
@@ -267,7 +267,7 @@
   "MLB3937": {
    "nome": "Joias e Relógios",
    "arquivo": "ofertas-MLB3937.json",
-   "n": 539,
+   "n": 553,
    "checadas": 0,
    "lojas": [
     "Decathlon",
@@ -278,7 +278,7 @@
   "MLB1368": {
    "nome": "Arte, Papelaria e Armarinho",
    "arquivo": "ofertas-MLB1368.json",
-   "n": 46,
+   "n": 47,
    "checadas": 0,
    "lojas": [
     "Renner",
