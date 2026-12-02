@@ -2,162 +2,6 @@
  {
   "fonte": "sitemap-kabum",
   "loja": "KaBuM!",
-  "titulo": "Ventoinha Corsair QL Series, 120mm, RGB, Preto - CO-9050097",
-  "ean": null,
-  "marca": "Corsair",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 105.99,
-  "de": 164.44,
-  "url": "https://www.kabum.com.br/produto/108137/ventoinha-corsair-ql-series-120mm-rgb-preto-co-9050097",
-  "img": "https://images.kabum.com.br/produtos/fotos/108137/cooler-fan-corsair-qlseries-rgb-120mm-co-9050097-ww_1575571903_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:09.290Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Cooler FAN XPG, 120mm - VENTO120-BKCWW",
-  "ean": null,
-  "marca": "XPG",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 19.99,
-  "de": null,
-  "url": "https://www.kabum.com.br/produto/121365/cooler-fan-xpg-120mm-vento120-bkcww",
-  "img": "https://images.kabum.com.br/produtos/fotos/121365/cooler-fan-xpg-120mm-vento120-bkcww_1598974159_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:11.084Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Noctua NF-A12x15 PWM, 120mm, Preto - CH.BK.S",
-  "ean": null,
-  "marca": "Noctua",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 213.99,
-  "de": 270.47,
-  "url": "https://www.kabum.com.br/produto/135787/ventoinha-noctua-nf-a12x15-pwm-120mm-preto-ch-bk-s",
-  "img": "https://images.kabum.com.br/produtos/fotos/135787/cooler-fan-noctua-nf-a12x15-pwm-120mm-para-pc-preto-ch-bk-s_1610460917_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:12.830Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Noctua Redux Edition, 120mm, Cinza - NF-S12B redux-1200 PWM",
-  "ean": null,
-  "marca": "Noctua",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 149.9,
-  "de": null,
-  "url": "https://www.kabum.com.br/produto/135814/ventoinha-noctua-redux-edition-120mm-cinza-nf-s12b-redux-1200-pwm",
-  "img": "https://images.kabum.com.br/produtos/fotos/135814/cooler-fan-noctua-redux-edition-120mm-para-pc-cinza-nf-s12b-redux-1200-pwm_1610541850_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:14.493Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Noctua Redux-1300, 120mm, Cinza - NF-P12 redux-1300",
-  "ean": null,
-  "marca": "Noctua",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 136.99,
-  "de": null,
-  "url": "https://www.kabum.com.br/produto/313442/ventoinha-noctua-redux-1300-120mm-cinza-nf-p12-redux-1300",
-  "img": "https://images.kabum.com.br/produtos/fotos/313442/cooler-fan-noctua-redux-1300-120mm-cinza-nf-p12-redux-1300_1646944724_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:16.245Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Noctua, 120mm, Preto - NF-A12x25PWM CH.BK.S",
-  "ean": null,
-  "marca": "Noctua",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 349.99,
-  "de": null,
-  "url": "https://www.kabum.com.br/produto/313504/ventoinha-noctua-120mm-preto-nf-a12x25pwm-ch-bk-s",
-  "img": "https://images.kabum.com.br/produtos/fotos/313504/cooler-fan-noctua-120mm-preto-nf-a12x25pwm-ch-bk-s_1647008590_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:18.053Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
   "titulo": "Ventoinha C3Tech Storm, 80mm, LED, Preto - F7-50BK",
   "ean": null,
   "marca": "C3TECH",
@@ -184,6 +28,188 @@
  {
   "fonte": "sitemap-kabum",
   "loja": "KaBuM!",
+  "titulo": "Ventoinha Corsair QL Series, 120mm, RGB, Preto - CO-9050097",
+  "ean": null,
+  "marca": "Corsair",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 105.99,
+  "de": 164.44,
+  "url": "https://www.kabum.com.br/produto/108137/ventoinha-corsair-ql-series-120mm-rgb-preto-co-9050097",
+  "img": "https://images.kabum.com.br/produtos/fotos/108137/cooler-fan-corsair-qlseries-rgb-120mm-co-9050097-ww_1575571903_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-02T00:15:29.506Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Cooler FAN XPG, 120mm - VENTO120-BKCWW",
+  "ean": null,
+  "marca": "XPG",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 19.99,
+  "de": null,
+  "url": "https://www.kabum.com.br/produto/121365/cooler-fan-xpg-120mm-vento120-bkcww",
+  "img": "https://images.kabum.com.br/produtos/fotos/121365/cooler-fan-xpg-120mm-vento120-bkcww_1598974159_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-02T00:15:31.139Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Noctua NF-A12x15 PWM, 120mm, Preto - CH.BK.S",
+  "ean": null,
+  "marca": "Noctua",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 213.99,
+  "de": 270.47,
+  "url": "https://www.kabum.com.br/produto/135787/ventoinha-noctua-nf-a12x15-pwm-120mm-preto-ch-bk-s",
+  "img": "https://images.kabum.com.br/produtos/fotos/135787/cooler-fan-noctua-nf-a12x15-pwm-120mm-para-pc-preto-ch-bk-s_1610460917_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-02T00:15:32.800Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Noctua Redux Edition, 120mm, Cinza - NF-S12B redux-1200 PWM",
+  "ean": null,
+  "marca": "Noctua",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 149.9,
+  "de": null,
+  "url": "https://www.kabum.com.br/produto/135814/ventoinha-noctua-redux-edition-120mm-cinza-nf-s12b-redux-1200-pwm",
+  "img": "https://images.kabum.com.br/produtos/fotos/135814/cooler-fan-noctua-redux-edition-120mm-para-pc-cinza-nf-s12b-redux-1200-pwm_1610541850_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-02T00:15:34.394Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Noctua Redux-1300, 120mm, Cinza - NF-P12 redux-1300",
+  "ean": null,
+  "marca": "Noctua",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 136.99,
+  "de": null,
+  "url": "https://www.kabum.com.br/produto/313442/ventoinha-noctua-redux-1300-120mm-cinza-nf-p12-redux-1300",
+  "img": "https://images.kabum.com.br/produtos/fotos/313442/cooler-fan-noctua-redux-1300-120mm-cinza-nf-p12-redux-1300_1646944724_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-02T00:15:35.995Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Noctua, 120mm, Preto - NF-A12x25PWM CH.BK.S",
+  "ean": null,
+  "marca": "Noctua",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 349.99,
+  "de": null,
+  "url": "https://www.kabum.com.br/produto/313504/ventoinha-noctua-120mm-preto-nf-a12x25pwm-ch-bk-s",
+  "img": "https://images.kabum.com.br/produtos/fotos/313504/cooler-fan-noctua-120mm-preto-nf-a12x25pwm-ch-bk-s_1647008590_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-02T00:15:37.618Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha C3Tech Storm, 80mm, Preto - F7-50BK",
+  "ean": null,
+  "marca": "C3TECH",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 9.99,
+  "de": 19.99,
+  "url": "https://www.kabum.com.br/produto/358558/ventoinha-c3tech-storm-80mm-preto-f7-50bk",
+  "img": "https://images.kabum.com.br/produtos/fotos/358558/cooler-fan-c3tech-storm-led-7-cores-80mm-preto-f7-50bk_1657909261_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-02T00:15:39.353Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
   "titulo": "Ventoinha NZXT, 120mm, RGB, Preto - RF-R12SF-B1",
   "ean": null,
   "marca": "NZXT",
@@ -205,7 +231,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:21.426Z"
+  "coletadoEm": "2026-12-02T00:15:40.963Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -231,7 +257,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:23.174Z"
+  "coletadoEm": "2026-12-02T00:15:42.536Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -257,7 +283,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:24.842Z"
+  "coletadoEm": "2026-12-02T00:15:44.122Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -283,7 +309,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:26.511Z"
+  "coletadoEm": "2026-12-02T00:15:45.798Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -309,7 +335,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:28.235Z"
+  "coletadoEm": "2026-12-02T00:15:47.373Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -335,7 +361,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:30.069Z"
+  "coletadoEm": "2026-12-02T00:15:48.975Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -361,7 +387,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:31.798Z"
+  "coletadoEm": "2026-12-02T00:15:50.569Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -387,7 +413,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:33.450Z"
+  "coletadoEm": "2026-12-02T00:15:52.181Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -413,7 +439,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:35.206Z"
+  "coletadoEm": "2026-12-02T00:15:53.854Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -439,7 +465,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:36.953Z"
+  "coletadoEm": "2026-12-02T00:15:55.492Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -465,7 +491,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:38.632Z"
+  "coletadoEm": "2026-12-02T00:15:57.193Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -491,7 +517,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:40.318Z"
+  "coletadoEm": "2026-12-02T00:15:58.796Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -517,7 +543,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:42.040Z"
+  "coletadoEm": "2026-12-02T00:16:00.450Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -543,7 +569,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:43.708Z"
+  "coletadoEm": "2026-12-02T00:16:02.074Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -569,7 +595,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:45.364Z"
+  "coletadoEm": "2026-12-02T00:16:03.736Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -595,7 +621,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:47.037Z"
+  "coletadoEm": "2026-12-02T00:16:05.392Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -621,7 +647,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:48.820Z"
+  "coletadoEm": "2026-12-02T00:16:06.974Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -647,7 +673,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:50.480Z"
+  "coletadoEm": "2026-12-02T00:16:08.568Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -673,7 +699,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:52.151Z"
+  "coletadoEm": "2026-12-02T00:16:10.232Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -699,7 +725,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:53.834Z"
+  "coletadoEm": "2026-12-02T00:16:11.846Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -725,7 +751,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:55.514Z"
+  "coletadoEm": "2026-12-02T00:16:13.477Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -751,7 +777,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:57.471Z"
+  "coletadoEm": "2026-12-02T00:16:15.092Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -777,7 +803,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:55:59.169Z"
+  "coletadoEm": "2026-12-02T00:16:16.698Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -803,7 +829,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:00.912Z"
+  "coletadoEm": "2026-12-02T00:16:18.285Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -829,7 +855,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:02.560Z"
+  "coletadoEm": "2026-12-02T00:16:19.915Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -856,7 +882,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:04.232Z"
+  "coletadoEm": "2026-12-02T00:16:21.532Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -883,7 +909,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:05.890Z"
+  "coletadoEm": "2026-12-02T00:16:23.127Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -910,7 +936,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:07.550Z"
+  "coletadoEm": "2026-12-02T00:16:24.776Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -937,7 +963,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:09.217Z"
+  "coletadoEm": "2026-12-02T00:16:26.412Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -964,7 +990,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:10.923Z"
+  "coletadoEm": "2026-12-02T00:16:28.086Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -991,7 +1017,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:12.598Z"
+  "coletadoEm": "2026-12-02T00:16:29.712Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1018,7 +1044,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-01T07:56:14.318Z"
+  "coletadoEm": "2026-12-02T00:16:31.485Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1045,7 +1071,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:16.029Z"
+  "coletadoEm": "2026-12-02T00:16:33.107Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1071,7 +1097,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:17.763Z"
+  "coletadoEm": "2026-12-02T00:16:34.800Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1097,7 +1123,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:19.438Z"
+  "coletadoEm": "2026-12-02T00:16:36.430Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1123,7 +1149,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:21.128Z"
+  "coletadoEm": "2026-12-02T00:16:38.004Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1139,7 +1165,7 @@
    "Headset Gamer",
    "Com Fio"
   ],
-  "preco": 73.99,
+  "preco": 79.99,
   "de": 158.81,
   "url": "https://www.kabum.com.br/produto/104952/headset-gamer-havit-h2232d-rgb-drivers-50mm-som-surround-design-confortavel-preto-h2232d",
   "img": "https://images.kabum.com.br/produtos/fotos/104952/headset-gamer-havit-h2232d-rgb-drivers-50mm-h2232d-_headset-gamer-havit-h2232d-rgb-drivers-50mm-h2232d-_1570468766_g.jpg",
@@ -1149,7 +1175,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:22.828Z"
+  "coletadoEm": "2026-12-02T00:16:39.700Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1175,7 +1201,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:24.524Z"
+  "coletadoEm": "2026-12-02T00:16:41.351Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1201,7 +1227,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:26.201Z"
+  "coletadoEm": "2026-12-02T00:16:42.950Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1226,8 +1252,8 @@
    "nome": "KaBuM!",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:27.909Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-02T00:16:44.568Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1243,8 +1269,8 @@
    "Headset Gamer",
    "Com Fio"
   ],
-  "preco": 699.99,
-  "de": null,
+  "preco": 419.99,
+  "de": 823.52,
   "url": "https://www.kabum.com.br/produto/114290/headset-gamer-logitech-g432-7-1-dolby-surround-para-pc-playstation-xbox-e-nintendo-switch-preto-azul-981-000769",
   "img": "https://images.kabum.com.br/produtos/fotos/114290/headset-gamer-logitech-g432-7-1-som-surround-drivers-50mm-981-000769_1613591421_g.jpg",
   "vendedor": {
@@ -1253,7 +1279,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:29.612Z"
+  "coletadoEm": "2026-12-02T00:16:46.163Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1279,7 +1305,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:31.285Z"
+  "coletadoEm": "2026-12-02T00:16:47.822Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1295,8 +1321,8 @@
    "Headset Gamer",
    "Com Fio"
   ],
-  "preco": 89.99,
-  "de": 176.46,
+  "preco": 149.99,
+  "de": null,
   "url": "https://www.kabum.com.br/produto/128628/headset-gamer-fortrek-crusader-rgb-drives-50mm-70555",
   "img": "https://images.kabum.com.br/produtos/fotos/128628/headset-gamer-fortrek-crusader-rgb-drives-50mm-70555_1601066981_g.jpg",
   "vendedor": {
@@ -1305,7 +1331,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:33.018Z"
+  "coletadoEm": "2026-12-02T00:16:49.453Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1331,7 +1357,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:34.698Z"
+  "coletadoEm": "2026-12-02T00:16:51.086Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1357,7 +1383,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:36.353Z"
+  "coletadoEm": "2026-12-02T00:16:52.663Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1383,7 +1409,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:38.009Z"
+  "coletadoEm": "2026-12-02T00:16:54.438Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1409,7 +1435,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:39.692Z"
+  "coletadoEm": "2026-12-02T00:16:56.131Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1425,8 +1451,8 @@
    "Headset Gamer",
    "Com Fio"
   ],
-  "preco": 699.99,
-  "de": null,
+  "preco": 379.99,
+  "de": 736.83,
   "url": "https://www.kabum.com.br/produto/181877/headset-gamer-logitech-g335-3-5mm-para-pc-playstation-xbox-switch-mobile-driver-40mm-arco-ajustavel-branco-981-001017",
   "img": "https://images.kabum.com.br/produtos/fotos/181877/headset-gamer-logitech-g335-3-5mm-para-pc-playstation-xbox-switch-mobile-driver-40mm-arco-ajustavel-branco-981-001017_1781183794_g.jpg",
   "vendedor": {
@@ -1435,7 +1461,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:41.371Z"
+  "coletadoEm": "2026-12-02T00:16:57.801Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1461,7 +1487,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:43.112Z"
+  "coletadoEm": "2026-12-02T00:16:59.403Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1477,7 +1503,7 @@
    "Headset Gamer",
    "Com Fio"
   ],
-  "preco": 139.99,
+  "preco": 159.99,
   "de": 235.28,
   "url": "https://www.kabum.com.br/produto/252398/headset-gamer-trust-gxt-488-forze-licenciado-playstation-ps4-e-ps5-drivers-50mm-preto-23530",
   "img": "https://images.kabum.com.br/produtos/fotos/252398/headset-gamer-trust-gxt-488-forze-para-ps4-licenca-oficial-playstation-drivers-50mm-p3-preto-23530_1635335553_g.jpg",
@@ -1487,7 +1513,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:44.789Z"
+  "coletadoEm": "2026-12-02T00:17:01.235Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1513,7 +1539,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:46.719Z"
+  "coletadoEm": "2026-12-02T00:17:02.882Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1539,7 +1565,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:48.574Z"
+  "coletadoEm": "2026-12-02T00:17:04.702Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1565,7 +1591,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:50.433Z"
+  "coletadoEm": "2026-12-02T00:17:06.299Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1591,7 +1617,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:52.198Z"
+  "coletadoEm": "2026-12-02T00:17:08.055Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1617,7 +1643,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:54.110Z"
+  "coletadoEm": "2026-12-02T00:17:09.678Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1643,7 +1669,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:55.803Z"
+  "coletadoEm": "2026-12-02T00:17:11.356Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1669,7 +1695,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:57.981Z"
+  "coletadoEm": "2026-12-02T00:17:12.992Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1695,7 +1721,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:56:59.734Z"
+  "coletadoEm": "2026-12-02T00:17:14.634Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1721,7 +1747,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:01.440Z"
+  "coletadoEm": "2026-12-02T00:17:16.259Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1747,7 +1773,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:03.169Z"
+  "coletadoEm": "2026-12-02T00:17:17.882Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1773,7 +1799,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:04.818Z"
+  "coletadoEm": "2026-12-02T00:17:19.477Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1799,7 +1825,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:06.535Z"
+  "coletadoEm": "2026-12-02T00:17:21.080Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1825,7 +1851,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:08.227Z"
+  "coletadoEm": "2026-12-02T00:17:22.716Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1851,7 +1877,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:09.916Z"
+  "coletadoEm": "2026-12-02T00:17:24.300Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1877,7 +1903,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:11.592Z"
+  "coletadoEm": "2026-12-02T00:17:26.006Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1903,7 +1929,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:13.277Z"
+  "coletadoEm": "2026-12-02T00:17:27.617Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1929,7 +1955,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:15.004Z"
+  "coletadoEm": "2026-12-02T00:17:29.251Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1955,7 +1981,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:16.798Z"
+  "coletadoEm": "2026-12-02T00:17:30.854Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1981,7 +2007,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:18.504Z"
+  "coletadoEm": "2026-12-02T00:17:32.531Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2007,7 +2033,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:20.501Z"
+  "coletadoEm": "2026-12-02T00:17:34.153Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2033,7 +2059,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:22.203Z"
+  "coletadoEm": "2026-12-02T00:17:35.819Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2058,8 +2084,8 @@
    "nome": "KaBuM!",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:23.861Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-02T00:17:37.474Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2084,8 +2110,8 @@
    "nome": "KaBuM!",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:25.542Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-02T00:17:39.098Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2102,8 +2128,8 @@
    "Macbook",
    "Macbook Air"
   ],
-  "preco": 12299.99,
-  "de": null,
+  "preco": 11299.99,
+  "de": 13666.66,
   "url": "https://www.kabum.com.br/produto/1014713/macbook-air-apple-13-chip-m5-cpu-de-10-nucleos-gpu-de-8-nucleos-neural-engine-de-16-nucleos-512gb-prateado-mdh74bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014713/macbook-air-apple-13-chip-m5-cpu-de-10-nucleos-gpu-de-8-nucleos-neural-engine-de-16-nucleos-512gb-prateado-mdh74bz-a_1772736402_g.jpg",
   "vendedor": {
@@ -2112,7 +2138,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:27.236Z"
+  "coletadoEm": "2026-12-02T00:17:40.732Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2129,7 +2155,7 @@
    "Macbook",
    "Macbook Air"
   ],
-  "preco": 15199,
+  "preco": 15699.99,
   "de": 19853.67,
   "url": "https://www.kabum.com.br/produto/1014715/macbook-air-apple-13-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-24-nucleos-1tb-prateado-mdh94bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014715/macbook-air-apple-13-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-24-nucleos-1tb-prateado-mdh94bz-a_1772803016_g.jpg",
@@ -2139,7 +2165,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:28.885Z"
+  "coletadoEm": "2026-12-02T00:17:42.394Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2156,8 +2182,8 @@
    "Macbook",
    "Macbook Air"
   ],
-  "preco": 11799,
-  "de": null,
+  "preco": 11299.99,
+  "de": 12420,
   "url": "https://www.kabum.com.br/produto/1014716/macbook-air-apple-13-chip-m5-cpu-de-10-nucleos-gpu-de-8-nucleos-neural-engine-de-16-nucleos-512gb-estelar-mdha4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014716/macbook-air-apple-13-chip-m5-cpu-de-10-nucleos-gpu-de-8-nucleos-neural-engine-de-16-nucleos-512gb-estelar-mdha4bz-a_1772803146_g.jpg",
   "vendedor": {
@@ -2166,7 +2192,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:30.552Z"
+  "coletadoEm": "2026-12-02T00:17:44.024Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2183,8 +2209,8 @@
    "Macbook",
    "Macbook Air"
   ],
-  "preco": 17999,
-  "de": null,
+  "preco": 13999.99,
+  "de": 19998.89,
   "url": "https://www.kabum.com.br/produto/1014717/macbook-air-apple-13-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-16-nucleos-1tb-estelar-mdhc4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014717/macbook-air-apple-13-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-16-nucleos-1tb-estelar-mdhc4bz-a_1772803707_g.jpg",
   "vendedor": {
@@ -2193,7 +2219,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:32.229Z"
+  "coletadoEm": "2026-12-02T00:17:45.662Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2210,7 +2236,7 @@
    "Macbook",
    "Macbook Air"
   ],
-  "preco": 15199.99,
+  "preco": 15699.99,
   "de": 16841.06,
   "url": "https://www.kabum.com.br/produto/1014718/macbook-air-apple-13-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-24-nucleos-1tb-estelar-mdhd4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014718/macbook-air-apple-13-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-24-nucleos-1tb-estelar-mdhd4bz-a_1772806384_g.jpg",
@@ -2220,7 +2246,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:33.919Z"
+  "coletadoEm": "2026-12-02T00:17:47.409Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2237,7 +2263,7 @@
    "Macbook",
    "Macbook Air"
   ],
-  "preco": 13499.99,
+  "preco": 13999.99,
   "de": 15788.42,
   "url": "https://www.kabum.com.br/produto/1014720/macbook-air-apple-13-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-16-nucleos-1tb-meia-noite-mdhf4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014720/macbook-air-apple-13-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-16-nucleos-1tb-meia-noite-mdhf4bz-a_1772820035_g.jpg",
@@ -2247,7 +2273,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:35.607Z"
+  "coletadoEm": "2026-12-02T00:17:49.034Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2264,8 +2290,8 @@
    "Macbook",
    "Macbook Air"
   ],
-  "preco": 14998.99,
-  "de": null,
+  "preco": 12599.99,
+  "de": 15788.41,
   "url": "https://www.kabum.com.br/produto/1014725/macbook-air-apple-15-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-16-nucleos-512gb-prateado-mdv94bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014725/macbook-air-15-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-16-nucleos-512gb-prateado-mdv94bz-a_1773059347_g.jpg",
   "vendedor": {
@@ -2274,7 +2300,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:37.285Z"
+  "coletadoEm": "2026-12-02T00:17:50.804Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2291,8 +2317,8 @@
    "Macbook",
    "Macbook Air"
   ],
-  "preco": 23999.99,
-  "de": null,
+  "preco": 15199.99,
+  "de": 26666.66,
   "url": "https://www.kabum.com.br/produto/1014726/macbook-air-apple-15-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-16-nucleos-1tb-prateado-mdva4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014726/macbook-air-apple-15-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-16-nucleos-1tb-prateado-mdva4bz-a_1773059642_g.jpg",
   "vendedor": {
@@ -2301,7 +2327,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:38.981Z"
+  "coletadoEm": "2026-12-02T00:17:52.468Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2318,8 +2344,8 @@
    "Macbook",
    "Macbook Air"
   ],
-  "preco": 14998.99,
-  "de": null,
+  "preco": 12499.99,
+  "de": 15788.41,
   "url": "https://www.kabum.com.br/produto/1014728/macbook-air-apple-15-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-16-nucleos-512gb-estelar-mdvd4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014728/macbook-air-apple-15-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-16-nucleos-512gb-estelar-mdvd4bz-a_1773060614_g.jpg",
   "vendedor": {
@@ -2328,7 +2354,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:40.650Z"
+  "coletadoEm": "2026-12-02T00:17:54.123Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2345,7 +2371,7 @@
    "Macbook",
    "Macbook Air"
   ],
-  "preco": 14499.99,
+  "preco": 14999.99,
   "de": 19319.99,
   "url": "https://www.kabum.com.br/produto/1014729/macbook-air-apple-15-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-16-nucleos-1tb-estelar-mdve4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014729/macbook-air-apple-15-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-16-nucleos-1tb-estelar-mdve4bz-a_1773147500_g.jpg",
@@ -2355,7 +2381,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:42.365Z"
+  "coletadoEm": "2026-12-02T00:17:55.713Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2372,8 +2398,8 @@
    "Macbook",
    "Macbook Air"
   ],
-  "preco": 16999,
-  "de": 23021.12,
+  "preco": 16999.99,
+  "de": 21532.62,
   "url": "https://www.kabum.com.br/produto/1014730/macbook-air-apple-15-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-24-nucleos-1tb-estelar-mdvf4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014730/macbook-air-apple-15-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-24-nucleos-1tb-estelar-mdvf4bz-a_1773147966_g.jpg",
   "vendedor": {
@@ -2382,7 +2408,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:44.023Z"
+  "coletadoEm": "2026-12-02T00:17:57.302Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2399,7 +2425,7 @@
    "Macbook",
    "Macbook Air"
   ],
-  "preco": 19999.9,
+  "preco": 16999.99,
   "de": 27777.77,
   "url": "https://www.kabum.com.br/produto/1014733/macbook-air-apple-15-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-24-nucleos-1tb-meia-noite-mdvn4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014733/macbook-air-apple-15-chip-m5-cpu-de-10-nucleos-gpu-de-10-nucleos-neural-engine-de-24-nucleos-1tb-meia-noite-mdvn4bz-a_1773151393_g.jpg",
@@ -2409,7 +2435,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:45.722Z"
+  "coletadoEm": "2026-12-02T00:17:58.955Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2426,8 +2452,8 @@
    "Macbook",
    "Macbook Pro"
   ],
-  "preco": 29999.99,
-  "de": null,
+  "preco": 19999.99,
+  "de": 31578.94,
   "url": "https://www.kabum.com.br/produto/658778/macbook-pro-apple-16-m4-pro-cpu-14-nucleos-gpu-20-nucleos-neural-engine-de-16-nucleos-24gb-ram-ssd-512gb-preto-espacial-mx2x3bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/658778/macbook-pro-apple-16-m4-cpu-14-nucleos-gpu-20-nucleos-24gb-ram-ssd-512gb-preto-espacial-mx2x3bz-a_1731332770_g.jpg",
   "vendedor": {
@@ -2436,7 +2462,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:47.383Z"
+  "coletadoEm": "2026-12-02T00:18:01.621Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2453,7 +2479,7 @@
    "Macbook",
    "Macbook Pro"
   ],
-  "preco": 24999,
+  "preco": 25899.99,
   "de": 34735.79,
   "url": "https://www.kabum.com.br/produto/1014737/macbook-pro-apple-16-chip-m5-pro-cpu-18-nucleos-gpu-20-nucleos-24gb-ssd-1tb-prateado-mge44bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014737/macbook-pro-apple-16-chip-m5-pro-cpu-18-nucleos-gpu-20-nucleos-24gb-ssd-1tb-prateado-mge44bz-a_1773239939_g.jpg",
@@ -2463,7 +2489,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:49.076Z"
+  "coletadoEm": "2026-12-02T00:18:03.216Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2480,8 +2506,8 @@
    "Macbook",
    "Macbook Pro"
   ],
-  "preco": 24999,
-  "de": 33332.22,
+  "preco": 25799.99,
+  "de": 34788.88,
   "url": "https://www.kabum.com.br/produto/1014741/macbook-pro-apple-16-chip-m5-pro-cpu-18-nucleos-gpu-20-nucleos-24gb-ssd-1tb-preto-espacial-mgea4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014741/macbook-pro-apple-16-chip-m5-pro-cpu-18-nucleos-gpu-20-nucleos-24gb-ssd-1tb-preto-espacial-mgea4bz-a_1773248446_g.jpg",
   "vendedor": {
@@ -2490,7 +2516,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:50.767Z"
+  "coletadoEm": "2026-12-02T00:18:04.878Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2507,7 +2533,7 @@
    "Macbook",
    "Macbook Pro"
   ],
-  "preco": 22499.99,
+  "preco": 20999.99,
   "de": 27357.89,
   "url": "https://www.kabum.com.br/produto/1014745/macbook-pro-apple-14-chip-m5-pro-cpu-15-nucleos-gpu-16-nucleos-24gb-ssd-1tb-prateado-mgdn4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014745/macbook-pro-apple-14-chip-m5-pro-cpu-15-nucleos-gpu-16-nucleos-24gb-ssd-1tb-prateado-mgdn4bz-a_1774868816_g.jpg",
@@ -2517,7 +2543,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:52.489Z"
+  "coletadoEm": "2026-12-02T00:18:06.473Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2534,7 +2560,7 @@
    "Macbook",
    "Macbook Pro"
   ],
-  "preco": 25799.99,
+  "preco": 26599.99,
   "de": 36818.94,
   "url": "https://www.kabum.com.br/produto/1014746/macbook-pro-apple-14-chip-m5-pro-cpu-18-nucleos-gpu-20-nucleos-24gb-ssd-2tb-prateado-mgdp4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014746/macbook-pro-apple-14-chip-m5-pro-cpu-18-nucleos-gpu-20-nucleos-24gb-ssd-2tb-prateado-mgdp4bz-a_1774869025_g.jpg",
@@ -2544,7 +2570,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:54.174Z"
+  "coletadoEm": "2026-12-02T00:18:08.105Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2570,8 +2596,8 @@
    "nome": "KaBuM!",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:55.850Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-02T00:18:09.755Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2588,8 +2614,8 @@
    "Macbook",
    "Macbook Pro"
   ],
-  "preco": 31977.99,
-  "de": null,
+  "preco": 26499.99,
+  "de": 33661.04,
   "url": "https://www.kabum.com.br/produto/1014749/macbook-pro-apple-14-chip-m5-pro-cpu-18-nucleos-gpu-20-nucleos-24gb-ssd-2tb-preto-espacial-mgdt4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014749/macbook-pro-apple-14-chip-m5-pro-cpu-18-nucleos-gpu-20-nucleos-24gb-ssd-2tb-preto-espacial-mgdt4bz-a_1774869152_g.jpg",
   "vendedor": {
@@ -2598,7 +2624,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:57.669Z"
+  "coletadoEm": "2026-12-02T00:18:11.440Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2615,7 +2641,7 @@
    "Macbook",
    "Macbook Pro"
   ],
-  "preco": 33999.99,
+  "preco": 34999.99,
   "de": 46314.74,
   "url": "https://www.kabum.com.br/produto/1014750/macbook-pro-apple-14-chip-m5-max-cpu-18-nucleos-gpu-32-nucleos-36gb-ssd-2tb-preto-espacial-mgdu4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014750/macbook-pro-apple-14-chip-m5-max-cpu-18-nucleos-gpu-32-nucleos-36gb-ssd-2tb-preto-espacial-mgdu4bz-a_1774868702_g.jpg",
@@ -2625,7 +2651,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:57:59.325Z"
+  "coletadoEm": "2026-12-02T00:18:13.024Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2642,7 +2668,7 @@
    "Macbook",
    "Macbook Pro"
   ],
-  "preco": 24699.99,
+  "preco": 25499.99,
   "de": 39999.99,
   "url": "https://www.kabum.com.br/produto/1014753/macbook-pro-apple-14-chip-m5-pro-cpu-15-nucleos-gpu-16-nucleos-24gb-2tb-ssd-prateado-mjlv4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014753/macbook-pro-apple-14-chip-m5-pro-cpu-15-nucleos-gpu-16-nucleos-24gb-2tb-ssd-prateado-mjlv4bz-a_1774869081_g.jpg",
@@ -2652,7 +2678,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:01.164Z"
+  "coletadoEm": "2026-12-02T00:18:14.694Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2669,7 +2695,7 @@
    "Macbook",
    "Macbook Pro"
   ],
-  "preco": 24699.99,
+  "preco": 25399.99,
   "de": 38888.88,
   "url": "https://www.kabum.com.br/produto/1014754/macbook-pro-apple-14-chip-m5-pro-cpu-15-nucleos-gpu-16-nucleos-24gb-2tb-ssd-preto-espacial-mjlw4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1014754/macbook-pro-apple-14-chip-m5-pro-cpu-15-nucleos-gpu-16-nucleos-24gb-2tb-ssd-preto-espacial-mjlw4bz-a_1774869220_g.jpg",
@@ -2679,7 +2705,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:02.873Z"
+  "coletadoEm": "2026-12-02T00:18:16.316Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2696,7 +2722,7 @@
    "Macbook",
    "Macbook NEO"
   ],
-  "preco": 5999.99,
+  "preco": 6299.99,
   "de": 8332.22,
   "url": "https://www.kabum.com.br/produto/1015057/macbook-neo-apple-13-chip-a18-pro-cpu-de-6-nucleos-gpu-de-5-nucleos-256gb-prateado-mhfa4bz-a",
   "img": "https://images.kabum.com.br/produtos/fotos/1015057/macbook-neo-apple-13-chip-a18-pro-cpu-de-6-nucleos-gpu-de-5-nucleos-256gb-prateado-mhfa4bz-a_1774873804_g.jpg",
@@ -2706,7 +2732,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:04.630Z"
+  "coletadoEm": "2026-12-02T00:18:17.949Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2733,7 +2759,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:06.306Z"
+  "coletadoEm": "2026-12-02T00:18:19.874Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2759,7 +2785,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:08.000Z"
+  "coletadoEm": "2026-12-02T00:18:21.663Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2785,7 +2811,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:09.663Z"
+  "coletadoEm": "2026-12-02T00:18:23.392Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2801,8 +2827,8 @@
    "Notebooks",
    "Notebook Acer"
   ],
-  "preco": 5745.6,
-  "de": null,
+  "preco": 3949,
+  "de": 6759.53,
   "url": "https://www.kabum.com.br/produto/952233/notebook-acer-aspire-5-a515-45-r478-amd-ryzen-5-5500u-16gb-ram-512gb-ssd-15-6-fhd-led-ips-60hz-linux-gutta-nx-aydal-00r",
   "img": "https://images.kabum.com.br/produtos/fotos/952233/notebook-acer-aspire-5-a515-45-r478-amd-ryzen-5-5500u-16gb-ram-512gb-ssd-15-6-fhd-led-ips-60hz-linux-gutta-nx-aydal-00r_1763390917_g.jpg",
   "vendedor": {
@@ -2811,7 +2837,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:11.413Z"
+  "coletadoEm": "2026-12-02T00:18:25.014Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2837,7 +2863,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:13.258Z"
+  "coletadoEm": "2026-12-02T00:18:26.638Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2863,7 +2889,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:14.934Z"
+  "coletadoEm": "2026-12-02T00:18:28.223Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2889,7 +2915,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:16.614Z"
+  "coletadoEm": "2026-12-02T00:18:29.795Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2915,7 +2941,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:18.481Z"
+  "coletadoEm": "2026-12-02T00:18:31.397Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2931,7 +2957,7 @@
    "Notebooks",
    "Notebook Acer"
   ],
-  "preco": 4899.99,
+  "preco": 5499,
   "de": 8234.12,
   "url": "https://www.kabum.com.br/produto/1053172/notebook-acer-travelmate-p2-tmp214-55-59vu-intel-core-i5-1335u-8gb-ram-ssd-512gb-14-wuxga-windows-11-pro-preto-nx-b5cal-003",
   "img": "https://images.kabum.com.br/produtos/fotos/1053172/notebook-acer-travelmate-p2-tmp214-55-59vu-intel-core-i5-1335u-8gb-ram-ssd-512gb-14-wuxga-windows-11-pro-preto-nx-b5cal-003_1784036540_g.jpg",
@@ -2941,7 +2967,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:20.145Z"
+  "coletadoEm": "2026-12-02T00:18:32.989Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2967,7 +2993,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:21.790Z"
+  "coletadoEm": "2026-12-02T00:18:34.566Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2983,7 +3009,7 @@
    "Notebooks",
    "Notebook Acer"
   ],
-  "preco": 3099,
+  "preco": 3499,
   "de": 5882.34,
   "url": "https://www.kabum.com.br/produto/1061724/notebook-acer-aspire-5-a515-45-r2a3-amd-ryzen-5-5500u-8gb-ram-ssd-512gb-tela-156-full-hd-windows-11-prata-a515-45-r2a3-",
   "img": "https://images.kabum.com.br/produtos/fotos/1061724/notebook-acer-aspire-5-a515-45-r2a3-amd-ryzen-5-5500u-8gb-ram-ssd-512gb-tela-15-6-full-hd-windows-11-prata-a515-45-r2a3-_1792174020_g.jpg",
@@ -2993,7 +3019,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:23.458Z"
+  "coletadoEm": "2026-12-02T00:18:36.156Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3019,7 +3045,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:25.123Z"
+  "coletadoEm": "2026-12-02T00:18:37.762Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3035,7 +3061,7 @@
    "Notebooks",
    "Notebook Acer"
   ],
-  "preco": 4199.99,
+  "preco": 4899.9,
   "de": 7645.88,
   "url": "https://www.kabum.com.br/produto/1075027/notebook-acer-aspire-go-15-ag15-71p-53d9-intel-core-5-16gb-ram-ssd-512gb-intel-uhd-156-fhd-linux-cinza-nxjh6al001",
   "img": "https://images.kabum.com.br/produtos/fotos/1075027/notebook-acer-aspire-go-15-ag15-71p-53d9-intel-core-5-16gb-ram-ssd-512gb-intel-uhd-15-6-fhd-linux-cinza-nx-jh6al-001_1791316909_g.jpg",
@@ -3045,7 +3071,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:26.867Z"
+  "coletadoEm": "2026-12-02T00:18:39.363Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3071,7 +3097,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:28.586Z"
+  "coletadoEm": "2026-12-02T00:18:41.045Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3097,7 +3123,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:30.291Z"
+  "coletadoEm": "2026-12-02T00:18:42.682Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3123,7 +3149,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:31.968Z"
+  "coletadoEm": "2026-12-02T00:18:44.312Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3149,7 +3175,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:33.631Z"
+  "coletadoEm": "2026-12-02T00:18:45.928Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3173,7 +3199,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:35.367Z"
+  "coletadoEm": "2026-12-02T00:18:47.559Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3197,7 +3223,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:37.161Z"
+  "coletadoEm": "2026-12-02T00:18:49.228Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3223,7 +3249,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:39.196Z"
+  "coletadoEm": "2026-12-02T00:18:50.836Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3249,7 +3275,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:40.886Z"
+  "coletadoEm": "2026-12-02T00:18:52.455Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3275,7 +3301,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:42.731Z"
+  "coletadoEm": "2026-12-02T00:18:54.097Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3301,7 +3327,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:44.414Z"
+  "coletadoEm": "2026-12-02T00:18:55.703Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3327,7 +3353,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:46.141Z"
+  "coletadoEm": "2026-12-02T00:18:57.291Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3353,7 +3379,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:47.905Z"
+  "coletadoEm": "2026-12-02T00:18:58.892Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3379,7 +3405,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:49.711Z"
+  "coletadoEm": "2026-12-02T00:19:00.475Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3405,7 +3431,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:51.406Z"
+  "coletadoEm": "2026-12-02T00:19:02.123Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3421,17 +3447,17 @@
    "Acionador e Botoeira",
    "Acionador"
   ],
-  "preco": 68.34,
+  "preco": 76.64,
   "de": null,
   "url": "https://www.kabum.com.br/produto/414077/acionador-manual-enderecavel-segurimax-27109",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/414077/large/Acionador-Manual-Endere-vel-Segurimax-27109_1795559630.jpg",
   "vendedor": {
    "oficial": false,
-   "nome": "AQUI QUE TEM",
+   "nome": "Bits \\u0026 Bytes",
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:53.143Z"
+  "coletadoEm": "2026-12-02T00:19:03.715Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3457,7 +3483,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:54.811Z"
+  "coletadoEm": "2026-12-02T00:19:05.316Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3473,17 +3499,17 @@
    "Acionador e Botoeira",
    "Botoeira"
   ],
-  "preco": 84.9,
+  "preco": 131.9,
   "de": null,
   "url": "https://www.kabum.com.br/produto/272480/botoeira-acionador-simples-inox-agl",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/272480/large/Botoeira-Acionador-Simples-Inox-Agl_1792496016.jpg",
   "vendedor": {
    "oficial": false,
-   "nome": "LUMEN SEG",
+   "nome": "GRUPO C.A",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:56.504Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-02T00:19:06.976Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3499,7 +3525,7 @@
    "Acionador e Botoeira",
    "Botoeira"
   ],
-  "preco": 53.2,
+  "preco": 55.91,
   "de": null,
   "url": "https://www.kabum.com.br/produto/414219/botoeira-intelbras-sem-fio-preta-bt-100",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/414219/large/Botoeira-Intelbras-Sem-Fio-Preta-Bt-100_1790774320.png",
@@ -3509,7 +3535,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:58:58.238Z"
+  "coletadoEm": "2026-12-02T00:19:08.576Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3525,17 +3551,17 @@
    "Acionador e Botoeira",
    "Botoeira"
   ],
-  "preco": 53.2,
+  "preco": 55.4,
   "de": null,
   "url": "https://www.kabum.com.br/produto/414221/botoeira-intelbras-sem-fio-branca-bt-100",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/414221/large/Botoeira-Intelbras-Sem-Fio-Branca-Bt-100_1794604165.png",
   "vendedor": {
    "oficial": false,
-   "nome": "Digi Mania",
+   "nome": "INTELBRAS",
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:00.065Z"
+  "coletadoEm": "2026-12-02T00:19:10.219Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3561,7 +3587,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:01.821Z"
+  "coletadoEm": "2026-12-02T00:19:11.843Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3587,7 +3613,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:03.541Z"
+  "coletadoEm": "2026-12-02T00:19:13.444Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3613,7 +3639,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:05.295Z"
+  "coletadoEm": "2026-12-02T00:19:15.045Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3629,7 +3655,7 @@
    "Acionador e Botoeira",
    "Botoeira"
   ],
-  "preco": 80.9,
+  "preco": 127.9,
   "de": null,
   "url": "https://www.kabum.com.br/produto/1090100/botoeira-inox-embutir-agl",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1090100/large/Botoeira-Inox-Embutir-Agl_1794483518.png",
@@ -3639,7 +3665,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:06.999Z"
+  "coletadoEm": "2026-12-02T00:19:16.654Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3654,17 +3680,17 @@
    "Segurança",
    "Alarmes e Sensores"
   ],
-  "preco": 266.93,
+  "preco": 299.39,
   "de": null,
   "url": "https://www.kabum.com.br/produto/414189/sensor-de-barreira-ativo-2-feixes-atack-black-genno-nice",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/414189/large/Sensor-De-Barreira-Ativo-2-Feixes-Atack-Black-Genno-Nice_1795559349.jpg",
   "vendedor": {
    "oficial": false,
-   "nome": "AQUI QUE TEM",
+   "nome": "Bits \\u0026 Bytes",
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:08.840Z"
+  "coletadoEm": "2026-12-02T00:19:18.316Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3679,17 +3705,17 @@
    "Segurança",
    "Alarmes e Sensores"
   ],
-  "preco": 260.08,
+  "preco": 291.7,
   "de": null,
   "url": "https://www.kabum.com.br/produto/414192/sensor-alarme-genno-ivp-at-3003p",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/414192/large/Sensor-Alarme-Genno-Ivp-At-3003p_1795559349.jpg",
   "vendedor": {
    "oficial": false,
-   "nome": "AQUI QUE TEM",
+   "nome": "Bits \\u0026 Bytes",
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:10.506Z"
+  "coletadoEm": "2026-12-02T00:19:19.923Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3704,17 +3730,17 @@
    "Segurança",
    "Alarmes e Sensores"
   ],
-  "preco": 239.53,
+  "preco": 268.67,
   "de": null,
   "url": "https://www.kabum.com.br/produto/414197/central-cerca-industrial-cri-cx-7807",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/414197/large/Central-Cerca-Industrial-Cri-Cx-7807_1795559633.jpg",
   "vendedor": {
    "oficial": false,
-   "nome": "AQUI QUE TEM",
+   "nome": "Bits \\u0026 Bytes",
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:12.171Z"
+  "coletadoEm": "2026-12-02T00:19:21.539Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3729,7 +3755,7 @@
    "Segurança",
    "Alarmes e Sensores"
   ],
-  "preco": 29.77,
+  "preco": 33.08,
   "de": null,
   "url": "https://www.kabum.com.br/produto/414201/sensor-alarme-genno-mag-smg-433-92-mhz",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/414201/large/Sensor-Alarme-Genno-Mag-Smg-433-92-Mhz_1795559349.jpg",
@@ -3739,7 +3765,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:13.821Z"
+  "coletadoEm": "2026-12-02T00:19:23.154Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3764,7 +3790,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:15.481Z"
+  "coletadoEm": "2026-12-02T00:19:24.804Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3779,17 +3805,17 @@
    "Segurança",
    "Alarmes e Sensores"
   ],
-  "preco": 246.38,
+  "preco": 276.34,
   "de": null,
   "url": "https://www.kabum.com.br/produto/719126/modulo-ethernet-wifi-cloud-genno",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/719126/large/Modulo-Ethernet-Wifi-Cloud-Genno_1795559349.jpg",
   "vendedor": {
    "oficial": false,
-   "nome": "AQUI QUE TEM",
+   "nome": "Bits \\u0026 Bytes",
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:17.187Z"
+  "coletadoEm": "2026-12-02T00:19:26.473Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3815,7 +3841,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:18.901Z"
+  "coletadoEm": "2026-12-02T00:19:28.070Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3831,17 +3857,17 @@
    "Alarmes e Sensores",
    "Alarmes"
   ],
-  "preco": 168.32,
+  "preco": 188.79,
   "de": null,
   "url": "https://www.kabum.com.br/produto/171546/central-de-alarme-sulton-cls-1400-nao-monitorada-10-zonas",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/171546/large/Central-De-Alarme-Sulton-Cls-1400-Nao-Monitorada-10-Zonas_1795819713.jpg",
   "vendedor": {
    "oficial": false,
-   "nome": "AQUI QUE TEM",
+   "nome": "Bits \\u0026 Bytes",
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:20.627Z"
+  "coletadoEm": "2026-12-02T00:19:29.678Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3867,7 +3893,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:22.570Z"
+  "coletadoEm": "2026-12-02T00:19:31.279Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3893,7 +3919,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:24.228Z"
+  "coletadoEm": "2026-12-02T00:19:32.904Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3919,7 +3945,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:25.880Z"
+  "coletadoEm": "2026-12-02T00:19:34.498Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3945,7 +3971,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:27.582Z"
+  "coletadoEm": "2026-12-02T00:19:36.096Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3961,7 +3987,7 @@
    "Alarmes e Sensores",
    "Alarmes"
   ],
-  "preco": 116.2,
+  "preco": 122.51,
   "de": null,
   "url": "https://www.kabum.com.br/produto/209269/transmissor-universal-tx-8000-intelbras-para-central-de-alarme",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/209269/large/Transmissor-Universal-Tx-8000-Intelbras-Para-Central-De-Alarme_1790334519.jpg",
@@ -3971,7 +3997,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:29.269Z"
+  "coletadoEm": "2026-12-02T00:19:37.718Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3987,7 +4013,7 @@
    "Alarmes e Sensores",
    "Alarmes"
   ],
-  "preco": 230.5,
+  "preco": 241.31,
   "de": null,
   "url": "https://www.kabum.com.br/produto/209502/sensor-ativo-de-barreira-3110-x-intelbras",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/209502/large/Sensor-Ativo-De-Barreira-3110-X-Intelbras_1789160332.jpg",
@@ -3997,7 +4023,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:30.942Z"
+  "coletadoEm": "2026-12-02T00:19:39.414Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4023,7 +4049,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:32.628Z"
+  "coletadoEm": "2026-12-02T00:19:41.049Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4049,7 +4075,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:34.287Z"
+  "coletadoEm": "2026-12-02T00:19:42.652Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4065,7 +4091,7 @@
    "Alarmes e Sensores",
    "Alarmes"
   ],
-  "preco": 30.7,
+  "preco": 32.51,
   "de": null,
   "url": "https://www.kabum.com.br/produto/217855/sirene-piezo-alarme-e-cerca-9-a-15-vdc-105db-sir-1000-branco-intelbras",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/217855/large/Sirene-Piezo-Alarme-E-Cerca-9-A-15-Vdc-105db-Sir-1000-Branco-Intelbras_1786475030.jpg",
@@ -4075,7 +4101,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:35.994Z"
+  "coletadoEm": "2026-12-02T00:19:44.266Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4091,17 +4117,17 @@
    "Alarmes e Sensores",
    "Alarmes"
   ],
-  "preco": 95.92,
+  "preco": 112.9,
   "de": null,
   "url": "https://www.kabum.com.br/produto/217856/sirene-magnetica-alarme-e-cerca-9-a-15-vdc-120db-sir-3000-preto-intelbras",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/217856/large/Sirene-Magn-tica-Alarme-E-Cerca-9-A-15-Vdc-120db-Sir-3000-Preto-Intelbras_1793897314.jpg",
   "vendedor": {
    "oficial": false,
-   "nome": "Tudo Forte",
+   "nome": "Infotech Campinas",
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:37.686Z"
+  "coletadoEm": "2026-12-02T00:19:45.872Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4117,7 +4143,7 @@
    "Alarmes e Sensores",
    "Alarmes"
   ],
-  "preco": 30.7,
+  "preco": 32.51,
   "de": null,
   "url": "https://www.kabum.com.br/produto/217877/sirene-piezo-alarme-e-cerca-9-a-15-vdc-105db-sir-1000-preto-intelbras",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/217877/large/Sirene-Piezo-Alarme-E-Cerca-9-A-15-Vdc-105db-Sir-1000-Preto-Intelbras_1795770514.jpg",
@@ -4127,7 +4153,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:39.349Z"
+  "coletadoEm": "2026-12-02T00:19:47.498Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4143,7 +4169,7 @@
    "Alarmes e Sensores",
    "Alarmes"
   ],
-  "preco": 55,
+  "preco": 58.61,
   "de": null,
   "url": "https://www.kabum.com.br/produto/231120/sirene-para-alarme-9-a-15-vdc-magnetica-115db-preta-intelbras-sir-2000",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/231120/large/Sirene-Para-Alarme-9-A-15-Vdc-Magn-tica-115db-Preta-Intelbras-Sir-2000_1789160331.jpg",
@@ -4153,7 +4179,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:41.039Z"
+  "coletadoEm": "2026-12-02T00:19:49.107Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4169,7 +4195,7 @@
    "Alarmes e Sensores",
    "Alarmes"
   ],
-  "preco": 253,
+  "preco": 266.51,
   "de": null,
   "url": "https://www.kabum.com.br/produto/236930/expansor-de-pgm-xep-4004-smart",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/236930/large/Expansor-De-Pgm-Xep-4004-Smart_1789160331.jpg",
@@ -4179,7 +4205,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:42.707Z"
+  "coletadoEm": "2026-12-02T00:19:50.856Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4204,7 +4230,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:44.381Z"
+  "coletadoEm": "2026-12-02T00:19:52.554Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4229,7 +4255,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:46.045Z"
+  "coletadoEm": "2026-12-02T00:19:54.161Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4255,7 +4281,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:47.739Z"
+  "coletadoEm": "2026-12-02T00:19:55.808Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4281,7 +4307,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:49.408Z"
+  "coletadoEm": "2026-12-02T00:19:57.463Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4308,7 +4334,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:51.319Z"
+  "coletadoEm": "2026-12-02T00:19:59.081Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4335,7 +4361,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:52.992Z"
+  "coletadoEm": "2026-12-02T00:20:00.740Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4362,7 +4388,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:54.693Z"
+  "coletadoEm": "2026-12-02T00:20:02.360Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4389,7 +4415,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:56.641Z"
+  "coletadoEm": "2026-12-02T00:20:04.001Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4406,7 +4432,7 @@
    "Racing",
    "Volantes e Pedais"
   ],
-  "preco": 2208.9,
+  "preco": 2077.34,
   "de": null,
   "url": "https://www.kabum.com.br/produto/134591/volante-logitech-driving-force-g920-plataforma-compativel-xbox-one-e-pc-rotacao-900graus-941-000122",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/134591/large/Volante-Logitech-Driving-Force-G920-Plataforma-Compat-vel-Xbox-One-e-PC-Rota-o-900Graus-941-000122_1793311419.jpg",
@@ -4416,7 +4442,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T07:59:58.302Z"
+  "coletadoEm": "2026-12-02T00:20:05.645Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4443,7 +4469,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:00.132Z"
+  "coletadoEm": "2026-12-02T00:20:07.246Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4470,7 +4496,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:01.927Z"
+  "coletadoEm": "2026-12-02T00:20:08.889Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4487,7 +4513,7 @@
    "Racing",
    "Volantes e Pedais"
   ],
-  "preco": 3311.91,
+  "preco": 3114.67,
   "de": null,
   "url": "https://www.kabum.com.br/produto/230074/volante-logitech-g923-ps5-ps4-pc-com-force-feedback-trueforce-941-000148",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/230074/large/Volante-Logitech-G923-Ps5-Ps4-Pc-Com-Force-Feedback-Trueforce-941-000148_1776370133.jpg",
@@ -4497,7 +4523,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:03.681Z"
+  "coletadoEm": "2026-12-02T00:20:10.545Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4524,7 +4550,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:05.343Z"
+  "coletadoEm": "2026-12-02T00:20:12.197Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4551,7 +4577,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:07.040Z"
+  "coletadoEm": "2026-12-02T00:20:13.798Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4568,7 +4594,7 @@
    "Racing",
    "Volantes e Pedais"
   ],
-  "preco": 498.19,
+  "preco": 529.99,
   "de": null,
   "url": "https://www.kabum.com.br/produto/389066/volante-dazz-force-driving-com-pedal-preto",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/389066/large/Volante-Dazz-Force-Driving-Com-Pedal-Preto_1787929715.jpg",
@@ -4578,7 +4604,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:08.745Z"
+  "coletadoEm": "2026-12-02T00:20:15.386Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4605,7 +4631,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:10.452Z"
+  "coletadoEm": "2026-12-02T00:20:16.986Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4632,7 +4658,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:12.108Z"
+  "coletadoEm": "2026-12-02T00:20:18.600Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4659,7 +4685,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:13.841Z"
+  "coletadoEm": "2026-12-02T00:20:20.221Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4686,7 +4712,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:15.545Z"
+  "coletadoEm": "2026-12-02T00:20:21.985Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4713,7 +4739,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:17.204Z"
+  "coletadoEm": "2026-12-02T00:20:23.578Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4740,7 +4766,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:18.884Z"
+  "coletadoEm": "2026-12-02T00:20:25.208Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4767,7 +4793,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:20.553Z"
+  "coletadoEm": "2026-12-02T00:20:26.798Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4794,7 +4820,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:22.227Z"
+  "coletadoEm": "2026-12-02T00:20:28.404Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4821,7 +4847,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:23.884Z"
+  "coletadoEm": "2026-12-02T00:20:30.045Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4838,7 +4864,7 @@
    "Racing",
    "Volantes e Pedais"
   ],
-  "preco": 509.99,
+  "preco": 599.99,
   "de": null,
   "url": "https://www.kabum.com.br/produto/550989/freio-de-mao-handbrake-racing-simulador-gamer-pc-windows",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/550989/large/Freio-De-M-o-Handbrake-Racing-Simulador-Gamer-PC-WINDOWS_1758727778.jpg",
@@ -4848,7 +4874,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:25.538Z"
+  "coletadoEm": "2026-12-02T00:20:31.733Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4865,7 +4891,7 @@
    "Racing",
    "Volantes e Pedais"
   ],
-  "preco": 1495.99,
+  "preco": 1759.99,
   "de": null,
   "url": "https://www.kabum.com.br/produto/550990/volante-gamer-pxn-v99-controle-driving-direcao-force-feedback",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/550990/large/Volante-Gamer-Pxn-V99-controle-Driving-Dire-o-Force-Feedback_1783965197.jpg",
@@ -4875,7 +4901,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:27.192Z"
+  "coletadoEm": "2026-12-02T00:20:34.461Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4892,7 +4918,7 @@
    "Racing",
    "Volantes e Pedais"
   ],
-  "preco": 1160.87,
+  "preco": 1091.73,
   "de": null,
   "url": "https://www.kabum.com.br/produto/616635/volante-genius-speedmaster-x2-para-pc-ps3-ps4-xbox-x-series",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/616635/large/Volante-Genius-Speedmaster-X2-Para-PC-Ps3-Ps4-XBOX-X-Series_1767811114.jpg",
@@ -4902,7 +4928,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:28.850Z"
+  "coletadoEm": "2026-12-02T00:20:36.154Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4919,7 +4945,7 @@
    "Racing",
    "Volantes e Pedais"
   ],
-  "preco": 782.76,
+  "preco": 736.14,
   "de": null,
   "url": "https://www.kabum.com.br/produto/616700/volante-genius-speedmaster-p-pc-ps3-ps4",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/616700/large/Volante-Genius-Speedmaster-P-PC-ps3-ps4_1762450425.jpg",
@@ -4929,7 +4955,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:30.515Z"
+  "coletadoEm": "2026-12-02T00:20:37.768Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4946,7 +4972,7 @@
    "Racing",
    "Volantes e Pedais"
   ],
-  "preco": 730.99,
+  "preco": 859.99,
   "de": null,
   "url": "https://www.kabum.com.br/produto/628190/controle-gamer-flight-stick-joystick-acelerador-simulador-de-voo-ergonomico",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/628190/large/Controle-Gamer-Flight-Stick-Joystick-Acelerador-Simulador-De-Voo-Ergon-mico_1746814848.jpg",
@@ -4956,7 +4982,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:32.169Z"
+  "coletadoEm": "2026-12-02T00:20:39.394Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4973,7 +4999,7 @@
    "Racing",
    "Volantes e Pedais"
   ],
-  "preco": 1062.49,
+  "preco": 1249.99,
   "de": null,
   "url": "https://www.kabum.com.br/produto/633663/volante-gamer-pxn-v9-para-ps3-ps4-xbox-e-pc-com-vibracao-e-cambio",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/633663/large/Volante-Gamer-PXN-V9-Para-PS3-PS4-Xbox-E-PC-Com-Vibra-o-E-C-mbio_1783965197.png",
@@ -4983,7 +5009,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:33.828Z"
+  "coletadoEm": "2026-12-02T00:20:41.038Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5010,7 +5036,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:35.494Z"
+  "coletadoEm": "2026-12-02T00:20:42.632Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5037,7 +5063,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:37.192Z"
+  "coletadoEm": "2026-12-02T00:20:44.279Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5064,7 +5090,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:38.889Z"
+  "coletadoEm": "2026-12-02T00:20:45.892Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5091,7 +5117,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:40.643Z"
+  "coletadoEm": "2026-12-02T00:20:47.508Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5118,7 +5144,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:42.449Z"
+  "coletadoEm": "2026-12-02T00:20:49.160Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5145,7 +5171,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:44.202Z"
+  "coletadoEm": "2026-12-02T00:20:50.772Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5171,8 +5197,8 @@
    "nome": "BAURUINFO",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:45.970Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-02T00:20:52.464Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5199,7 +5225,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:47.652Z"
+  "coletadoEm": "2026-12-02T00:20:54.123Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5226,7 +5252,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:49.303Z"
+  "coletadoEm": "2026-12-02T00:20:55.768Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5253,7 +5279,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:50.947Z"
+  "coletadoEm": "2026-12-02T00:20:57.356Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5277,7 +5303,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:52.620Z"
+  "coletadoEm": "2026-12-02T00:20:59.018Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5301,7 +5327,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:54.281Z"
+  "coletadoEm": "2026-12-02T00:21:00.646Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5325,7 +5351,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:55.952Z"
+  "coletadoEm": "2026-12-02T00:21:02.315Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5351,7 +5377,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:57.603Z"
+  "coletadoEm": "2026-12-02T00:21:03.913Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5367,7 +5393,7 @@
    "Cozinha Criativa",
    "Máquina de Gelo"
   ],
-  "preco": 765.34,
+  "preco": 831.89,
   "de": null,
   "url": "https://www.kabum.com.br/produto/183165/maquina-de-gelo-benmax-super-ice-15kg-branca-220v-bmgx15-01a",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/183165/large/M-quina-De-Gelo-Benmax-Super-Ice-15kg-Branca-220v-Bmgx15-01a_1795594720.jpg",
@@ -5377,7 +5403,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:00:59.269Z"
+  "coletadoEm": "2026-12-02T00:21:05.553Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5393,7 +5419,7 @@
    "Cozinha Criativa",
    "Máquina de Gelo"
   ],
-  "preco": 7742.9,
+  "preco": 7250.17,
   "de": null,
   "url": "https://www.kabum.com.br/produto/183212/maquina-de-gelo-benmax-super-ice-50kg-7res-inox-220v-bmgx50-07",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/183212/large/M-quina-De-Gelo-Benmax-Super-Ice-50kg-7res-Inox-220v-Bmgx50-07_1795639710.jpg",
@@ -5403,7 +5429,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:00.934Z"
+  "coletadoEm": "2026-12-02T00:21:07.144Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5429,7 +5455,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:02.663Z"
+  "coletadoEm": "2026-12-02T00:21:08.779Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5455,7 +5481,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:04.311Z"
+  "coletadoEm": "2026-12-02T00:21:10.413Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5480,8 +5506,8 @@
    "nome": "PRO4CE",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:05.966Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-02T00:21:12.016Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5507,7 +5533,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:07.627Z"
+  "coletadoEm": "2026-12-02T00:21:13.650Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5533,7 +5559,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:09.356Z"
+  "coletadoEm": "2026-12-02T00:21:15.241Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5559,7 +5585,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:11.017Z"
+  "coletadoEm": "2026-12-02T00:21:16.879Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5585,7 +5611,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:12.676Z"
+  "coletadoEm": "2026-12-02T00:21:18.490Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5601,7 +5627,7 @@
    "Cozinha Criativa",
    "Máquina de Gelo"
   ],
-  "preco": 495.46,
+  "preco": 731.28,
   "de": null,
   "url": "https://www.kabum.com.br/produto/456805/maquina-de-gelo-12kg-tronos-b12-silver-2-litros-110v-box",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/456805/large/Maquina-De-Gelo-12kg-Tronos-B12-silver-2-Litros-110v-Box_1775056713.jpg",
@@ -5611,7 +5637,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:14.323Z"
+  "coletadoEm": "2026-12-02T00:21:20.114Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5637,7 +5663,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:15.980Z"
+  "coletadoEm": "2026-12-02T00:21:21.762Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5663,7 +5689,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:17.645Z"
+  "coletadoEm": "2026-12-02T00:21:23.358Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5689,7 +5715,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:19.310Z"
+  "coletadoEm": "2026-12-02T00:21:25.049Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5715,7 +5741,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:20.976Z"
+  "coletadoEm": "2026-12-02T00:21:26.648Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5741,7 +5767,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:22.708Z"
+  "coletadoEm": "2026-12-02T00:21:28.348Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5767,7 +5793,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:24.402Z"
+  "coletadoEm": "2026-12-02T00:21:29.940Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5793,7 +5819,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:26.056Z"
+  "coletadoEm": "2026-12-02T00:21:31.534Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5819,7 +5845,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:27.710Z"
+  "coletadoEm": "2026-12-02T00:21:33.212Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5835,7 +5861,7 @@
    "Cozinha Criativa",
    "Máquina de Gelo"
   ],
-  "preco": 623.75,
+  "preco": 499,
   "de": null,
   "url": "https://www.kabum.com.br/produto/957014/maquina-de-gelo-hq-12kg-turbo-ice-premium-inox-hq-mg12kgdp-220v",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/957014/large/M-quina-De-Gelo-Hq-12kg-Turbo-Ice-Premium-Inox-Hq-mg12kgdp-220v_1794890612.jpg",
@@ -5845,7 +5871,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:29.390Z"
+  "coletadoEm": "2026-12-02T00:21:34.847Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5861,7 +5887,7 @@
    "Cozinha Criativa",
    "Máquina de Gelo"
   ],
-  "preco": 623.75,
+  "preco": 499,
   "de": null,
   "url": "https://www.kabum.com.br/produto/957015/maquina-de-gelo-hq-12kg-turbo-ice-premium-inox-hq-mg12kgdp-127v",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/957015/large/M-quina-De-Gelo-Hq-12kg-Turbo-Ice-Premium-Inox-Hq-mg12kgdp-127v_1794861522.jpg",
@@ -5871,7 +5897,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:31.338Z"
+  "coletadoEm": "2026-12-02T00:21:36.472Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5897,7 +5923,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:33.041Z"
+  "coletadoEm": "2026-12-02T00:21:38.097Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5922,7 +5948,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:38.099Z"
+  "coletadoEm": "2026-12-02T00:21:42.887Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5947,7 +5973,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:39.756Z"
+  "coletadoEm": "2026-12-02T00:21:44.500Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5972,7 +5998,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:41.413Z"
+  "coletadoEm": "2026-12-02T00:21:46.095Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5996,8 +6022,8 @@
    "nome": "Magalu",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:43.085Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-02T00:21:47.750Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6012,7 +6038,7 @@
    "Eletroportáteis",
    "Cafeteiras"
   ],
-  "preco": 172.85,
+  "preco": 181.29,
   "de": 261.51,
   "url": "https://www.kabum.com.br/produto/471360/cafeteira-portatil-manual-tramontina-coffee-tea",
   "img": "https://images.kabum.com.br/produtos/fotos/magalu/471360/Cafeteira-Port-til-Manual-Tramontina-Coffee-Tea_1687263801_g.jpg",
@@ -6022,7 +6048,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:44.731Z"
+  "coletadoEm": "2026-12-02T00:21:49.263Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6047,7 +6073,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:46.412Z"
+  "coletadoEm": "2026-12-02T00:21:50.848Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6072,7 +6098,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:48.133Z"
+  "coletadoEm": "2026-12-02T00:21:52.486Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6098,7 +6124,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:50.018Z"
+  "coletadoEm": "2026-12-02T00:21:54.080Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6124,7 +6150,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:51.773Z"
+  "coletadoEm": "2026-12-02T00:21:55.772Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6150,7 +6176,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:53.449Z"
+  "coletadoEm": "2026-12-02T00:21:57.401Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6176,7 +6202,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:55.123Z"
+  "coletadoEm": "2026-12-02T00:21:58.998Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6202,7 +6228,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:56.837Z"
+  "coletadoEm": "2026-12-02T00:22:00.588Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6228,7 +6254,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:01:58.489Z"
+  "coletadoEm": "2026-12-02T00:22:02.184Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6252,7 +6278,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:00.186Z"
+  "coletadoEm": "2026-12-02T00:22:03.848Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6276,7 +6302,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:01.988Z"
+  "coletadoEm": "2026-12-02T00:22:05.461Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6291,17 +6317,17 @@
    "Automação",
    "PDV"
   ],
-  "preco": 855.29,
+  "preco": 959.29,
   "de": null,
   "url": "https://www.kabum.com.br/produto/323923/teclado-gertec-programavel-para-pdv-55-teclas-ps2",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/323923/large/Teclado-Para-Pdv-Gertec-Tec-55-55-Teclas-Usb-Sem-Display-Preto_1793999015.jpg",
   "vendedor": {
    "oficial": false,
-   "nome": "AQUI QUE TEM",
+   "nome": "Bits \\u0026 Bytes",
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:03.674Z"
+  "coletadoEm": "2026-12-02T00:22:07.132Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6326,7 +6352,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:05.373Z"
+  "coletadoEm": "2026-12-02T00:22:08.745Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6351,7 +6377,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:07.130Z"
+  "coletadoEm": "2026-12-02T00:22:10.398Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6376,7 +6402,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:08.867Z"
+  "coletadoEm": "2026-12-02T00:22:11.984Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6401,7 +6427,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:10.566Z"
+  "coletadoEm": "2026-12-02T00:22:13.608Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6427,7 +6453,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:12.356Z"
+  "coletadoEm": "2026-12-02T00:22:15.206Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6453,7 +6479,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:14.022Z"
+  "coletadoEm": "2026-12-02T00:22:16.809Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6479,7 +6505,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:15.677Z"
+  "coletadoEm": "2026-12-02T00:22:18.420Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6505,7 +6531,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:17.361Z"
+  "coletadoEm": "2026-12-02T00:22:20.013Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6531,7 +6557,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:19.012Z"
+  "coletadoEm": "2026-12-02T00:22:21.597Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6557,7 +6583,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:20.677Z"
+  "coletadoEm": "2026-12-02T00:22:23.236Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6582,8 +6608,8 @@
    "nome": "PRO4CE",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:22.443Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-02T00:22:24.836Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6609,7 +6635,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:24.133Z"
+  "coletadoEm": "2026-12-02T00:22:26.437Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6635,7 +6661,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:25.789Z"
+  "coletadoEm": "2026-12-02T00:22:28.124Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6660,8 +6686,8 @@
    "nome": "PRO4CE",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:27.486Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-02T00:22:29.737Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6687,7 +6713,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:29.140Z"
+  "coletadoEm": "2026-12-02T00:22:31.378Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6713,7 +6739,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:31.099Z"
+  "coletadoEm": "2026-12-02T00:22:33.056Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6739,7 +6765,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:32.774Z"
+  "coletadoEm": "2026-12-02T00:22:34.684Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6765,7 +6791,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:34.465Z"
+  "coletadoEm": "2026-12-02T00:22:36.275Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6791,7 +6817,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:36.374Z"
+  "coletadoEm": "2026-12-02T00:22:37.882Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6817,7 +6843,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:38.065Z"
+  "coletadoEm": "2026-12-02T00:22:39.473Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6843,7 +6869,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:39.753Z"
+  "coletadoEm": "2026-12-02T00:22:41.074Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6869,7 +6895,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:41.461Z"
+  "coletadoEm": "2026-12-02T00:22:42.688Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6895,7 +6921,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:43.129Z"
+  "coletadoEm": "2026-12-02T00:22:44.284Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6921,7 +6947,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:44.787Z"
+  "coletadoEm": "2026-12-02T00:22:45.895Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6947,7 +6973,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:46.454Z"
+  "coletadoEm": "2026-12-02T00:22:47.494Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6973,7 +6999,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:48.198Z"
+  "coletadoEm": "2026-12-02T00:22:49.110Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6999,7 +7025,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:49.873Z"
+  "coletadoEm": "2026-12-02T00:22:50.743Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7025,7 +7051,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:51.541Z"
+  "coletadoEm": "2026-12-02T00:22:52.339Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7051,7 +7077,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:53.265Z"
+  "coletadoEm": "2026-12-02T00:22:53.946Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7077,7 +7103,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:54.922Z"
+  "coletadoEm": "2026-12-02T00:22:55.553Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7103,7 +7129,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:56.636Z"
+  "coletadoEm": "2026-12-02T00:22:57.202Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7129,7 +7155,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:02:58.293Z"
+  "coletadoEm": "2026-12-02T00:22:58.895Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7155,7 +7181,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:00.009Z"
+  "coletadoEm": "2026-12-02T00:23:00.515Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7181,7 +7207,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:01.661Z"
+  "coletadoEm": "2026-12-02T00:23:02.119Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7207,7 +7233,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:03.332Z"
+  "coletadoEm": "2026-12-02T00:23:03.712Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7232,8 +7258,8 @@
    "nome": "Loja Zebra",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:05.008Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-02T00:23:05.342Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7259,7 +7285,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:06.681Z"
+  "coletadoEm": "2026-12-02T00:23:06.938Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7284,8 +7310,8 @@
    "nome": "WEBCONTINENTAL MARKETPLACE",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:08.345Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-02T00:23:08.538Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7310,8 +7336,8 @@
    "nome": "WEBCONTINENTAL MARKETPLACE",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:10.023Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-02T00:23:10.303Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7337,7 +7363,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:11.665Z"
+  "coletadoEm": "2026-12-02T00:23:11.901Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7363,7 +7389,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:13.314Z"
+  "coletadoEm": "2026-12-02T00:23:13.496Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7389,7 +7415,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:15.084Z"
+  "coletadoEm": "2026-12-02T00:23:15.231Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7415,7 +7441,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:16.735Z"
+  "coletadoEm": "2026-12-02T00:23:16.847Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7441,7 +7467,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:18.450Z"
+  "coletadoEm": "2026-12-02T00:23:18.449Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7467,7 +7493,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:20.174Z"
+  "coletadoEm": "2026-12-02T00:23:20.118Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7493,7 +7519,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:21.822Z"
+  "coletadoEm": "2026-12-02T00:23:21.710Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7519,7 +7545,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:23.525Z"
+  "coletadoEm": "2026-12-02T00:23:23.334Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7545,7 +7571,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:25.187Z"
+  "coletadoEm": "2026-12-02T00:23:24.930Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7571,7 +7597,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:26.843Z"
+  "coletadoEm": "2026-12-02T00:23:26.518Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7597,7 +7623,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:28.492Z"
+  "coletadoEm": "2026-12-02T00:23:28.150Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7623,7 +7649,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:30.301Z"
+  "coletadoEm": "2026-12-02T00:23:29.835Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7649,7 +7675,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:32.005Z"
+  "coletadoEm": "2026-12-02T00:23:31.486Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7675,7 +7701,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:33.705Z"
+  "coletadoEm": "2026-12-02T00:23:33.115Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7701,7 +7727,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:35.352Z"
+  "coletadoEm": "2026-12-02T00:23:34.781Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7727,7 +7753,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:37.089Z"
+  "coletadoEm": "2026-12-02T00:23:36.395Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7753,7 +7779,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:38.802Z"
+  "coletadoEm": "2026-12-02T00:23:38.004Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7779,6 +7805,6 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-01T08:03:40.503Z"
+  "coletadoEm": "2026-12-02T00:23:39.690Z"
  }
 ]
