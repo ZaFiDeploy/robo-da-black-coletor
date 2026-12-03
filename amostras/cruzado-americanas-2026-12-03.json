@@ -406,5 +406,29 @@
    "disponivel": true,
    "coletadoEm": "2026-12-03T05:58:55.466Z"
   }
+ },
+ {
+  "url": "https://www.decathlon.com.br/whey-100--pure-18kg-pouch-integralmedica-2145218940/p",
+  "loja": "Decathlon",
+  "titulo": "Whey 100% Pure 1,8kg Pouch Integralmedica",
+  "preco": 365.89,
+  "de": 659.9,
+  "ean": "7896311761753",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Whey Protein Concentrado Integralmédica 100% Pure - 1,8kg Chocolate Natural",
+   "ean": "7896311761753",
+   "marca": "Integralmédica",
+   "modelo": "230297200",
+   "preco": 373.73,
+   "de": 600,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/whey-protein-concentrado-integralmedica-100--pure---18kg-chocolate-natural-8340994/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37212976/image-de0caeb81a314ba5b3a32c5e54da4ca3.jpg?v=639033151960470000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-03T19:27:53.610Z"
+  }
  }
 ]
