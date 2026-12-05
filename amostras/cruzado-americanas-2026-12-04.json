@@ -406,5 +406,53 @@
    "disponivel": true,
    "coletadoEm": "2026-12-04T06:44:58.837Z"
   }
+ },
+ {
+  "url": "https://www.cobasi.com.br/antipulgas-simparic-10-1-a-20--kg-zoetis-3823562/p",
+  "loja": "Cobasi",
+  "titulo": "Antipulgas Simparic 40mg para Cães 10 a 20kg",
+  "preco": 80.9,
+  "de": 134.99,
+  "ean": "7898049719488",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Simparic Antipulgas e Carrapatos Cães 10,1 A 20Kg",
+   "ean": "7898049719488",
+   "marca": null,
+   "modelo": "5252696278",
+   "preco": 99.99,
+   "de": null,
+   "vendedor": "Tudo de Bicho II",
+   "url": "https://www.americanas.com.br/simparic-antipulgas-e-carrapatos-caes-10-1-a-20kg-5252696227/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/27456264/5252696227_1_xlarge.jpg?v=638755618084900000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-05T00:34:23.176Z"
+  }
+ },
+ {
+  "url": "https://www.decathlon.com.br/bicicleta-infantil-colli-triciclo-aro-12-com-cestinha-2146053909/p",
+  "loja": "Decathlon",
+  "titulo": "Bicicleta Infantil Colli Triciclo Aro 12 Com Cestinha",
+  "preco": 359.9,
+  "de": 570,
+  "ean": "7908319035108",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Triciclo Infantil a Pedal Colli Little Rosa e Preto",
+   "ean": "7908319035108",
+   "marca": "Colli",
+   "modelo": "240451100",
+   "preco": 259.9,
+   "de": 324.99,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/triciclo-infantil-de-pedal-little-colli--8368579/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37425069/image-553c5ab51e334a6cb4d2135e74093fe8.jpg?v=639120489080200000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-05T00:36:54.390Z"
+  }
  }
 ]

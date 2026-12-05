@@ -1,36 +1,36 @@
 {
- "geradoEm": "2026-12-04T06:45:02.021Z",
- "checadoEm": "04/12, 03:45",
- "total": 12589,
- "monitorados": 25205,
+ "geradoEm": "2026-12-05T00:37:04.994Z",
+ "checadoEm": "04/12, 21:37",
+ "total": 12790,
+ "monitorados": 25743,
  "lojasMonitoradas": [
-  "Renner",
   "Decathlon",
+  "KaBuM!",
+  "Renner",
   "Ri Happy",
   "Polishop",
   "Americanas",
   "Mercado Livre",
-  "KaBuM!",
   "Cobasi",
   "Tok&Stok",
   "Carrefour"
  ],
- "checadas": 523,
+ "checadas": 535,
  "porClasse": {
-  "imperdivel": 36,
+  "imperdivel": 42,
   "otimo": 61,
   "bom": 82,
-  "nao_checado": 12066,
-  "falso": 344
+  "nao_checado": 12255,
+  "falso": 350
  },
  "lojas": [
-  "Renner",
   "Decathlon",
+  "KaBuM!",
+  "Renner",
   "Ri Happy",
   "Polishop",
   "Americanas",
   "Mercado Livre",
-  "KaBuM!",
   "Cobasi",
   "Tok&Stok"
  ],
@@ -42,49 +42,51 @@
   292865854
  ],
  "porDepartamento": {
-  "outros": {
-   "nome": "Outros",
-   "arquivo": "ofertas-outros.json",
-   "n": 2662,
-   "checadas": 52,
-   "lojas": [
-    "Renner",
-    "Ri Happy",
-    "Americanas",
-    "Decathlon",
-    "Polishop"
-   ]
-  },
   "MLB1430": {
    "nome": "Calçados, Roupas e Bolsas",
    "arquivo": "ofertas-MLB1430.json",
-   "n": 6052,
-   "checadas": 118,
+   "n": 6174,
+   "checadas": 123,
    "lojas": [
     "Decathlon",
     "Renner",
-    "Ri Happy",
     "Americanas",
     "Mercado Livre",
+    "Ri Happy",
+    "Polishop"
+   ]
+  },
+  "outros": {
+   "nome": "Outros",
+   "arquivo": "ofertas-outros.json",
+   "n": 2699,
+   "checadas": 54,
+   "lojas": [
+    "KaBuM!",
+    "Renner",
+    "Ri Happy",
+    "Americanas",
+    "Decathlon",
     "Polishop"
    ]
   },
   "MLB1246": {
    "nome": "Beleza e Cuidado Pessoal",
    "arquivo": "ofertas-MLB1246.json",
-   "n": 403,
-   "checadas": 15,
+   "n": 411,
+   "checadas": 16,
    "lojas": [
     "Polishop",
     "Mercado Livre",
     "Renner",
-    "Decathlon"
+    "Decathlon",
+    "Americanas"
    ]
   },
   "MLB1132": {
    "nome": "Brinquedos e Hobbies",
    "arquivo": "ofertas-MLB1132.json",
-   "n": 128,
+   "n": 137,
    "checadas": 30,
    "lojas": [
     "Americanas",
@@ -96,8 +98,8 @@
   "MLB5726": {
    "nome": "Eletrodomésticos",
    "arquivo": "ofertas-MLB5726.json",
-   "n": 81,
-   "checadas": 35,
+   "n": 86,
+   "checadas": 40,
    "lojas": [
     "Mercado Livre",
     "KaBuM!",
@@ -111,7 +113,7 @@
   "MLB1403": {
    "nome": "Alimentos e Bebidas",
    "arquivo": "ofertas-MLB1403.json",
-   "n": 66,
+   "n": 68,
    "checadas": 3,
    "lojas": [
     "Mercado Livre",
@@ -139,7 +141,7 @@
   "MLB1574": {
    "nome": "Casa, Móveis e Decoração",
    "arquivo": "ofertas-MLB1574.json",
-   "n": 346,
+   "n": 350,
    "checadas": 75,
    "lojas": [
     "Tok&Stok",
@@ -155,7 +157,7 @@
   "MLB1276": {
    "nome": "Esportes e Fitness",
    "arquivo": "ofertas-MLB1276.json",
-   "n": 123,
+   "n": 129,
    "checadas": 2,
    "lojas": [
     "Americanas",
@@ -191,8 +193,8 @@
   "MLB1648": {
    "nome": "Informática",
    "arquivo": "ofertas-MLB1648.json",
-   "n": 1273,
-   "checadas": 91,
+   "n": 1270,
+   "checadas": 90,
    "lojas": [
     "KaBuM!",
     "Mercado Livre",
@@ -204,7 +206,7 @@
    "nome": "Games",
    "arquivo": "ofertas-MLB1144.json",
    "n": 65,
-   "checadas": 8,
+   "checadas": 9,
    "lojas": [
     "KaBuM!",
     "Renner",
@@ -215,8 +217,8 @@
   "MLB264586": {
    "nome": "Saúde",
    "arquivo": "ofertas-MLB264586.json",
-   "n": 162,
-   "checadas": 7,
+   "n": 168,
+   "checadas": 6,
    "lojas": [
     "Americanas",
     "Decathlon",
@@ -240,7 +242,7 @@
   "MLB1500": {
    "nome": "Construção",
    "arquivo": "ofertas-MLB1500.json",
-   "n": 103,
+   "n": 104,
    "checadas": 4,
    "lojas": [
     "KaBuM!",
@@ -253,7 +255,7 @@
   "MLB1384": {
    "nome": "Bebês",
    "arquivo": "ofertas-MLB1384.json",
-   "n": 58,
+   "n": 59,
    "checadas": 3,
    "lojas": [
     "Americanas",
@@ -265,7 +267,7 @@
   "MLB3937": {
    "nome": "Joias e Relógios",
    "arquivo": "ofertas-MLB3937.json",
-   "n": 612,
+   "n": 615,
    "checadas": 0,
    "lojas": [
     "Decathlon",
