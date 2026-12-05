@@ -382,5 +382,53 @@
    "disponivel": true,
    "coletadoEm": "2026-12-05T15:07:04.734Z"
   }
+ },
+ {
+  "url": "https://www.rihappy.com.br/conjunto-massa-de-modelar---play-doh---bronto-pescocao---dino-crew---70g---hasbro/p",
+  "loja": "Ri Happy",
+  "titulo": "Conjunto Massa de Modelar - Play-Doh - Bronto Pescoção - Dino Crew - 70g - Hasbro",
+  "preco": 80.99,
+  "de": 129.99,
+  "ean": "5010993805945",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Kit Massinha Infantil Play-Doh Dino Crew Bronto Pescoção Hasbro 70g",
+   "ean": "5010993805945",
+   "marca": "Hasbro",
+   "modelo": "234518700",
+   "preco": 59.9,
+   "de": 139.99,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/massinha-play-doh-dino-crew-bronto-pescocao-8327902/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37134507/image-42443daea6d54baaa43cae3885f8dcbd.jpg?v=639011367593900000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-05T23:54:35.898Z"
+  }
+ },
+ {
+  "url": "https://www.rihappy.com.br/piscina-de-bolinhas-da-hot-wheels-inflavel-com-25-bolinhas-fun-/p",
+  "loja": "Ri Happy",
+  "titulo": "Piscina de Bolinhas da Hot Wheels - Inflável Com 25 Bolinhas - Fun",
+  "preco": 93.99,
+  "de": 149.99,
+  "ean": "7898039603865",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Piscina de Bolinha Infantil Hot Wheels FUN Divirta-se Inflável com 25 Bolinhas Azul",
+   "ean": "7898039603865",
+   "marca": "FUN Divirta-se",
+   "modelo": "181302100",
+   "preco": 119.9,
+   "de": 294.9,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/piscina-de-bolinha-hot-wheels-25-bolinhas-8329886/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37150426/image-542e6eaeff7844a3a3beac6cd34aeb6d.jpg?v=639011538621370000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-05T23:54:59.572Z"
+  }
  }
 ]
