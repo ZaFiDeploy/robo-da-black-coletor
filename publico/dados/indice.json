@@ -1,8 +1,8 @@
 {
- "geradoEm": "2026-12-05T23:55:00.502Z",
- "checadoEm": "05/12, 20:55",
- "total": 13146,
- "monitorados": 26460,
+ "geradoEm": "2026-12-06T15:05:15.730Z",
+ "checadoEm": "06/12, 12:05",
+ "total": 13272,
+ "monitorados": 26871,
  "lojasMonitoradas": [
   "Decathlon",
   "KaBuM!",
@@ -18,10 +18,10 @@
  "checadas": 542,
  "porClasse": {
   "imperdivel": 42,
-  "otimo": 61,
+  "otimo": 62,
   "bom": 84,
-  "nao_checado": 12604,
-  "falso": 355
+  "nao_checado": 12730,
+  "falso": 354
  },
  "lojas": [
   "Decathlon",
@@ -45,7 +45,7 @@
   "MLB1430": {
    "nome": "Calçados, Roupas e Bolsas",
    "arquivo": "ofertas-MLB1430.json",
-   "n": 6406,
+   "n": 6469,
    "checadas": 132,
    "lojas": [
     "Decathlon",
@@ -59,7 +59,7 @@
   "outros": {
    "nome": "Outros",
    "arquivo": "ofertas-outros.json",
-   "n": 2780,
+   "n": 2826,
    "checadas": 55,
    "lojas": [
     "KaBuM!",
@@ -73,7 +73,7 @@
   "MLB1246": {
    "nome": "Beleza e Cuidado Pessoal",
    "arquivo": "ofertas-MLB1246.json",
-   "n": 423,
+   "n": 430,
    "checadas": 16,
    "lojas": [
     "Polishop",
@@ -86,7 +86,7 @@
   "MLB1132": {
    "nome": "Brinquedos e Hobbies",
    "arquivo": "ofertas-MLB1132.json",
-   "n": 137,
+   "n": 138,
    "checadas": 30,
    "lojas": [
     "Americanas",
@@ -126,7 +126,7 @@
   "MLB1071": {
    "nome": "Pet Shop",
    "arquivo": "ofertas-MLB1071.json",
-   "n": 185,
+   "n": 186,
    "checadas": 68,
    "lojas": [
     "Cobasi",
@@ -205,7 +205,7 @@
   "MLB1648": {
    "nome": "Informática",
    "arquivo": "ofertas-MLB1648.json",
-   "n": 1267,
+   "n": 1264,
    "checadas": 88,
    "lojas": [
     "KaBuM!",
@@ -242,7 +242,7 @@
   "MLB1500": {
    "nome": "Construção",
    "arquivo": "ofertas-MLB1500.json",
-   "n": 105,
+   "n": 109,
    "checadas": 4,
    "lojas": [
     "KaBuM!",
@@ -267,7 +267,7 @@
   "MLB3937": {
    "nome": "Joias e Relógios",
    "arquivo": "ofertas-MLB3937.json",
-   "n": 640,
+   "n": 645,
    "checadas": 0,
    "lojas": [
     "Decathlon",
@@ -278,12 +278,13 @@
   "MLB1368": {
    "nome": "Arte, Papelaria e Armarinho",
    "arquivo": "ofertas-MLB1368.json",
-   "n": 54,
+   "n": 56,
    "checadas": 0,
    "lojas": [
     "Renner",
     "Mercado Livre",
-    "Decathlon"
+    "Decathlon",
+    "Ri Happy"
    ]
   },
   "MLB1039": {
