@@ -2,58 +2,6 @@
  {
   "fonte": "sitemap-kabum",
   "loja": "KaBuM!",
-  "titulo": "Ventoinha Corsair QL Series, 120mm, RGB, Preto - CO-9050097",
-  "ean": null,
-  "marca": "Corsair",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 109.99,
-  "de": 164.44,
-  "url": "https://www.kabum.com.br/produto/108137/ventoinha-corsair-ql-series-120mm-rgb-preto-co-9050097",
-  "img": "https://images.kabum.com.br/produtos/fotos/108137/cooler-fan-corsair-qlseries-rgb-120mm-co-9050097-ww_1575571903_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:19.319Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Cooler FAN XPG, 120mm - VENTO120-BKCWW",
-  "ean": null,
-  "marca": "XPG",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 19.99,
-  "de": null,
-  "url": "https://www.kabum.com.br/produto/121365/cooler-fan-xpg-120mm-vento120-bkcww",
-  "img": "https://images.kabum.com.br/produtos/fotos/121365/cooler-fan-xpg-120mm-vento120-bkcww_1598974159_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:20.977Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
   "titulo": "Ventoinha Noctua NF-A12x15 PWM, 120mm, Preto - CH.BK.S",
   "ean": null,
   "marca": "Noctua",
@@ -80,6 +28,58 @@
  {
   "fonte": "sitemap-kabum",
   "loja": "KaBuM!",
+  "titulo": "Ventoinha Corsair QL Series, 120mm, RGB, Preto - CO-9050097",
+  "ean": null,
+  "marca": "Corsair",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 109.99,
+  "de": 164.44,
+  "url": "https://www.kabum.com.br/produto/108137/ventoinha-corsair-ql-series-120mm-rgb-preto-co-9050097",
+  "img": "https://images.kabum.com.br/produtos/fotos/108137/cooler-fan-corsair-qlseries-rgb-120mm-co-9050097-ww_1575571903_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-06T23:38:22.570Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Cooler FAN XPG, 120mm - VENTO120-BKCWW",
+  "ean": null,
+  "marca": "XPG",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 19.99,
+  "de": null,
+  "url": "https://www.kabum.com.br/produto/121365/cooler-fan-xpg-120mm-vento120-bkcww",
+  "img": "https://images.kabum.com.br/produtos/fotos/121365/cooler-fan-xpg-120mm-vento120-bkcww_1598974159_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-06T23:38:24.168Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
   "titulo": "Ventoinha Noctua Redux Edition, 120mm, Cinza - NF-S12B redux-1200 PWM",
   "ean": null,
   "marca": "Noctua",
@@ -101,7 +101,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:24.464Z"
+  "coletadoEm": "2026-12-06T23:38:25.803Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -127,7 +127,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:26.185Z"
+  "coletadoEm": "2026-12-06T23:38:27.500Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -153,7 +153,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:27.890Z"
+  "coletadoEm": "2026-12-06T23:38:29.235Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -179,7 +179,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:29.664Z"
+  "coletadoEm": "2026-12-06T23:38:30.846Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -205,7 +205,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:31.347Z"
+  "coletadoEm": "2026-12-06T23:38:32.743Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -231,7 +231,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:33.073Z"
+  "coletadoEm": "2026-12-06T23:38:34.351Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -257,7 +257,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:34.835Z"
+  "coletadoEm": "2026-12-06T23:38:35.976Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -283,7 +283,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:36.554Z"
+  "coletadoEm": "2026-12-06T23:38:37.591Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -309,7 +309,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:38.220Z"
+  "coletadoEm": "2026-12-06T23:38:39.286Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -335,7 +335,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:39.900Z"
+  "coletadoEm": "2026-12-06T23:38:40.990Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -361,7 +361,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:41.712Z"
+  "coletadoEm": "2026-12-06T23:38:42.614Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -387,7 +387,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:43.604Z"
+  "coletadoEm": "2026-12-06T23:38:44.286Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -413,7 +413,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:45.276Z"
+  "coletadoEm": "2026-12-06T23:38:45.936Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -439,7 +439,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:46.960Z"
+  "coletadoEm": "2026-12-06T23:38:47.571Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -465,7 +465,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:48.663Z"
+  "coletadoEm": "2026-12-06T23:38:49.224Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -491,7 +491,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:50.332Z"
+  "coletadoEm": "2026-12-06T23:38:50.885Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -517,7 +517,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:51.992Z"
+  "coletadoEm": "2026-12-06T23:38:52.513Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -543,7 +543,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:53.699Z"
+  "coletadoEm": "2026-12-06T23:38:54.147Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -569,7 +569,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:55.513Z"
+  "coletadoEm": "2026-12-06T23:38:55.770Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -595,7 +595,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:57.264Z"
+  "coletadoEm": "2026-12-06T23:38:57.410Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -621,7 +621,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:39:59.014Z"
+  "coletadoEm": "2026-12-06T23:38:59.114Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -647,7 +647,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:00.709Z"
+  "coletadoEm": "2026-12-06T23:39:00.721Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -673,7 +673,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:02.439Z"
+  "coletadoEm": "2026-12-06T23:39:02.410Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -699,7 +699,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:04.140Z"
+  "coletadoEm": "2026-12-06T23:39:04.006Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -725,7 +725,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:05.856Z"
+  "coletadoEm": "2026-12-06T23:39:05.655Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -751,7 +751,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:07.545Z"
+  "coletadoEm": "2026-12-06T23:39:07.259Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -777,7 +777,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:09.194Z"
+  "coletadoEm": "2026-12-06T23:39:08.876Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -803,7 +803,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:10.986Z"
+  "coletadoEm": "2026-12-06T23:39:10.538Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -829,7 +829,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:12.719Z"
+  "coletadoEm": "2026-12-06T23:39:12.144Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -856,7 +856,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:14.397Z"
+  "coletadoEm": "2026-12-06T23:39:13.787Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -883,7 +883,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:16.064Z"
+  "coletadoEm": "2026-12-06T23:39:15.410Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -910,7 +910,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:17.741Z"
+  "coletadoEm": "2026-12-06T23:39:17.065Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -937,7 +937,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:19.406Z"
+  "coletadoEm": "2026-12-06T23:39:18.755Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -964,7 +964,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:21.046Z"
+  "coletadoEm": "2026-12-06T23:39:20.378Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -991,7 +991,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:22.798Z"
+  "coletadoEm": "2026-12-06T23:39:22.053Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1018,7 +1018,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-06T14:40:24.619Z"
+  "coletadoEm": "2026-12-06T23:39:23.669Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1045,7 +1045,34 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:26.264Z"
+  "coletadoEm": "2026-12-06T23:39:25.273Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Kit Ventoinhas Liketec Colorful, 120mm, 3x Fans, RGB, Com Controladora e Controle, 6 Pinos - LF-KITRGB-COLORFUL-2025",
+  "ean": null,
+  "marca": "Liketec",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN/120 mm",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN",
+   "120 mm"
+  ],
+  "preco": 89.99,
+  "de": null,
+  "url": "https://www.kabum.com.br/produto/495993/kit-ventoinha-liketec-colorful-120mm-3x-fans-rgb-com-controladora-e-controle-6-pinos-lf-kitrgb-colorful-2025",
+  "img": "https://images.kabum.com.br/produtos/fotos/495993/kit-cooler-liketec-colorful-120mm-3x-fans-rgb-com-controladora-e-controle-6-pinos-lf-kitrgb-colorful-2025_1794859474_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-06T23:39:26.962Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1071,7 +1098,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:27.938Z"
+  "coletadoEm": "2026-12-06T23:39:28.616Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1097,7 +1124,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:29.589Z"
+  "coletadoEm": "2026-12-06T23:39:30.214Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1123,7 +1150,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:31.386Z"
+  "coletadoEm": "2026-12-06T23:39:31.827Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1149,7 +1176,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:33.095Z"
+  "coletadoEm": "2026-12-06T23:39:33.442Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1175,7 +1202,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:34.769Z"
+  "coletadoEm": "2026-12-06T23:39:35.083Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1201,7 +1228,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:36.462Z"
+  "coletadoEm": "2026-12-06T23:39:36.739Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1217,8 +1244,8 @@
    "Headset Gamer",
    "Com Fio"
   ],
-  "preco": 419.99,
-  "de": 694,
+  "preco": 589.9,
+  "de": null,
   "url": "https://www.kabum.com.br/produto/113389/headset-gamer-jbl-quantum-400-rgb-drivers-50mm-preto-28913166",
   "img": "https://images.kabum.com.br/produtos/fotos/113389/headset-gamer-jbl-quantum-400-rgb-drivers-50mm-preto-28913166_1590502248_g.jpg",
   "vendedor": {
@@ -1227,7 +1254,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:38.178Z"
+  "coletadoEm": "2026-12-06T23:39:38.374Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1253,7 +1280,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:39.841Z"
+  "coletadoEm": "2026-12-06T23:39:39.991Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1279,7 +1306,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:41.552Z"
+  "coletadoEm": "2026-12-06T23:39:41.616Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1305,7 +1332,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:43.277Z"
+  "coletadoEm": "2026-12-06T23:39:43.225Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1331,7 +1358,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:44.991Z"
+  "coletadoEm": "2026-12-06T23:39:44.852Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1357,7 +1384,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:46.669Z"
+  "coletadoEm": "2026-12-06T23:39:46.489Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1383,7 +1410,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:48.488Z"
+  "coletadoEm": "2026-12-06T23:39:48.128Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1409,7 +1436,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:50.649Z"
+  "coletadoEm": "2026-12-06T23:39:49.742Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1435,7 +1462,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:52.451Z"
+  "coletadoEm": "2026-12-06T23:39:51.373Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1461,7 +1488,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:54.142Z"
+  "coletadoEm": "2026-12-06T23:39:53.021Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1487,7 +1514,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:55.933Z"
+  "coletadoEm": "2026-12-06T23:39:54.660Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1513,7 +1540,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:57.604Z"
+  "coletadoEm": "2026-12-06T23:39:56.268Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1539,7 +1566,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:40:59.358Z"
+  "coletadoEm": "2026-12-06T23:39:57.949Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1565,7 +1592,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:01.055Z"
+  "coletadoEm": "2026-12-06T23:39:59.723Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1591,7 +1618,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:02.976Z"
+  "coletadoEm": "2026-12-06T23:40:01.344Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1617,7 +1644,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:04.766Z"
+  "coletadoEm": "2026-12-06T23:40:02.997Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1643,7 +1670,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:06.447Z"
+  "coletadoEm": "2026-12-06T23:40:04.630Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1669,7 +1696,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:08.171Z"
+  "coletadoEm": "2026-12-06T23:40:06.269Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1695,7 +1722,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:09.961Z"
+  "coletadoEm": "2026-12-06T23:40:08.010Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1721,7 +1748,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:11.656Z"
+  "coletadoEm": "2026-12-06T23:40:09.619Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1747,7 +1774,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:13.314Z"
+  "coletadoEm": "2026-12-06T23:40:11.330Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1773,7 +1800,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:15.054Z"
+  "coletadoEm": "2026-12-06T23:40:13.077Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1799,7 +1826,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:16.728Z"
+  "coletadoEm": "2026-12-06T23:40:14.758Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1825,7 +1852,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:18.558Z"
+  "coletadoEm": "2026-12-06T23:40:16.378Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1851,7 +1878,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:20.226Z"
+  "coletadoEm": "2026-12-06T23:40:17.993Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1877,7 +1904,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:21.902Z"
+  "coletadoEm": "2026-12-06T23:40:19.632Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1903,7 +1930,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:23.620Z"
+  "coletadoEm": "2026-12-06T23:40:21.245Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1929,7 +1956,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:25.329Z"
+  "coletadoEm": "2026-12-06T23:40:22.879Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1955,7 +1982,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:27.114Z"
+  "coletadoEm": "2026-12-06T23:40:24.588Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1981,7 +2008,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:28.844Z"
+  "coletadoEm": "2026-12-06T23:40:26.313Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2007,7 +2034,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:30.566Z"
+  "coletadoEm": "2026-12-06T23:40:27.940Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2033,7 +2060,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:32.264Z"
+  "coletadoEm": "2026-12-06T23:40:29.574Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2059,7 +2086,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:33.964Z"
+  "coletadoEm": "2026-12-06T23:40:31.297Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2085,7 +2112,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:35.672Z"
+  "coletadoEm": "2026-12-06T23:40:32.928Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2112,7 +2139,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:37.448Z"
+  "coletadoEm": "2026-12-06T23:40:34.538Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2139,7 +2166,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:39.167Z"
+  "coletadoEm": "2026-12-06T23:40:36.159Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2166,7 +2193,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:40.882Z"
+  "coletadoEm": "2026-12-06T23:40:37.810Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2193,7 +2220,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:42.701Z"
+  "coletadoEm": "2026-12-06T23:40:39.420Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2220,7 +2247,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:44.537Z"
+  "coletadoEm": "2026-12-06T23:40:41.159Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2247,7 +2274,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:46.210Z"
+  "coletadoEm": "2026-12-06T23:40:42.811Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2274,7 +2301,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:47.898Z"
+  "coletadoEm": "2026-12-06T23:40:44.484Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2301,7 +2328,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:49.590Z"
+  "coletadoEm": "2026-12-06T23:40:46.141Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2328,7 +2355,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:51.345Z"
+  "coletadoEm": "2026-12-06T23:40:47.764Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2355,7 +2382,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:52.999Z"
+  "coletadoEm": "2026-12-06T23:40:49.401Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2382,7 +2409,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:54.698Z"
+  "coletadoEm": "2026-12-06T23:40:51.037Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2409,7 +2436,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:56.369Z"
+  "coletadoEm": "2026-12-06T23:40:52.663Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2436,7 +2463,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:58.016Z"
+  "coletadoEm": "2026-12-06T23:40:54.279Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2463,7 +2490,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:41:59.715Z"
+  "coletadoEm": "2026-12-06T23:40:55.914Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2490,7 +2517,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:01.407Z"
+  "coletadoEm": "2026-12-06T23:40:57.531Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2517,7 +2544,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:03.164Z"
+  "coletadoEm": "2026-12-06T23:40:59.364Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2544,7 +2571,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:04.823Z"
+  "coletadoEm": "2026-12-06T23:41:01.012Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2570,7 +2597,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:06.465Z"
+  "coletadoEm": "2026-12-06T23:41:02.719Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2596,7 +2623,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:08.168Z"
+  "coletadoEm": "2026-12-06T23:41:04.329Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2622,7 +2649,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:09.889Z"
+  "coletadoEm": "2026-12-06T23:41:06.043Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2648,7 +2675,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:11.551Z"
+  "coletadoEm": "2026-12-06T23:41:07.674Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2674,7 +2701,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:13.210Z"
+  "coletadoEm": "2026-12-06T23:41:09.319Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2700,7 +2727,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:14.850Z"
+  "coletadoEm": "2026-12-06T23:41:10.936Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2726,7 +2753,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:16.502Z"
+  "coletadoEm": "2026-12-06T23:41:12.583Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2752,7 +2779,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:18.145Z"
+  "coletadoEm": "2026-12-06T23:41:14.184Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2778,7 +2805,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:19.870Z"
+  "coletadoEm": "2026-12-06T23:41:15.860Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2804,7 +2831,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:21.596Z"
+  "coletadoEm": "2026-12-06T23:41:17.554Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2830,7 +2857,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:23.252Z"
+  "coletadoEm": "2026-12-06T23:41:19.156Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2856,7 +2883,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:24.889Z"
+  "coletadoEm": "2026-12-06T23:41:20.754Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2882,7 +2909,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:26.580Z"
+  "coletadoEm": "2026-12-06T23:41:22.384Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2908,7 +2935,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:28.234Z"
+  "coletadoEm": "2026-12-06T23:41:24.024Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2934,7 +2961,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:29.967Z"
+  "coletadoEm": "2026-12-06T23:41:25.626Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2960,7 +2987,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:31.709Z"
+  "coletadoEm": "2026-12-06T23:41:27.246Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2986,7 +3013,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:33.409Z"
+  "coletadoEm": "2026-12-06T23:41:28.858Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3012,7 +3039,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:35.101Z"
+  "coletadoEm": "2026-12-06T23:41:30.468Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3038,7 +3065,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:36.854Z"
+  "coletadoEm": "2026-12-06T23:41:32.113Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3064,7 +3091,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:38.613Z"
+  "coletadoEm": "2026-12-06T23:41:33.731Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3090,7 +3117,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:40.351Z"
+  "coletadoEm": "2026-12-06T23:41:35.415Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3116,7 +3143,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:42.025Z"
+  "coletadoEm": "2026-12-06T23:41:37.064Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3142,7 +3169,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:43.681Z"
+  "coletadoEm": "2026-12-06T23:41:38.755Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3166,7 +3193,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:45.389Z"
+  "coletadoEm": "2026-12-06T23:41:40.401Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3190,7 +3217,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:47.227Z"
+  "coletadoEm": "2026-12-06T23:41:42.019Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3214,7 +3241,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:48.888Z"
+  "coletadoEm": "2026-12-06T23:41:43.722Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3240,7 +3267,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:50.547Z"
+  "coletadoEm": "2026-12-06T23:41:45.408Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3266,7 +3293,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:52.193Z"
+  "coletadoEm": "2026-12-06T23:41:47.058Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3292,7 +3319,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:53.998Z"
+  "coletadoEm": "2026-12-06T23:41:48.686Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3318,7 +3345,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:55.702Z"
+  "coletadoEm": "2026-12-06T23:41:50.364Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3344,7 +3371,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:57.358Z"
+  "coletadoEm": "2026-12-06T23:41:52.014Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3370,7 +3397,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:42:59.029Z"
+  "coletadoEm": "2026-12-06T23:41:53.620Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3396,7 +3423,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:00.747Z"
+  "coletadoEm": "2026-12-06T23:41:55.244Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3422,7 +3449,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:02.437Z"
+  "coletadoEm": "2026-12-06T23:41:56.890Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3448,7 +3475,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:04.109Z"
+  "coletadoEm": "2026-12-06T23:41:58.487Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3474,7 +3501,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:05.775Z"
+  "coletadoEm": "2026-12-06T23:42:00.201Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3500,7 +3527,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:07.509Z"
+  "coletadoEm": "2026-12-06T23:42:01.813Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3516,17 +3543,17 @@
    "Acionador e Botoeira",
    "Botoeira"
   ],
-  "preco": 55.91,
+  "preco": 58.18,
   "de": null,
   "url": "https://www.kabum.com.br/produto/414219/botoeira-intelbras-sem-fio-preta-bt-100",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/414219/large/Botoeira-Intelbras-Sem-Fio-Preta-Bt-100_1790774320.png",
   "vendedor": {
    "oficial": false,
-   "nome": "Digi Mania",
+   "nome": "INTELBRAS",
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:09.195Z"
+  "coletadoEm": "2026-12-06T23:42:03.455Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3552,7 +3579,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:10.885Z"
+  "coletadoEm": "2026-12-06T23:42:05.065Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3578,7 +3605,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:12.544Z"
+  "coletadoEm": "2026-12-06T23:42:06.679Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3604,7 +3631,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:14.257Z"
+  "coletadoEm": "2026-12-06T23:42:08.336Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3630,7 +3657,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:15.926Z"
+  "coletadoEm": "2026-12-06T23:42:09.985Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3656,7 +3683,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:17.735Z"
+  "coletadoEm": "2026-12-06T23:42:11.611Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3681,7 +3708,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:19.489Z"
+  "coletadoEm": "2026-12-06T23:42:13.238Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3706,7 +3733,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:21.230Z"
+  "coletadoEm": "2026-12-06T23:42:14.870Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3731,7 +3758,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:22.972Z"
+  "coletadoEm": "2026-12-06T23:42:16.514Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3756,7 +3783,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:24.679Z"
+  "coletadoEm": "2026-12-06T23:42:18.153Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3781,7 +3808,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:26.326Z"
+  "coletadoEm": "2026-12-06T23:42:19.823Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3806,7 +3833,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:27.981Z"
+  "coletadoEm": "2026-12-06T23:42:21.592Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3832,7 +3859,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:29.639Z"
+  "coletadoEm": "2026-12-06T23:42:23.218Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3858,7 +3885,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:31.322Z"
+  "coletadoEm": "2026-12-06T23:42:24.836Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3884,7 +3911,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:32.983Z"
+  "coletadoEm": "2026-12-06T23:42:26.454Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3910,7 +3937,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:34.810Z"
+  "coletadoEm": "2026-12-06T23:42:28.069Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3936,7 +3963,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:36.461Z"
+  "coletadoEm": "2026-12-06T23:42:29.777Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3962,7 +3989,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:38.282Z"
+  "coletadoEm": "2026-12-06T23:42:31.427Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3988,7 +4015,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:39.943Z"
+  "coletadoEm": "2026-12-06T23:42:33.041Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4014,7 +4041,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:41.662Z"
+  "coletadoEm": "2026-12-06T23:42:34.673Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4040,7 +4067,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:43.310Z"
+  "coletadoEm": "2026-12-06T23:42:36.342Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4066,7 +4093,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:45.057Z"
+  "coletadoEm": "2026-12-06T23:42:37.989Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4092,7 +4119,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:46.720Z"
+  "coletadoEm": "2026-12-06T23:42:39.603Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4118,7 +4145,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:48.376Z"
+  "coletadoEm": "2026-12-06T23:42:41.231Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4144,7 +4171,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:50.016Z"
+  "coletadoEm": "2026-12-06T23:42:42.855Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4170,7 +4197,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:51.721Z"
+  "coletadoEm": "2026-12-06T23:42:44.472Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4185,17 +4212,17 @@
    "Games",
    "Simuladores"
   ],
-  "preco": 399.73,
+  "preco": 467.41,
   "de": null,
   "url": "https://www.kabum.com.br/produto/398215/volante-c-vibracao-xbox-360-ps3-ps2-pc-knup-kp-5815a",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/398215/large/Volante-C-Vibra-o-Xbox-360-Ps3-Ps2-Pc-Knup-Kp-5815a_1786737296.jpg",
   "vendedor": {
    "oficial": false,
-   "nome": "JULISHOP",
+   "nome": "EQUIPECLUB",
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:53.412Z"
+  "coletadoEm": "2026-12-06T23:42:46.181Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4220,7 +4247,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:55.078Z"
+  "coletadoEm": "2026-12-06T23:42:47.822Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4246,7 +4273,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:56.809Z"
+  "coletadoEm": "2026-12-06T23:42:49.438Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4272,7 +4299,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:43:58.521Z"
+  "coletadoEm": "2026-12-06T23:42:51.072Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4299,7 +4326,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:00.232Z"
+  "coletadoEm": "2026-12-06T23:42:52.833Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4326,7 +4353,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:01.988Z"
+  "coletadoEm": "2026-12-06T23:42:54.464Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4353,7 +4380,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:03.644Z"
+  "coletadoEm": "2026-12-06T23:42:56.106Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4380,7 +4407,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:05.351Z"
+  "coletadoEm": "2026-12-06T23:42:57.751Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4407,7 +4434,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:07.373Z"
+  "coletadoEm": "2026-12-06T23:42:59.393Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4434,7 +4461,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:09.110Z"
+  "coletadoEm": "2026-12-06T23:43:01.031Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4461,7 +4488,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:10.784Z"
+  "coletadoEm": "2026-12-06T23:43:02.674Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4488,7 +4515,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:12.484Z"
+  "coletadoEm": "2026-12-06T23:43:04.360Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4515,7 +4542,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:14.211Z"
+  "coletadoEm": "2026-12-06T23:43:06.003Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4542,7 +4569,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:15.878Z"
+  "coletadoEm": "2026-12-06T23:43:07.646Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4569,7 +4596,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:17.556Z"
+  "coletadoEm": "2026-12-06T23:43:09.404Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4596,7 +4623,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:19.231Z"
+  "coletadoEm": "2026-12-06T23:43:11.294Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4623,7 +4650,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:20.941Z"
+  "coletadoEm": "2026-12-06T23:43:12.939Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4650,7 +4677,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:22.611Z"
+  "coletadoEm": "2026-12-06T23:43:14.596Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4677,7 +4704,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:24.286Z"
+  "coletadoEm": "2026-12-06T23:43:16.382Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4704,7 +4731,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:26.045Z"
+  "coletadoEm": "2026-12-06T23:43:18.067Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4731,7 +4758,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:27.730Z"
+  "coletadoEm": "2026-12-06T23:43:19.702Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4758,7 +4785,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:29.474Z"
+  "coletadoEm": "2026-12-06T23:43:21.319Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4785,7 +4812,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:31.194Z"
+  "coletadoEm": "2026-12-06T23:43:23.023Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4812,7 +4839,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:32.875Z"
+  "coletadoEm": "2026-12-06T23:43:24.771Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4839,7 +4866,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:35.004Z"
+  "coletadoEm": "2026-12-06T23:43:26.410Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4866,7 +4893,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:36.713Z"
+  "coletadoEm": "2026-12-06T23:43:28.075Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4893,7 +4920,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:38.387Z"
+  "coletadoEm": "2026-12-06T23:43:29.709Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4920,7 +4947,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:40.113Z"
+  "coletadoEm": "2026-12-06T23:43:31.344Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4947,7 +4974,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:41.766Z"
+  "coletadoEm": "2026-12-06T23:43:32.996Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4974,7 +5001,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:43.431Z"
+  "coletadoEm": "2026-12-06T23:43:34.621Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5001,7 +5028,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:45.177Z"
+  "coletadoEm": "2026-12-06T23:43:36.238Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5028,7 +5055,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:46.968Z"
+  "coletadoEm": "2026-12-06T23:43:37.857Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5055,7 +5082,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:48.657Z"
+  "coletadoEm": "2026-12-06T23:43:39.459Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5082,7 +5109,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:50.328Z"
+  "coletadoEm": "2026-12-06T23:43:41.131Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5109,7 +5136,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:52.079Z"
+  "coletadoEm": "2026-12-06T23:43:42.791Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5136,7 +5163,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:53.747Z"
+  "coletadoEm": "2026-12-06T23:43:44.421Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5163,7 +5190,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:55.427Z"
+  "coletadoEm": "2026-12-06T23:43:46.033Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5190,7 +5217,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:57.070Z"
+  "coletadoEm": "2026-12-06T23:43:47.680Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5217,7 +5244,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:44:58.714Z"
+  "coletadoEm": "2026-12-06T23:43:49.292Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5244,7 +5271,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:00.402Z"
+  "coletadoEm": "2026-12-06T23:43:50.895Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5268,7 +5295,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:02.104Z"
+  "coletadoEm": "2026-12-06T23:43:52.519Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5292,7 +5319,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:03.840Z"
+  "coletadoEm": "2026-12-06T23:43:54.155Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5316,7 +5343,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:05.518Z"
+  "coletadoEm": "2026-12-06T23:43:55.757Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5342,7 +5369,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:07.289Z"
+  "coletadoEm": "2026-12-06T23:43:57.509Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5368,7 +5395,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:09.045Z"
+  "coletadoEm": "2026-12-06T23:43:59.166Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5394,7 +5421,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:10.728Z"
+  "coletadoEm": "2026-12-06T23:44:00.819Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5420,7 +5447,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:12.603Z"
+  "coletadoEm": "2026-12-06T23:44:02.447Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5446,7 +5473,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:14.280Z"
+  "coletadoEm": "2026-12-06T23:44:04.077Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5472,7 +5499,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:15.962Z"
+  "coletadoEm": "2026-12-06T23:44:05.714Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5498,7 +5525,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:17.608Z"
+  "coletadoEm": "2026-12-06T23:44:07.349Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5524,7 +5551,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:19.309Z"
+  "coletadoEm": "2026-12-06T23:44:08.986Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5550,7 +5577,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:21.083Z"
+  "coletadoEm": "2026-12-06T23:44:10.745Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5576,7 +5603,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:22.791Z"
+  "coletadoEm": "2026-12-06T23:44:12.459Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5602,7 +5629,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:24.508Z"
+  "coletadoEm": "2026-12-06T23:44:14.085Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5628,7 +5655,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:26.219Z"
+  "coletadoEm": "2026-12-06T23:44:15.715Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5654,7 +5681,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:27.936Z"
+  "coletadoEm": "2026-12-06T23:44:17.343Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5680,7 +5707,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:29.620Z"
+  "coletadoEm": "2026-12-06T23:44:19.037Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5706,7 +5733,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:31.342Z"
+  "coletadoEm": "2026-12-06T23:44:20.693Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5732,7 +5759,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:33.089Z"
+  "coletadoEm": "2026-12-06T23:44:22.335Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5758,7 +5785,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:34.774Z"
+  "coletadoEm": "2026-12-06T23:44:24.007Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5784,7 +5811,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:36.513Z"
+  "coletadoEm": "2026-12-06T23:44:25.621Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5810,7 +5837,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:38.178Z"
+  "coletadoEm": "2026-12-06T23:44:27.258Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5836,7 +5863,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:39.982Z"
+  "coletadoEm": "2026-12-06T23:44:28.884Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5861,7 +5888,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:45.071Z"
+  "coletadoEm": "2026-12-06T23:44:33.698Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5886,7 +5913,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:46.815Z"
+  "coletadoEm": "2026-12-06T23:44:35.345Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5911,7 +5938,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:48.526Z"
+  "coletadoEm": "2026-12-06T23:44:36.971Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5936,7 +5963,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:50.186Z"
+  "coletadoEm": "2026-12-06T23:44:38.682Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5961,7 +5988,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:51.889Z"
+  "coletadoEm": "2026-12-06T23:44:40.394Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5986,7 +6013,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:53.533Z"
+  "coletadoEm": "2026-12-06T23:44:42.022Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6007,11 +6034,11 @@
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/664986/large/Cafeteira-Expresso-Gaggia-Cadorna-Prestige-220v_1766172223.jpg",
   "vendedor": {
    "oficial": false,
-   "nome": "ALFA MAQUINAS DE CAFE",
+   "nome": "FAST SHOP",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:55.275Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-06T23:44:43.724Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6037,7 +6064,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:57.072Z"
+  "coletadoEm": "2026-12-06T23:44:45.338Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6063,7 +6090,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:45:58.811Z"
+  "coletadoEm": "2026-12-06T23:44:46.971Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6089,7 +6116,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:00.580Z"
+  "coletadoEm": "2026-12-06T23:44:48.610Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6115,7 +6142,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:02.243Z"
+  "coletadoEm": "2026-12-06T23:44:50.263Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6141,7 +6168,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:04.156Z"
+  "coletadoEm": "2026-12-06T23:44:51.937Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6167,7 +6194,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:05.839Z"
+  "coletadoEm": "2026-12-06T23:44:53.554Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6193,7 +6220,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:07.557Z"
+  "coletadoEm": "2026-12-06T23:44:55.178Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6219,7 +6246,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:09.276Z"
+  "coletadoEm": "2026-12-06T23:44:56.820Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6243,7 +6270,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:10.950Z"
+  "coletadoEm": "2026-12-06T23:44:58.536Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6267,7 +6294,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:12.616Z"
+  "coletadoEm": "2026-12-06T23:45:00.175Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6292,7 +6319,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:14.285Z"
+  "coletadoEm": "2026-12-06T23:45:01.838Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6317,7 +6344,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:15.959Z"
+  "coletadoEm": "2026-12-06T23:45:03.505Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6342,7 +6369,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:17.621Z"
+  "coletadoEm": "2026-12-06T23:45:05.233Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6367,7 +6394,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:19.313Z"
+  "coletadoEm": "2026-12-06T23:45:06.908Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6392,7 +6419,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:20.965Z"
+  "coletadoEm": "2026-12-06T23:45:08.552Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6418,7 +6445,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:22.675Z"
+  "coletadoEm": "2026-12-06T23:45:10.230Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6444,7 +6471,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:24.338Z"
+  "coletadoEm": "2026-12-06T23:45:11.937Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6470,7 +6497,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:25.988Z"
+  "coletadoEm": "2026-12-06T23:45:13.586Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6496,7 +6523,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:27.747Z"
+  "coletadoEm": "2026-12-06T23:45:15.262Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6522,7 +6549,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:29.471Z"
+  "coletadoEm": "2026-12-06T23:45:16.914Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6548,7 +6575,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:31.351Z"
+  "coletadoEm": "2026-12-06T23:45:18.518Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6574,7 +6601,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:33.144Z"
+  "coletadoEm": "2026-12-06T23:45:20.143Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6600,7 +6627,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:34.959Z"
+  "coletadoEm": "2026-12-06T23:45:21.773Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6626,7 +6653,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:36.665Z"
+  "coletadoEm": "2026-12-06T23:45:23.413Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6652,7 +6679,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:38.393Z"
+  "coletadoEm": "2026-12-06T23:45:25.017Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6678,7 +6705,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:40.054Z"
+  "coletadoEm": "2026-12-06T23:45:26.639Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6704,7 +6731,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:41.717Z"
+  "coletadoEm": "2026-12-06T23:45:28.279Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6730,7 +6757,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:43.457Z"
+  "coletadoEm": "2026-12-06T23:45:29.953Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6756,7 +6783,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:45.145Z"
+  "coletadoEm": "2026-12-06T23:45:31.604Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6782,7 +6809,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:46.905Z"
+  "coletadoEm": "2026-12-06T23:45:33.281Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6808,7 +6835,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:48.567Z"
+  "coletadoEm": "2026-12-06T23:45:34.958Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6834,7 +6861,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:50.224Z"
+  "coletadoEm": "2026-12-06T23:45:36.586Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6860,7 +6887,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:51.856Z"
+  "coletadoEm": "2026-12-06T23:45:38.258Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6886,7 +6913,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:53.514Z"
+  "coletadoEm": "2026-12-06T23:45:39.880Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6912,7 +6939,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:55.172Z"
+  "coletadoEm": "2026-12-06T23:45:41.530Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6938,7 +6965,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:56.831Z"
+  "coletadoEm": "2026-12-06T23:45:43.208Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6964,7 +6991,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:46:58.476Z"
+  "coletadoEm": "2026-12-06T23:45:44.909Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6990,7 +7017,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:00.181Z"
+  "coletadoEm": "2026-12-06T23:45:46.548Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7016,7 +7043,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:01.862Z"
+  "coletadoEm": "2026-12-06T23:45:48.159Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7042,7 +7069,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:03.553Z"
+  "coletadoEm": "2026-12-06T23:45:49.852Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7068,7 +7095,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:05.252Z"
+  "coletadoEm": "2026-12-06T23:45:51.645Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7094,7 +7121,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:06.979Z"
+  "coletadoEm": "2026-12-06T23:45:53.370Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7120,7 +7147,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:08.624Z"
+  "coletadoEm": "2026-12-06T23:45:54.999Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7146,7 +7173,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:10.290Z"
+  "coletadoEm": "2026-12-06T23:45:56.610Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7172,7 +7199,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:12.030Z"
+  "coletadoEm": "2026-12-06T23:45:58.301Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7198,7 +7225,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:13.754Z"
+  "coletadoEm": "2026-12-06T23:45:59.941Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7224,7 +7251,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:15.473Z"
+  "coletadoEm": "2026-12-06T23:46:01.604Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7250,7 +7277,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:17.164Z"
+  "coletadoEm": "2026-12-06T23:46:03.219Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7276,7 +7303,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:18.877Z"
+  "coletadoEm": "2026-12-06T23:46:04.850Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7302,7 +7329,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:20.558Z"
+  "coletadoEm": "2026-12-06T23:46:06.550Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7328,7 +7355,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:22.214Z"
+  "coletadoEm": "2026-12-06T23:46:08.214Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7354,7 +7381,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:23.947Z"
+  "coletadoEm": "2026-12-06T23:46:09.881Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7380,7 +7407,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:25.714Z"
+  "coletadoEm": "2026-12-06T23:46:11.567Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7406,7 +7433,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:27.361Z"
+  "coletadoEm": "2026-12-06T23:46:13.271Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7432,7 +7459,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:29.141Z"
+  "coletadoEm": "2026-12-06T23:46:14.886Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7458,7 +7485,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:30.852Z"
+  "coletadoEm": "2026-12-06T23:46:16.519Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7484,7 +7511,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:32.583Z"
+  "coletadoEm": "2026-12-06T23:46:18.148Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7510,7 +7537,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:34.281Z"
+  "coletadoEm": "2026-12-06T23:46:19.779Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7536,7 +7563,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:36.079Z"
+  "coletadoEm": "2026-12-06T23:46:21.413Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7562,7 +7589,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:37.794Z"
+  "coletadoEm": "2026-12-06T23:46:23.076Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7588,7 +7615,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:39.455Z"
+  "coletadoEm": "2026-12-06T23:46:24.733Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7614,7 +7641,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:41.183Z"
+  "coletadoEm": "2026-12-06T23:46:26.380Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7640,7 +7667,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:42.889Z"
+  "coletadoEm": "2026-12-06T23:46:28.005Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7666,7 +7693,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:44.695Z"
+  "coletadoEm": "2026-12-06T23:46:29.643Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7692,7 +7719,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:46.353Z"
+  "coletadoEm": "2026-12-06T23:46:31.255Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7718,7 +7745,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:47.983Z"
+  "coletadoEm": "2026-12-06T23:46:32.865Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7744,7 +7771,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:49.653Z"
+  "coletadoEm": "2026-12-06T23:46:34.483Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7770,6 +7797,6 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-06T14:47:51.320Z"
+  "coletadoEm": "2026-12-06T23:46:36.093Z"
  }
 ]
