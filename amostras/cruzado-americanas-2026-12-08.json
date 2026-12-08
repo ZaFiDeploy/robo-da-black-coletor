@@ -310,5 +310,29 @@
    "disponivel": true,
    "coletadoEm": "2026-12-08T06:13:51.425Z"
   }
+ },
+ {
+  "url": "https://www.rihappy.com.br/lego-my-city-experiencia-de-entrega-de-pizza-com-veiculos-60496/p",
+  "loja": "Ri Happy",
+  "titulo": "LEGO - My City - Experiência De Entrega De Pizza Com Veículos - 60496",
+  "preco": 308.99,
+  "de": 499.99,
+  "ean": "0673419420907",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Blocos de Montar Infantil LEGO City Entrega de Pizza 494 Peças 60496 Colorido",
+   "ean": "0673419420907",
+   "marca": "Lego",
+   "modelo": "241822700",
+   "preco": 324.99,
+   "de": 399.99,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/lego-city-entrega-de-pizza-com-veiculos-8408066/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37718600/image-426c936ed0dd4ffb9b0c80b43faf82ec.jpg?v=639240401147500000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-08T17:33:52.280Z"
+  }
  }
 ]
