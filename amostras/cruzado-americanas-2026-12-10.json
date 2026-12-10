@@ -286,5 +286,53 @@
    "disponivel": true,
    "coletadoEm": "2026-12-10T07:32:53.151Z"
   }
+ },
+ {
+  "url": "https://www.rihappy.com.br/caminhao-bombeiro---ao-resgate---samba-toys/p",
+  "loja": "Ri Happy",
+  "titulo": "Caminhão Bombeiro - Ao Resgate - Samba Toys",
+  "preco": 39.91,
+  "de": 79.99,
+  "ean": "7898631556040",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Caminhão de Bombeiro Infantil Samba Toys Roda Livre com Escada Deslizante",
+   "ean": "7898631556040",
+   "marca": "Samba Toys",
+   "modelo": "231167400",
+   "preco": 27.99,
+   "de": 79.9,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/caminhao-de-bombeiro-roda-livre-samba-toys-8330008/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37151230/image-01c335a30d8a44acb354bb89700fa63d.jpg?v=639011550806500000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-10T21:35:45.093Z"
+  }
+ },
+ {
+  "url": "https://www.rihappy.com.br/reboque-e-mini-veiculo-hot-wheels-city-reboque-de-dragao-mattel/p",
+  "loja": "Ri Happy",
+  "titulo": "Reboque e Mini Veículo - Hot Wheels - City - Reboque de Dragão - Mattel",
+  "preco": 109.99,
+  "de": 179.99,
+  "ean": "0887961916386",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Carrinho Infantil Hot Wheels City Reboque de Dragão Mattel com Lançador e Transportador",
+   "ean": "0887961916386",
+   "marca": "Mattel",
+   "modelo": "235188600",
+   "preco": 129.99,
+   "de": 189.99,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/carrinho-hot-wheels-city-reboque-de-dragao-8328170/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37136675/image-8011f500950a4780aa8da393f6cd164a.jpg?v=639011376761100000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-10T21:44:06.944Z"
+  }
  }
 ]
