@@ -2,318 +2,6 @@
  {
   "fonte": "sitemap-cobasi",
   "loja": "Cobasi",
-  "titulo": "Ossinho Original Dingo 1 unidade",
-  "ean": "615650300006",
-  "marca": "Dingo",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Petiscos",
-   "Ossinhos e Petiscos"
-  ],
-  "preco": 11.9,
-  "de": null,
-  "url": "https://www.cobasi.com.br/ossinho-dingo-original-mini-unidade-3601012/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:40:46.444Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Areia para Gatos Like Cat Granulado Higiênico de Madeira",
-  "ean": "7898912289049",
-  "marca": "Megavet",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Gatos",
-  "caminhoLoja": [
-   "Gatos",
-   "Higiene e Limpeza",
-   "Areia Higiênica"
-  ],
-  "preco": 17.5,
-  "de": null,
-  "url": "https://www.cobasi.com.br/areia-para-gatos-like-cat-granulado-higienico-de-madeira-3701416/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:40:50.156Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Biscoito Pedigree Biscrok para Cães Adultos Raças Grandes Leite",
-  "ean": "7896029043271",
-  "marca": "Pedigree",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Petiscos",
-   "Cookies e Biscoitos"
-  ],
-  "preco": 27.99,
-  "de": null,
-  "url": "https://www.cobasi.com.br/biscrok-maxi-pedigree-3325775/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:40:53.371Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Ração GranPlus Menu Gatos Adultos Salmão e Arroz",
-  "ean": "7896048906793",
-  "marca": "Gran Plus",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Gatos",
-  "caminhoLoja": [
-   "Gatos",
-   "Ração",
-   "Ração Seca"
-  ],
-  "preco": 27.99,
-  "de": null,
-  "url": "https://www.cobasi.com.br/racao-gran-plus-gatos-adultos-salmao-e-arroz-3659460/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:40:56.182Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Combo Antipulgas Fiprolex Cães até 10kg",
-  "ean": "7898043433700",
-  "marca": "Fiprolex",
-  "modelo": "7898043433700",
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Medicamentos",
-   "Antipulgas e Carrapatos"
-  ],
-  "preco": 56.9,
-  "de": 81.9,
-  "url": "https://www.cobasi.com.br/combo-antipulgas-fiprolex-067ml-caes-ate-10kg-ceva-3766070/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/184442-194-194/Combo-Antipulgas-Fiprolex-Caes-ate-10kg-Ceva.jpg?v=638429347418900000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:40:59.646Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Aditivo Antiodor Pipicat Campestre",
-  "ean": "7896273807797",
-  "marca": "Pipicat",
-  "modelo": "7896273807797",
-  "cat": null,
-  "catLoja": "Gatos",
-  "caminhoLoja": [
-   "Gatos",
-   "Higiene e Limpeza",
-   "Areia Higiênica"
-  ],
-  "preco": 18.5,
-  "de": null,
-  "url": "https://www.cobasi.com.br/aditivo-antiodor-campestre-500g-pipicat-3713724/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/353997-194-194/CAMPESTRE.jpg?v=638721121382030000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:03.282Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Desinfetante Lysoform Pets Original",
-  "ean": "7894650939666",
-  "marca": "Lysoform",
-  "modelo": "7894650939666",
-  "cat": null,
-  "catLoja": "Casa",
-  "caminhoLoja": [
-   "Casa",
-   "Limpeza",
-   "Eliminador de Odores e Desinfetantes"
-  ],
-  "preco": 19.9,
-  "de": null,
-  "url": "https://www.cobasi.com.br/desinfetante-lysoform-pets-original-3670740/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1060915-194-194/Desinfetante-Lysoform-Pets-Original-1L.png?v=638611603883570000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": false,
-  "coletadoEm": "2026-12-11T08:41:06.160Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Eliminador de Odores Vet+20 Lavanda",
-  "ean": "7898285573622",
-  "marca": "Vet20",
-  "modelo": "7898285573622",
-  "cat": null,
-  "catLoja": "Casa",
-  "caminhoLoja": [
-   "Casa",
-   "Limpeza",
-   "Eliminador de Odores e Desinfetantes"
-  ],
-  "preco": 70.5,
-  "de": null,
-  "url": "https://www.cobasi.com.br/eliminador-de-odores-vet-20-lavanda-3748668/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/198760-194-194/Eliminador-de-Odores-Vet-20-Lavanda-3748668.jpg?v=638132127972500000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:08.584Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Ração Premier Formula Cães Adultos Raças Pequenas Frango e Mandioca",
-  "ean": "7897348200994",
-  "marca": "Premier",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Ração",
-   "Ração Seca"
-  ],
-  "preco": 39.99,
-  "de": null,
-  "url": "https://www.cobasi.com.br/racao-premier-formula-racas-pequenas-caes-adultos-3795267/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:10.949Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Bolsa Pet para Transporte Aéreo Fabrica Pet",
-  "ean": "7908260300928",
-  "marca": "Fabrica Pet",
-  "modelo": "7908260300928",
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Acessórios para Transporte",
-   "Bolsa de Transporte"
-  ],
-  "preco": 359.9,
-  "de": null,
-  "url": "https://www.cobasi.com.br/bolsa-de-transporte-em-aviao-gol-oficial-3826677/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1090771-194-194/Bolsa-Pet-para-Transporte-Aereo-Fabrica-Pet-fechada.webp?v=639294252219800000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:13.479Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Ração Premier Nutrição Clínica Hipoalergênico Cães Médio e Grande Porte Cordeiro e Arroz",
-  "ean": "7897348207351",
-  "marca": "Premier",
-  "modelo": "7897348207351",
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Ração",
-   "Ração Medicamentosa"
-  ],
-  "preco": 399.99,
-  "de": null,
-  "url": "https://www.cobasi.com.br/racao-premier-nutricao-clinica-hipoalergenico-caes-porte-medio-e-grande-3954861/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1083706-194-194/Racao-Premier-Nut-Clinica-Hipoalergenico-Caes-Med-e-Gde-Cordeiro-10.1kg-frente.webp?v=638918286793230000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:15.888Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "NexGard Antipulgas e Carrapatos para Cães de 25,1 a 50 kg",
-  "ean": "7898053774527",
-  "marca": "NexGard",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Medicamentos",
-   "Antipulgas e Carrapatos"
-  ],
-  "preco": 106.9,
-  "de": 152.99,
-  "url": "https://www.cobasi.com.br/antipulgas-e-carrapatos-nexgard-para-caes-de-25-a-50kg-3772330/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:18.288Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
   "titulo": "Antipulgas Simparic 40mg para Cães 10 a 20kg",
   "ean": "7898049719488",
   "marca": "Simparic",
@@ -336,240 +24,6 @@
   },
   "disponivel": true,
   "coletadoEm": "2026-12-11T08:41:20.465Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Ração Úmida Friskies Gatos Adultos Peru ao Molho",
-  "ean": "7891000118061",
-  "marca": "Friskies",
-  "modelo": "7891000118061",
-  "cat": null,
-  "catLoja": "Gatos",
-  "caminhoLoja": [
-   "Gatos",
-   "Ração",
-   "Ração Úmida"
-  ],
-  "preco": 2.84,
-  "de": 3.79,
-  "url": "https://www.cobasi.com.br/racao-umida-nestle-purina-friskies-peru-ao-molho-gatos-adultos-3697826/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1113598-194-194/Racao Umida Friskies Gatos Adultos Peru ao Molho embalagem_FRENTE-01.webp?v=639214512610100000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:24.304Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Ração Úmida Friskies Gatos Adultos Atum ao Molho",
-  "ean": "7891000118115",
-  "marca": "Friskies",
-  "modelo": "7891000118115",
-  "cat": null,
-  "catLoja": "Gatos",
-  "caminhoLoja": [
-   "Gatos",
-   "Ração",
-   "Ração Úmida"
-  ],
-  "preco": 2.84,
-  "de": 3.79,
-  "url": "https://www.cobasi.com.br/racao-umida-nestle-purina-friskies-atum-ao-molho-gatos-adultos-3697818/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1113588-194-194/Racao Umida Friskies Gatos Adultos Atum ao Molho embalagem_FRENTE-01.webp?v=639214509363770000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:26.701Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Tapete Higiênico Slim Pads 80x60cm Petmais",
-  "ean": "7898917919224",
-  "marca": "Petmais",
-  "modelo": "7898917919224",
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Higiene e Limpeza",
-   "Tapete Higiênico"
-  ],
-  "preco": 82.5,
-  "de": null,
-  "url": "https://www.cobasi.com.br/tapete-higienico-slim-pads-petmais-3892688/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1077407-194-194/tapete-higienico-slim-pads-petmais_1.webp?v=638864816158100000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": false,
-  "coletadoEm": "2026-12-11T08:41:29.249Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Antipulgas Invicto Cães de 11,4 a 57 kg Dechra",
-  "ean": "7898344752814",
-  "marca": "Invicto",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Medicamentos",
-   "Antipulgas e Carrapatos"
-  ],
-  "preco": 27.99,
-  "de": null,
-  "url": "https://www.cobasi.com.br/antipulgas-invicto-caes-de-11-4-a-57-kg-dechra-3974153/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": false,
-  "coletadoEm": "2026-12-11T08:41:32.980Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Rótula Bovina Bona Pet Osso para Cachorro",
-  "ean": "7899638312936",
-  "marca": "Bona Pet",
-  "modelo": "7899638312936",
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Petiscos",
-   "Ossinhos e Petiscos"
-  ],
-  "preco": 7.5,
-  "de": null,
-  "url": "https://www.cobasi.com.br/rotula-bovina-bona-pet-osso-para-cachorro-3776335/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/981430-194-194/7899638312936.jpg?v=638772272400200000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:36.075Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Petisco Orelha para Cães Petiscão",
-  "ean": "7898396116022",
-  "marca": "Petiscao",
-  "modelo": "7898396116022",
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Petiscos",
-   "Ossinhos e Petiscos"
-  ],
-  "preco": 9.49,
-  "de": null,
-  "url": "https://www.cobasi.com.br/petisco-para-caes-orelha-petiscao-3966770/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/451472-194-194/Orelha_.jpg?v=637520393805730000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:38.443Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Antipulgas Advantage Max3 Cães 4kg a 10kg",
-  "ean": "7891106911252",
-  "marca": "Advantage",
-  "modelo": "7891106911252",
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Medicamentos",
-   "Antipulgas e Carrapatos"
-  ],
-  "preco": 151.29,
-  "de": 177.99,
-  "url": "https://www.cobasi.com.br/antipulgas-advantage-max3-caes-4kg-a-10kg-elanco-3211591/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1100465-194-194/Advantage Max3 - caes de 4 a 10kg - 3 pipetas.webp?v=639122844380770000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:41.406Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Petisco Dreamies para Gatos Adultos Carne Tentadora",
-  "ean": "7896029028414",
-  "marca": "Dreamies",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Gatos",
-  "caminhoLoja": [
-   "Gatos",
-   "Petiscos",
-   "Petiscos"
-  ],
-  "preco": 6.99,
-  "de": null,
-  "url": "https://www.cobasi.com.br/petisco-dreamies-carne-para-gatos-adultos-3708224/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:45.042Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Ração Úmida Whiskas Sachê Frango ao Molho Gatos Adultos",
-  "ean": "7896029046173",
-  "marca": "Whiskas",
-  "modelo": "7896029046173",
-  "cat": null,
-  "catLoja": "Gatos",
-  "caminhoLoja": [
-   "Gatos",
-   "Ração",
-   "Ração Úmida"
-  ],
-  "preco": 2.99,
-  "de": null,
-  "url": "https://www.cobasi.com.br/racao-umida-whiskas-frango-ao-molho-3793981/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1051150-194-194/Racao-Umida-Whiskas-Sache-Frango-ao-Molho-Gatos-Adultos.png?v=639286132862300000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:48.030Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -600,84 +54,6 @@
  {
   "fonte": "sitemap-cobasi",
   "loja": "Cobasi",
-  "titulo": "Ração Royal Canin X-Small Cães Adultos Porte Mini",
-  "ean": "7896181215622",
-  "marca": "Royal Canin",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Ração",
-   "Ração Seca"
-  ],
-  "preco": 66.99,
-  "de": null,
-  "url": "https://www.cobasi.com.br/racao-x-small-adult-royal-canin-3699110/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:54.776Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Ração Coelho e Mini Coelho Serelepe",
-  "ean": "7898329490250",
-  "marca": "Criacao Forte",
-  "modelo": "7898329490250",
-  "cat": null,
-  "catLoja": "Outros-animais",
-  "caminhoLoja": [
-   "Outros-animais",
-   "Coelhos",
-   "Ração e Alimentos"
-  ],
-  "preco": 15.99,
-  "de": null,
-  "url": "https://www.cobasi.com.br/racao-coelho-e-mini-coelho-500g-serelepe-3792667/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1023262-194-194/7898329490250.jpg?v=638022983603770000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:57.330Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Petisco Bilisko Bifinho de Maçã e Cenoura para Cães",
-  "ean": "7896447102789",
-  "marca": "Bilisko",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Petiscos",
-   "Bifinhos"
-  ],
-  "preco": 6.29,
-  "de": null,
-  "url": "https://www.cobasi.com.br/bifinho-de-maca-e-cenoura-para-caes-bilisko-3604887/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:59.727Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
   "titulo": "Coleira Antipulgas Seresto Cães Acima de 8kg - 8 Meses de Proteção",
   "ean": "7891106910262",
   "marca": "Seresto",
@@ -700,58 +76,6 @@
   },
   "disponivel": true,
   "coletadoEm": "2026-12-11T08:42:03.453Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Ração Úmida Whiskas Sachê Salmão ao Molho Gatos Adultos",
-  "ean": "7896029046296",
-  "marca": "Whiskas",
-  "modelo": "7896029046296",
-  "cat": null,
-  "catLoja": "Gatos",
-  "caminhoLoja": [
-   "Gatos",
-   "Ração",
-   "Ração Úmida"
-  ],
-  "preco": 2.99,
-  "de": null,
-  "url": "https://www.cobasi.com.br/racao-umida-whiskas-salmao-ao-molho-3794384/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1051192-194-194/Racao-Umida-Whiskas-Sache-Salmao-ao-Molho-Gatos-Adultos-frente.png?v=639286133478700000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:07.027Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Petisco Gatos Kelcat Snacks Salmão",
-  "ean": "7896273804147",
-  "marca": "Kelcat",
-  "modelo": "7896273804147",
-  "cat": null,
-  "catLoja": "Gatos",
-  "caminhoLoja": [
-   "Gatos",
-   "Petiscos",
-   "Petiscos"
-  ],
-  "preco": 7.99,
-  "de": null,
-  "url": "https://www.cobasi.com.br/kelcat-snack-salmao-40g-3126772/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1051754-194-194/Petisco-Kelcat-Snack-Salmao-40g.png?v=638769605167730000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:09.448Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -782,266 +106,6 @@
  {
   "fonte": "sitemap-cobasi",
   "loja": "Cobasi",
-  "titulo": "Ração Pro Plan Cães Adultos Raças Pequenas",
-  "ean": "7891000246030",
-  "marca": "Pro Plan",
-  "modelo": "7891000246030",
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Ração",
-   "Ração Seca"
-  ],
-  "preco": 188.9,
-  "de": 314.9,
-  "url": "https://www.cobasi.com.br/racao-para-caes-adultos-racas-pequenas-pro-plan-3559903/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/359304-194-194/7891000246030.jpg?v=638152850422300000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": false,
-  "coletadoEm": "2026-12-11T08:42:15.374Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Aditivo Antiodor Pipicat Sem Perfume",
-  "ean": "7896273807810",
-  "marca": "Pipicat",
-  "modelo": "7896273807810",
-  "cat": null,
-  "catLoja": "Gatos",
-  "caminhoLoja": [
-   "Gatos",
-   "Higiene e Limpeza",
-   "Areia Higiênica"
-  ],
-  "preco": 17.99,
-  "de": null,
-  "url": "https://www.cobasi.com.br/aditivo-antiodor-sem-perfume-500g-pipicat-3713660/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/353994-194-194/antibacterial.jpg?v=638721119709870000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": false,
-  "coletadoEm": "2026-12-11T08:42:18.705Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Ração Royal Canin Indoor Gatos Adultos",
-  "ean": "7896181212829",
-  "marca": "Royal Canin",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Gatos",
-  "caminhoLoja": [
-   "Gatos",
-   "Ração",
-   "Ração Seca"
-  ],
-  "preco": 33.43,
-  "de": 37.99,
-  "url": "https://www.cobasi.com.br/racao-royal-canin-gatos-indoor-3797782/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:22.342Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Antipulgas e Carrapatos Frontline Topspot para Cães de 1 a 10kg",
-  "ean": "7898053772554",
-  "marca": "Frontline",
-  "modelo": "7898053772554",
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Medicamentos",
-   "Antipulgas e Carrapatos"
-  ],
-  "preco": 36.54,
-  "de": 42.99,
-  "url": "https://www.cobasi.com.br/antipulgas-e-carrapatos-frontline-topspot-para-caes-de-1-a-10kg-3920312/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1011394-194-194/920312--1-.jpg?v=638137317235200000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:26.123Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Petisco Bilisko Palito Fino de Carne para Cães",
-  "ean": "7896447104578",
-  "marca": "Bilisko",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Petiscos",
-   "Sticks e Palitos"
-  ],
-  "preco": 6.29,
-  "de": null,
-  "url": "https://www.cobasi.com.br/palito-fino-de-carne-para-caes-bilisko-3739057/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:30.505Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Antipulgas Advantage Max3 Cães mais de 25kg",
-  "ean": "7891106911276",
-  "marca": "Advantage",
-  "modelo": "7891106911276",
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Medicamentos",
-   "Antipulgas e Carrapatos"
-  ],
-  "preco": 245.99,
-  "de": null,
-  "url": "https://www.cobasi.com.br/antipulgas-advantage-max3-caes-mais-de-25kg-elanco-3211753/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1100481-194-194/Advantage-Max3---caes-acima-25kg---3-pipetas.webp?v=639122847255770000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:34.281Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Ração Royal Canin Bolas de Pelo para Gatos Adultos",
-  "ean": "7896181213413",
-  "marca": "Royal Canin",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Gatos",
-  "caminhoLoja": [
-   "Gatos",
-   "Ração",
-   "Ração Seca"
-  ],
-  "preco": 45.9,
-  "de": 51.5,
-  "url": "https://www.cobasi.com.br/racao-royal-canin-gatos-intense-hairball-34-3647977/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:37.678Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Vermífugo Top Dog para Cães 2,5kg",
-  "ean": "7898019866631",
-  "marca": "Top Dog",
-  "modelo": "7898019866631",
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Medicamentos",
-   "Vermífugo"
-  ],
-  "preco": 34.5,
-  "de": 40.99,
-  "url": "https://www.cobasi.com.br/top-dog-caes-25kg-ourofino-3595209/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/325154-194-194/Top-Dog-Caes-25kg-Ourofino.jpg?v=638959668479100000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:40.326Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Ração Royal Canin Mini Light Cães Adultos Porte Pequeno com Tendência à Obesidade",
-  "ean": "7896181212492",
-  "marca": "Royal Canin",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Ração",
-   "Ração Seca"
-  ],
-  "preco": 69.55,
-  "de": null,
-  "url": "https://www.cobasi.com.br/racao-royal-canin-light-caes-adultos-porte-pequeno-e-mini-3510980/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:42.881Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Ração Golden Fórmula Cães Adultos Carne e Arroz",
-  "ean": "7897348203797",
-  "marca": "Golden",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Ração",
-   "Ração Seca"
-  ],
-  "preco": 59.99,
-  "de": null,
-  "url": "https://www.cobasi.com.br/racao-golden-formula-para-caes-adultos-carne-e-arroz-3615463/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:45.454Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
   "titulo": "Mordedor Pelúcia Porquinho Mini Nó Jambo",
   "ean": "7899669607827",
   "marca": "Jambo",
@@ -1064,136 +128,6 @@
   },
   "disponivel": true,
   "coletadoEm": "2026-12-11T08:42:48.027Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Ração Úmida Guabi Natural Grain Free para Gatos Sabor Frango, Salmão e Vegetais",
-  "ean": "7896048917508",
-  "marca": "Guabi Natural",
-  "modelo": "7896048917508",
-  "cat": null,
-  "catLoja": "Gatos",
-  "caminhoLoja": [
-   "Gatos",
-   "Ração",
-   "Ração Úmida"
-  ],
-  "preco": 5.89,
-  "de": null,
-  "url": "https://www.cobasi.com.br/alimento-umido-para-gato-castrado-guabi-natural-grain-free-salmao-e-frango-3934968/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1107356-194-194/Racao-Umida-Guabi-Natural-Grain-Free-Gatos-Castrado-Salmao-e-Frango-1-M-COBASI-CDA254.webp?v=639248357187670000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:50.557Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Prato Plástico Redondo para Vaso Terra Cota Sanremo",
-  "ean": "7896359004348",
-  "marca": "Sanremo",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Jardim",
-  "caminhoLoja": [
-   "Jardim",
-   "Decoração",
-   "Vasos e Cachepôs"
-  ],
-  "preco": 7.5,
-  "de": null,
-  "url": "https://www.cobasi.com.br/prato-redondo-para-vaso-terra-cota-sanremo-3258571/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:53.093Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Furolisin 10mg Diurético para Cães e Gatos",
-  "ean": "7898053597614",
-  "marca": "Furolisin",
-  "modelo": "7898053597614",
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Medicamentos",
-   "Anti-Inflamatório"
-  ],
-  "preco": 17.69,
-  "de": 19.99,
-  "url": "https://www.cobasi.com.br/furolisin-vetnil-10-comp-3949850/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/947028-194-194/7898053597614.jpg?v=637871013450170000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:55.649Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Comedouro Antiformiga para Gatos Mr. Bigode NF Pet Branco",
-  "ean": "7898680340010",
-  "marca": "NF PET",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Gatos",
-  "caminhoLoja": [
-   "Gatos",
-   "Acessórios de Alimentação",
-   "Comedouro"
-  ],
-  "preco": 30.9,
-  "de": 34.9,
-  "url": "https://www.cobasi.com.br/comedouro-antiformiga-para-gatos-mr-bigode-nf-pet-3936502/p",
-  "img": null,
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:58.214Z"
- },
- {
-  "fonte": "sitemap-cobasi",
-  "loja": "Cobasi",
-  "titulo": "Banho a Seco Pet Clean para Cães e Gatos",
-  "ean": "7898104093492",
-  "marca": "Pet Clean",
-  "modelo": "7898104093492",
-  "cat": null,
-  "catLoja": "Cachorro",
-  "caminhoLoja": [
-   "Cachorro",
-   "Higiene e Limpeza",
-   "Banho a Seco"
-  ],
-  "preco": 24.21,
-  "de": null,
-  "url": "https://www.cobasi.com.br/banho-a-seco-500ml-pet-clean-3770388/p",
-  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1047165-194-194/banho-a-seco-500ml-pet-clean-frente-1.png?v=638222669808330000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:00.807Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1224,6 +158,1072 @@
  {
   "fonte": "sitemap-cobasi",
   "loja": "Cobasi",
+  "titulo": "Ossinho Original Dingo 1 unidade",
+  "ean": "615650300006",
+  "marca": "Dingo",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Petiscos",
+   "Ossinhos e Petiscos"
+  ],
+  "preco": 11.9,
+  "de": null,
+  "url": "https://www.cobasi.com.br/ossinho-dingo-original-mini-unidade-3601012/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:20:13.817Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Areia para Gatos Like Cat Granulado Higiênico de Madeira",
+  "ean": "7898912289049",
+  "marca": "Megavet",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Gatos",
+  "caminhoLoja": [
+   "Gatos",
+   "Higiene e Limpeza",
+   "Areia Higiênica"
+  ],
+  "preco": 17.5,
+  "de": null,
+  "url": "https://www.cobasi.com.br/areia-para-gatos-like-cat-granulado-higienico-de-madeira-3701416/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:20:16.184Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Biscoito Pedigree Biscrok para Cães Adultos Raças Grandes Leite",
+  "ean": "7896029043271",
+  "marca": "Pedigree",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Petiscos",
+   "Cookies e Biscoitos"
+  ],
+  "preco": 27.99,
+  "de": null,
+  "url": "https://www.cobasi.com.br/biscrok-maxi-pedigree-3325775/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:20:19.121Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Ração GranPlus Menu Gatos Adultos Salmão e Arroz",
+  "ean": "7896048906793",
+  "marca": "Gran Plus",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Gatos",
+  "caminhoLoja": [
+   "Gatos",
+   "Ração",
+   "Ração Seca"
+  ],
+  "preco": 27.99,
+  "de": null,
+  "url": "https://www.cobasi.com.br/racao-gran-plus-gatos-adultos-salmao-e-arroz-3659460/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:20:22.566Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Combo Antipulgas Fiprolex Cães até 10kg",
+  "ean": "7898043433700",
+  "marca": "Fiprolex",
+  "modelo": "7898043433700",
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Medicamentos",
+   "Antipulgas e Carrapatos"
+  ],
+  "preco": 56.9,
+  "de": 81.9,
+  "url": "https://www.cobasi.com.br/combo-antipulgas-fiprolex-067ml-caes-ate-10kg-ceva-3766070/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/184442-194-194/Combo-Antipulgas-Fiprolex-Caes-ate-10kg-Ceva.jpg?v=638429347418900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:20:25.330Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Aditivo Antiodor Pipicat Campestre",
+  "ean": "7896273807797",
+  "marca": "Pipicat",
+  "modelo": "7896273807797",
+  "cat": null,
+  "catLoja": "Gatos",
+  "caminhoLoja": [
+   "Gatos",
+   "Higiene e Limpeza",
+   "Areia Higiênica"
+  ],
+  "preco": 18.5,
+  "de": null,
+  "url": "https://www.cobasi.com.br/aditivo-antiodor-campestre-500g-pipicat-3713724/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/353997-194-194/CAMPESTRE.jpg?v=638721121382030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:20:28.679Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Desinfetante Lysoform Pets Original",
+  "ean": "7894650939666",
+  "marca": "Lysoform",
+  "modelo": "7894650939666",
+  "cat": null,
+  "catLoja": "Casa",
+  "caminhoLoja": [
+   "Casa",
+   "Limpeza",
+   "Eliminador de Odores e Desinfetantes"
+  ],
+  "preco": 19.9,
+  "de": null,
+  "url": "https://www.cobasi.com.br/desinfetante-lysoform-pets-original-3670740/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1060915-194-194/Desinfetante-Lysoform-Pets-Original-1L.png?v=638611603883570000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": false,
+  "coletadoEm": "2026-12-11T22:20:31.210Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Eliminador de Odores Vet+20 Lavanda",
+  "ean": "7898285573622",
+  "marca": "Vet20",
+  "modelo": "7898285573622",
+  "cat": null,
+  "catLoja": "Casa",
+  "caminhoLoja": [
+   "Casa",
+   "Limpeza",
+   "Eliminador de Odores e Desinfetantes"
+  ],
+  "preco": 70.5,
+  "de": null,
+  "url": "https://www.cobasi.com.br/eliminador-de-odores-vet-20-lavanda-3748668/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/198760-194-194/Eliminador-de-Odores-Vet-20-Lavanda-3748668.jpg?v=638132127972500000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:20:33.575Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Ração Premier Formula Cães Adultos Raças Pequenas Frango e Mandioca",
+  "ean": "7897348200994",
+  "marca": "Premier",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Ração",
+   "Ração Seca"
+  ],
+  "preco": 39.99,
+  "de": null,
+  "url": "https://www.cobasi.com.br/racao-premier-formula-racas-pequenas-caes-adultos-3795267/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:20:36.055Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Bolsa Pet para Transporte Aéreo Fabrica Pet",
+  "ean": "7908260300928",
+  "marca": "Fabrica Pet",
+  "modelo": "7908260300928",
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Acessórios para Transporte",
+   "Bolsa de Transporte"
+  ],
+  "preco": 359.9,
+  "de": null,
+  "url": "https://www.cobasi.com.br/bolsa-de-transporte-em-aviao-gol-oficial-3826677/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1090771-194-194/Bolsa-Pet-para-Transporte-Aereo-Fabrica-Pet-fechada.webp?v=639294252219800000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:20:37.601Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Ração Premier Nutrição Clínica Hipoalergênico Cães Médio e Grande Porte Cordeiro e Arroz",
+  "ean": "7897348207351",
+  "marca": "Premier",
+  "modelo": "7897348207351",
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Ração",
+   "Ração Medicamentosa"
+  ],
+  "preco": 399.99,
+  "de": null,
+  "url": "https://www.cobasi.com.br/racao-premier-nutricao-clinica-hipoalergenico-caes-porte-medio-e-grande-3954861/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1083706-194-194/Racao-Premier-Nut-Clinica-Hipoalergenico-Caes-Med-e-Gde-Cordeiro-10.1kg-frente.webp?v=638918286793230000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:20:40.019Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "NexGard Antipulgas e Carrapatos para Cães de 25,1 a 50 kg",
+  "ean": "7898053774527",
+  "marca": "NexGard",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Medicamentos",
+   "Antipulgas e Carrapatos"
+  ],
+  "preco": 106.9,
+  "de": 152.99,
+  "url": "https://www.cobasi.com.br/antipulgas-e-carrapatos-nexgard-para-caes-de-25-a-50kg-3772330/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:20:41.568Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Ração Úmida Friskies Gatos Adultos Peru ao Molho",
+  "ean": "7891000118061",
+  "marca": "Friskies",
+  "modelo": "7891000118061",
+  "cat": null,
+  "catLoja": "Gatos",
+  "caminhoLoja": [
+   "Gatos",
+   "Ração",
+   "Ração Úmida"
+  ],
+  "preco": 3.79,
+  "de": null,
+  "url": "https://www.cobasi.com.br/racao-umida-nestle-purina-friskies-peru-ao-molho-gatos-adultos-3697826/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1113598-194-194/Racao Umida Friskies Gatos Adultos Peru ao Molho embalagem_FRENTE-01.webp?v=639214512610100000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:21:05.624Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Ração Úmida Friskies Gatos Adultos Atum ao Molho",
+  "ean": "7891000118115",
+  "marca": "Friskies",
+  "modelo": "7891000118115",
+  "cat": null,
+  "catLoja": "Gatos",
+  "caminhoLoja": [
+   "Gatos",
+   "Ração",
+   "Ração Úmida"
+  ],
+  "preco": 3.79,
+  "de": null,
+  "url": "https://www.cobasi.com.br/racao-umida-nestle-purina-friskies-atum-ao-molho-gatos-adultos-3697818/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1113588-194-194/Racao Umida Friskies Gatos Adultos Atum ao Molho embalagem_FRENTE-01.webp?v=639214509363770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:21:07.860Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Tapete Higiênico Slim Pads 80x60cm Petmais",
+  "ean": "7898917919224",
+  "marca": "Petmais",
+  "modelo": "7898917919224",
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Higiene e Limpeza",
+   "Tapete Higiênico"
+  ],
+  "preco": 82.5,
+  "de": null,
+  "url": "https://www.cobasi.com.br/tapete-higienico-slim-pads-petmais-3892688/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1077407-194-194/tapete-higienico-slim-pads-petmais_1.webp?v=638864816158100000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": false,
+  "coletadoEm": "2026-12-11T22:21:11.022Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Antipulgas Invicto Cães de 11,4 a 57 kg Dechra",
+  "ean": "7898344752814",
+  "marca": "Invicto",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Medicamentos",
+   "Antipulgas e Carrapatos"
+  ],
+  "preco": 27.99,
+  "de": null,
+  "url": "https://www.cobasi.com.br/antipulgas-invicto-caes-de-11-4-a-57-kg-dechra-3974153/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": false,
+  "coletadoEm": "2026-12-11T22:21:13.868Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Rótula Bovina Bona Pet Osso para Cachorro",
+  "ean": "7899638312936",
+  "marca": "Bona Pet",
+  "modelo": "7899638312936",
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Petiscos",
+   "Ossinhos e Petiscos"
+  ],
+  "preco": 7.5,
+  "de": null,
+  "url": "https://www.cobasi.com.br/rotula-bovina-bona-pet-osso-para-cachorro-3776335/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/981430-194-194/7899638312936.jpg?v=638772272400200000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:21:17.249Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Petisco Orelha para Cães Petiscão",
+  "ean": "7898396116022",
+  "marca": "Petiscao",
+  "modelo": "7898396116022",
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Petiscos",
+   "Ossinhos e Petiscos"
+  ],
+  "preco": 9.49,
+  "de": null,
+  "url": "https://www.cobasi.com.br/petisco-para-caes-orelha-petiscao-3966770/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/451472-194-194/Orelha_.jpg?v=637520393805730000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:21:20.767Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Antipulgas Advantage Max3 Cães 4kg a 10kg",
+  "ean": "7891106911252",
+  "marca": "Advantage",
+  "modelo": "7891106911252",
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Medicamentos",
+   "Antipulgas e Carrapatos"
+  ],
+  "preco": 115.5,
+  "de": 177.99,
+  "url": "https://www.cobasi.com.br/antipulgas-advantage-max3-caes-4kg-a-10kg-elanco-3211591/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1100465-194-194/Advantage Max3 - caes de 4 a 10kg - 3 pipetas.webp?v=639122844380770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:21:23.031Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Petisco Dreamies para Gatos Adultos Carne Tentadora",
+  "ean": "7896029028414",
+  "marca": "Dreamies",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Gatos",
+  "caminhoLoja": [
+   "Gatos",
+   "Petiscos",
+   "Petiscos"
+  ],
+  "preco": 6.99,
+  "de": null,
+  "url": "https://www.cobasi.com.br/petisco-dreamies-carne-para-gatos-adultos-3708224/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:21:25.270Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Ração Úmida Whiskas Sachê Frango ao Molho Gatos Adultos",
+  "ean": "7896029046173",
+  "marca": "Whiskas",
+  "modelo": "7896029046173",
+  "cat": null,
+  "catLoja": "Gatos",
+  "caminhoLoja": [
+   "Gatos",
+   "Ração",
+   "Ração Úmida"
+  ],
+  "preco": 2.99,
+  "de": null,
+  "url": "https://www.cobasi.com.br/racao-umida-whiskas-frango-ao-molho-3793981/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1051150-194-194/Racao-Umida-Whiskas-Sache-Frango-ao-Molho-Gatos-Adultos.png?v=639286132862300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:21:27.946Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Ração Royal Canin X-Small Cães Adultos Porte Mini",
+  "ean": "7896181215622",
+  "marca": "Royal Canin",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Ração",
+   "Ração Seca"
+  ],
+  "preco": 66.99,
+  "de": null,
+  "url": "https://www.cobasi.com.br/racao-x-small-adult-royal-canin-3699110/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:21:52.154Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Ração Coelho e Mini Coelho Serelepe",
+  "ean": "7898329490250",
+  "marca": "Criacao Forte",
+  "modelo": "7898329490250",
+  "cat": null,
+  "catLoja": "Outros-animais",
+  "caminhoLoja": [
+   "Outros-animais",
+   "Coelhos",
+   "Ração e Alimentos"
+  ],
+  "preco": 15.99,
+  "de": null,
+  "url": "https://www.cobasi.com.br/racao-coelho-e-mini-coelho-500g-serelepe-3792667/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1023262-194-194/7898329490250.jpg?v=638022983603770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:21:55.158Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Petisco Bilisko Bifinho de Maçã e Cenoura para Cães",
+  "ean": "7896447102789",
+  "marca": "Bilisko",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Petiscos",
+   "Bifinhos"
+  ],
+  "preco": 6.29,
+  "de": null,
+  "url": "https://www.cobasi.com.br/bifinho-de-maca-e-cenoura-para-caes-bilisko-3604887/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:21:57.413Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Ração Úmida Whiskas Sachê Salmão ao Molho Gatos Adultos",
+  "ean": "7896029046296",
+  "marca": "Whiskas",
+  "modelo": "7896029046296",
+  "cat": null,
+  "catLoja": "Gatos",
+  "caminhoLoja": [
+   "Gatos",
+   "Ração",
+   "Ração Úmida"
+  ],
+  "preco": 2.99,
+  "de": null,
+  "url": "https://www.cobasi.com.br/racao-umida-whiskas-salmao-ao-molho-3794384/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1051192-194-194/Racao-Umida-Whiskas-Sache-Salmao-ao-Molho-Gatos-Adultos-frente.png?v=639286133478700000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:22:22.416Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Petisco Gatos Kelcat Snacks Salmão",
+  "ean": "7896273804147",
+  "marca": "Kelcat",
+  "modelo": "7896273804147",
+  "cat": null,
+  "catLoja": "Gatos",
+  "caminhoLoja": [
+   "Gatos",
+   "Petiscos",
+   "Petiscos"
+  ],
+  "preco": 7.99,
+  "de": null,
+  "url": "https://www.cobasi.com.br/kelcat-snack-salmao-40g-3126772/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1051754-194-194/Petisco-Kelcat-Snack-Salmao-40g.png?v=638769605167730000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:22:25.801Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Ração Pro Plan Cães Adultos Raças Pequenas",
+  "ean": "7891000246030",
+  "marca": "Pro Plan",
+  "modelo": "7891000246030",
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Ração",
+   "Ração Seca"
+  ],
+  "preco": 188.9,
+  "de": 314.9,
+  "url": "https://www.cobasi.com.br/racao-para-caes-adultos-racas-pequenas-pro-plan-3559903/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/359304-194-194/7891000246030.jpg?v=638152850422300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": false,
+  "coletadoEm": "2026-12-11T22:22:50.198Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Aditivo Antiodor Pipicat Sem Perfume",
+  "ean": "7896273807810",
+  "marca": "Pipicat",
+  "modelo": "7896273807810",
+  "cat": null,
+  "catLoja": "Gatos",
+  "caminhoLoja": [
+   "Gatos",
+   "Higiene e Limpeza",
+   "Areia Higiênica"
+  ],
+  "preco": 17.99,
+  "de": null,
+  "url": "https://www.cobasi.com.br/aditivo-antiodor-sem-perfume-500g-pipicat-3713660/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/353994-194-194/antibacterial.jpg?v=638721119709870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": false,
+  "coletadoEm": "2026-12-11T22:22:52.769Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Ração Royal Canin Indoor Gatos Adultos",
+  "ean": "7896181212829",
+  "marca": "Royal Canin",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Gatos",
+  "caminhoLoja": [
+   "Gatos",
+   "Ração",
+   "Ração Seca"
+  ],
+  "preco": 33.43,
+  "de": 37.99,
+  "url": "https://www.cobasi.com.br/racao-royal-canin-gatos-indoor-3797782/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:22:55.508Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Antipulgas e Carrapatos Frontline Topspot para Cães de 1 a 10kg",
+  "ean": "7898053772554",
+  "marca": "Frontline",
+  "modelo": "7898053772554",
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Medicamentos",
+   "Antipulgas e Carrapatos"
+  ],
+  "preco": 36.54,
+  "de": 42.99,
+  "url": "https://www.cobasi.com.br/antipulgas-e-carrapatos-frontline-topspot-para-caes-de-1-a-10kg-3920312/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1011394-194-194/920312--1-.jpg?v=638137317235200000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:22:59.637Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Petisco Bilisko Palito Fino de Carne para Cães",
+  "ean": "7896447104578",
+  "marca": "Bilisko",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Petiscos",
+   "Sticks e Palitos"
+  ],
+  "preco": 6.29,
+  "de": null,
+  "url": "https://www.cobasi.com.br/palito-fino-de-carne-para-caes-bilisko-3739057/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:23:02.129Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Antipulgas Advantage Max3 Cães mais de 25kg",
+  "ean": "7891106911276",
+  "marca": "Advantage",
+  "modelo": "7891106911276",
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Medicamentos",
+   "Antipulgas e Carrapatos"
+  ],
+  "preco": 159.9,
+  "de": 245.99,
+  "url": "https://www.cobasi.com.br/antipulgas-advantage-max3-caes-mais-de-25kg-elanco-3211753/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1100481-194-194/Advantage-Max3---caes-acima-25kg---3-pipetas.webp?v=639122847255770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:23:05.134Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Ração Royal Canin Bolas de Pelo para Gatos Adultos",
+  "ean": "7896181213413",
+  "marca": "Royal Canin",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Gatos",
+  "caminhoLoja": [
+   "Gatos",
+   "Ração",
+   "Ração Seca"
+  ],
+  "preco": 45.9,
+  "de": 51.5,
+  "url": "https://www.cobasi.com.br/racao-royal-canin-gatos-intense-hairball-34-3647977/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:23:07.606Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Vermífugo Top Dog para Cães 2,5kg",
+  "ean": "7898019866631",
+  "marca": "Top Dog",
+  "modelo": "7898019866631",
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Medicamentos",
+   "Vermífugo"
+  ],
+  "preco": 34.5,
+  "de": 40.99,
+  "url": "https://www.cobasi.com.br/top-dog-caes-25kg-ourofino-3595209/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/325154-194-194/Top-Dog-Caes-25kg-Ourofino.jpg?v=638959668479100000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:23:10.275Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Ração Royal Canin Mini Light Cães Adultos Porte Pequeno com Tendência à Obesidade",
+  "ean": "7896181212492",
+  "marca": "Royal Canin",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Ração",
+   "Ração Seca"
+  ],
+  "preco": 69.55,
+  "de": null,
+  "url": "https://www.cobasi.com.br/racao-royal-canin-light-caes-adultos-porte-pequeno-e-mini-3510980/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:23:12.605Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Ração Golden Fórmula Cães Adultos Carne e Arroz",
+  "ean": "7897348203797",
+  "marca": "Golden",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Ração",
+   "Ração Seca"
+  ],
+  "preco": 59.99,
+  "de": null,
+  "url": "https://www.cobasi.com.br/racao-golden-formula-para-caes-adultos-carne-e-arroz-3615463/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:23:14.880Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Ração Úmida Guabi Natural Grain Free para Gatos Sabor Frango, Salmão e Vegetais",
+  "ean": "7896048917508",
+  "marca": "Guabi Natural",
+  "modelo": "7896048917508",
+  "cat": null,
+  "catLoja": "Gatos",
+  "caminhoLoja": [
+   "Gatos",
+   "Ração",
+   "Ração Úmida"
+  ],
+  "preco": 5.89,
+  "de": null,
+  "url": "https://www.cobasi.com.br/alimento-umido-para-gato-castrado-guabi-natural-grain-free-salmao-e-frango-3934968/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1107356-194-194/Racao-Umida-Guabi-Natural-Grain-Free-Gatos-Castrado-Salmao-e-Frango-1-M-COBASI-CDA254.webp?v=639248357187670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:23:38.824Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Prato Plástico Redondo para Vaso Terra Cota Sanremo",
+  "ean": "7896359004348",
+  "marca": "Sanremo",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Jardim",
+  "caminhoLoja": [
+   "Jardim",
+   "Decoração",
+   "Vasos e Cachepôs"
+  ],
+  "preco": 7.5,
+  "de": null,
+  "url": "https://www.cobasi.com.br/prato-redondo-para-vaso-terra-cota-sanremo-3258571/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:23:41.036Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Furolisin 10mg Diurético para Cães e Gatos",
+  "ean": "7898053597614",
+  "marca": "Furolisin",
+  "modelo": "7898053597614",
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Medicamentos",
+   "Anti-Inflamatório"
+  ],
+  "preco": 17.69,
+  "de": 19.99,
+  "url": "https://www.cobasi.com.br/furolisin-vetnil-10-comp-3949850/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/947028-194-194/7898053597614.jpg?v=637871013450170000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:23:44.184Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Comedouro Antiformiga para Gatos Mr. Bigode NF Pet Branco",
+  "ean": "7898680340010",
+  "marca": "NF PET",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Gatos",
+  "caminhoLoja": [
+   "Gatos",
+   "Acessórios de Alimentação",
+   "Comedouro"
+  ],
+  "preco": 30.9,
+  "de": 34.9,
+  "url": "https://www.cobasi.com.br/comedouro-antiformiga-para-gatos-mr-bigode-nf-pet-3936502/p",
+  "img": null,
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:23:46.646Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
+  "titulo": "Banho a Seco Pet Clean para Cães e Gatos",
+  "ean": "7898104093492",
+  "marca": "Pet Clean",
+  "modelo": "7898104093492",
+  "cat": null,
+  "catLoja": "Cachorro",
+  "caminhoLoja": [
+   "Cachorro",
+   "Higiene e Limpeza",
+   "Banho a Seco"
+  ],
+  "preco": 24.21,
+  "de": null,
+  "url": "https://www.cobasi.com.br/banho-a-seco-500ml-pet-clean-3770388/p",
+  "img": "https://cobasi.vteximg.com.br/arquivos/ids/1047165-194-194/banho-a-seco-500ml-pet-clean-frente-1.png?v=638222669808330000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:23:49.447Z"
+ },
+ {
+  "fonte": "sitemap-cobasi",
+  "loja": "Cobasi",
   "titulo": "Osso Bovino Mastigável Pure Toy 6-7",
   "ean": "7898074570054",
   "marca": "Pure Toy",
@@ -1245,7 +1245,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:07.568Z"
+  "coletadoEm": "2026-12-11T22:24:14.023Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1271,7 +1271,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:10.484Z"
+  "coletadoEm": "2026-12-11T22:24:16.498Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1297,7 +1297,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:12.861Z"
+  "coletadoEm": "2026-12-11T22:24:19.005Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1323,7 +1323,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:16.431Z"
+  "coletadoEm": "2026-12-11T22:24:21.997Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1349,7 +1349,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:19.004Z"
+  "coletadoEm": "2026-12-11T22:24:25.113Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1375,7 +1375,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:21.367Z"
+  "coletadoEm": "2026-12-11T22:24:27.336Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1401,7 +1401,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:23.892Z"
+  "coletadoEm": "2026-12-11T22:24:28.901Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1427,7 +1427,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:27.178Z"
+  "coletadoEm": "2026-12-11T22:24:44.390Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1453,7 +1453,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:29.545Z"
+  "coletadoEm": "2026-12-11T22:24:46.643Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1479,7 +1479,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:32.762Z"
+  "coletadoEm": "2026-12-11T22:24:48.819Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1505,7 +1505,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:36.204Z"
+  "coletadoEm": "2026-12-11T22:24:51.295Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1531,7 +1531,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:39.319Z"
+  "coletadoEm": "2026-12-11T22:24:53.653Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1557,7 +1557,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:43.395Z"
+  "coletadoEm": "2026-12-11T22:24:57.418Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1583,7 +1583,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:45.897Z"
+  "coletadoEm": "2026-12-11T22:24:59.825Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1609,7 +1609,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:48.401Z"
+  "coletadoEm": "2026-12-11T22:25:02.840Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1635,7 +1635,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:50.999Z"
+  "coletadoEm": "2026-12-11T22:25:09.620Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1661,7 +1661,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:53.599Z"
+  "coletadoEm": "2026-12-11T22:25:12.088Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1687,7 +1687,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:56.928Z"
+  "coletadoEm": "2026-12-11T22:25:16.062Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1713,7 +1713,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:00.012Z"
+  "coletadoEm": "2026-12-11T22:25:19.152Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1739,7 +1739,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:03.111Z"
+  "coletadoEm": "2026-12-11T22:25:23.193Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1765,7 +1765,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:05.715Z"
+  "coletadoEm": "2026-12-11T22:25:25.619Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1791,7 +1791,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:08.394Z"
+  "coletadoEm": "2026-12-11T22:25:28.287Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1817,7 +1817,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:10.930Z"
+  "coletadoEm": "2026-12-11T22:25:30.497Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1843,7 +1843,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:13.500Z"
+  "coletadoEm": "2026-12-11T22:25:33.526Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1869,7 +1869,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:16.048Z"
+  "coletadoEm": "2026-12-11T22:25:36.548Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1895,7 +1895,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:19.319Z"
+  "coletadoEm": "2026-12-11T22:25:39.760Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1921,7 +1921,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:23.771Z"
+  "coletadoEm": "2026-12-11T22:25:42.812Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1947,7 +1947,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:26.970Z"
+  "coletadoEm": "2026-12-11T22:25:45.950Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1973,7 +1973,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:30.046Z"
+  "coletadoEm": "2026-12-11T22:25:48.802Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -1999,7 +1999,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:32.393Z"
+  "coletadoEm": "2026-12-11T22:25:51.828Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2025,7 +2025,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:35.521Z"
+  "coletadoEm": "2026-12-11T22:25:54.792Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2051,7 +2051,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:37.860Z"
+  "coletadoEm": "2026-12-11T22:25:57.279Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2077,7 +2077,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:40.187Z"
+  "coletadoEm": "2026-12-11T22:25:59.570Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2103,7 +2103,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:43.220Z"
+  "coletadoEm": "2026-12-11T22:26:01.779Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2129,7 +2129,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:46.036Z"
+  "coletadoEm": "2026-12-11T22:26:04.698Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2145,7 +2145,7 @@
    "Medicamentos",
    "Antialérgico"
   ],
-  "preco": 163.9,
+  "preco": 152.5,
   "de": 234.99,
   "url": "https://www.cobasi.com.br/apoquel-dermatologico-zoetis-para-cachorro-3-6-mg-3816434/p",
   "img": "https://cobasi.vteximg.com.br/arquivos/ids/1116916-194-194/Apoquel-36-mg---Tratamento-para-coceira-em-Caes.webp?v=639250921462470000",
@@ -2155,7 +2155,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:49.693Z"
+  "coletadoEm": "2026-12-11T22:26:07.231Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2181,7 +2181,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:52.220Z"
+  "coletadoEm": "2026-12-11T22:26:09.752Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2207,7 +2207,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:54.607Z"
+  "coletadoEm": "2026-12-11T22:26:11.997Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2233,7 +2233,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:57.219Z"
+  "coletadoEm": "2026-12-11T22:26:13.554Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2259,7 +2259,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:00.387Z"
+  "coletadoEm": "2026-12-11T22:26:15.114Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2285,7 +2285,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:03.460Z"
+  "coletadoEm": "2026-12-11T22:26:17.382Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2311,7 +2311,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:05.968Z"
+  "coletadoEm": "2026-12-11T22:26:19.849Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2337,7 +2337,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:45:09.339Z"
+  "coletadoEm": "2026-12-11T22:26:23.182Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2363,7 +2363,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:13.316Z"
+  "coletadoEm": "2026-12-11T22:26:26.574Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2389,7 +2389,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:16.583Z"
+  "coletadoEm": "2026-12-11T22:26:29.724Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2415,7 +2415,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:20.023Z"
+  "coletadoEm": "2026-12-11T22:26:32.293Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2441,7 +2441,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:23.538Z"
+  "coletadoEm": "2026-12-11T22:26:35.739Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2467,7 +2467,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:26.094Z"
+  "coletadoEm": "2026-12-11T22:26:37.295Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2493,7 +2493,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:29.245Z"
+  "coletadoEm": "2026-12-11T22:26:39.692Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2519,7 +2519,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:31.623Z"
+  "coletadoEm": "2026-12-11T22:26:41.986Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2545,7 +2545,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:34.758Z"
+  "coletadoEm": "2026-12-11T22:26:44.608Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2571,7 +2571,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:37.748Z"
+  "coletadoEm": "2026-12-11T22:26:47.054Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2597,7 +2597,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:40.681Z"
+  "coletadoEm": "2026-12-11T22:26:49.446Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2623,7 +2623,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:43.262Z"
+  "coletadoEm": "2026-12-11T22:26:51.869Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2649,7 +2649,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:45.620Z"
+  "coletadoEm": "2026-12-11T22:26:54.129Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2675,7 +2675,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:48.355Z"
+  "coletadoEm": "2026-12-11T22:26:56.560Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2701,7 +2701,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:50.931Z"
+  "coletadoEm": "2026-12-11T22:26:59.770Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2727,7 +2727,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:53.435Z"
+  "coletadoEm": "2026-12-11T22:27:02.345Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2753,7 +2753,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:56.800Z"
+  "coletadoEm": "2026-12-11T22:27:04.890Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2779,7 +2779,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:45:59.319Z"
+  "coletadoEm": "2026-12-11T22:27:10.293Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2805,7 +2805,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:01.653Z"
+  "coletadoEm": "2026-12-11T22:27:12.958Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2831,7 +2831,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:04.225Z"
+  "coletadoEm": "2026-12-11T22:27:15.338Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2857,7 +2857,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:06.574Z"
+  "coletadoEm": "2026-12-11T22:27:17.457Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2883,7 +2883,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:09.644Z"
+  "coletadoEm": "2026-12-11T22:27:21.908Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2909,7 +2909,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:12.210Z"
+  "coletadoEm": "2026-12-11T22:27:24.120Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2935,7 +2935,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:15.117Z"
+  "coletadoEm": "2026-12-11T22:27:27.120Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2961,7 +2961,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:17.752Z"
+  "coletadoEm": "2026-12-11T22:27:30.464Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -2987,7 +2987,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:20.437Z"
+  "coletadoEm": "2026-12-11T22:27:32.890Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3013,7 +3013,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:23.098Z"
+  "coletadoEm": "2026-12-11T22:27:35.321Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3039,7 +3039,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:26.018Z"
+  "coletadoEm": "2026-12-11T22:27:38.483Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3065,7 +3065,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:28.862Z"
+  "coletadoEm": "2026-12-11T22:27:40.780Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3091,7 +3091,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:31.505Z"
+  "coletadoEm": "2026-12-11T22:27:43.373Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3117,7 +3117,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:33.909Z"
+  "coletadoEm": "2026-12-11T22:27:44.919Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3143,7 +3143,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:36.490Z"
+  "coletadoEm": "2026-12-11T22:27:48.096Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3169,7 +3169,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:39.477Z"
+  "coletadoEm": "2026-12-11T22:27:50.638Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3195,7 +3195,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:42.079Z"
+  "coletadoEm": "2026-12-11T22:27:52.939Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3221,7 +3221,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:46:45.662Z"
+  "coletadoEm": "2026-12-11T22:27:56.128Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3247,7 +3247,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:49.097Z"
+  "coletadoEm": "2026-12-11T22:27:59.187Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3273,7 +3273,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:51.677Z"
+  "coletadoEm": "2026-12-11T22:28:01.283Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3299,7 +3299,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:54.856Z"
+  "coletadoEm": "2026-12-11T22:28:04.530Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3325,7 +3325,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:57.296Z"
+  "coletadoEm": "2026-12-11T22:28:07.007Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3351,7 +3351,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:00.437Z"
+  "coletadoEm": "2026-12-11T22:28:09.463Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3377,7 +3377,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:03.538Z"
+  "coletadoEm": "2026-12-11T22:28:12.434Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3403,7 +3403,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:06.042Z"
+  "coletadoEm": "2026-12-11T22:28:14.814Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3429,7 +3429,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:08.511Z"
+  "coletadoEm": "2026-12-11T22:28:17.285Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3455,7 +3455,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:11.925Z"
+  "coletadoEm": "2026-12-11T22:28:20.247Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3481,7 +3481,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:14.958Z"
+  "coletadoEm": "2026-12-11T22:28:23.602Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3507,7 +3507,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:18.086Z"
+  "coletadoEm": "2026-12-11T22:28:25.980Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3533,7 +3533,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:20.632Z"
+  "coletadoEm": "2026-12-11T22:28:29.170Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3559,7 +3559,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:23.098Z"
+  "coletadoEm": "2026-12-11T22:28:32.165Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3585,7 +3585,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:26.548Z"
+  "coletadoEm": "2026-12-11T22:28:35.107Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3611,7 +3611,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:29.595Z"
+  "coletadoEm": "2026-12-11T22:28:37.451Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3637,7 +3637,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:32.271Z"
+  "coletadoEm": "2026-12-11T22:28:41.017Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3663,7 +3663,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:34.835Z"
+  "coletadoEm": "2026-12-11T22:28:43.433Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3679,7 +3679,7 @@
    "Ração",
    "Ração Seca"
   ],
-  "preco": 159.79,
+  "preco": 144.5,
   "de": 187.99,
   "url": "https://www.cobasi.com.br/racao-hills-caes-filhotes-pedacos-pequenos-3965359/p",
   "img": null,
@@ -3689,7 +3689,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:37.412Z"
+  "coletadoEm": "2026-12-11T22:28:46.431Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3715,7 +3715,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:39.943Z"
+  "coletadoEm": "2026-12-11T22:28:48.829Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3741,7 +3741,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:43.071Z"
+  "coletadoEm": "2026-12-11T22:28:52.261Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3767,7 +3767,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:46.790Z"
+  "coletadoEm": "2026-12-11T22:28:54.648Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3793,7 +3793,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:49.979Z"
+  "coletadoEm": "2026-12-11T22:28:57.047Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3809,8 +3809,8 @@
    "Ração",
    "Ração Seca"
   ],
-  "preco": 525.99,
-  "de": null,
+  "preco": 430.9,
+  "de": 525.99,
   "url": "https://www.cobasi.com.br/racao-hills-caes-adultos-light-pedacos-pequenos-3965928/p",
   "img": "https://cobasi.vteximg.com.br/arquivos/ids/1096322-194-194/Racao-Hills-Science-Diet-Light-Pedacos-Pequenos-Caes-Adultos-frente.webp?v=639059185294630000",
   "vendedor": {
@@ -3819,7 +3819,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:52.372Z"
+  "coletadoEm": "2026-12-11T22:28:59.459Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3845,7 +3845,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:55.984Z"
+  "coletadoEm": "2026-12-11T22:29:03.494Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3871,7 +3871,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:47:58.531Z"
+  "coletadoEm": "2026-12-11T22:29:05.924Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3897,7 +3897,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:01.869Z"
+  "coletadoEm": "2026-12-11T22:29:08.293Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3923,7 +3923,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:04.454Z"
+  "coletadoEm": "2026-12-11T22:29:10.499Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3949,7 +3949,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:48:07.420Z"
+  "coletadoEm": "2026-12-11T22:29:12.910Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -3975,7 +3975,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:48:10.682Z"
+  "coletadoEm": "2026-12-11T22:29:16.298Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4001,7 +4001,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:48:14.148Z"
+  "coletadoEm": "2026-12-11T22:29:19.414Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4027,7 +4027,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:16.716Z"
+  "coletadoEm": "2026-12-11T22:29:21.763Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4053,7 +4053,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:48:19.174Z"
+  "coletadoEm": "2026-12-11T22:29:25.134Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4079,7 +4079,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:22.320Z"
+  "coletadoEm": "2026-12-11T22:29:28.137Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4105,7 +4105,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:25.066Z"
+  "coletadoEm": "2026-12-11T22:29:31.149Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4131,7 +4131,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:27.608Z"
+  "coletadoEm": "2026-12-11T22:29:33.501Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4157,7 +4157,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:30.986Z"
+  "coletadoEm": "2026-12-11T22:29:36.409Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4183,7 +4183,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:34.115Z"
+  "coletadoEm": "2026-12-11T22:29:38.922Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4209,7 +4209,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:36.913Z"
+  "coletadoEm": "2026-12-11T22:29:41.406Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4235,7 +4235,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:41.544Z"
+  "coletadoEm": "2026-12-11T22:29:44.194Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4261,7 +4261,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:45.815Z"
+  "coletadoEm": "2026-12-11T22:29:46.989Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4287,7 +4287,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:48.385Z"
+  "coletadoEm": "2026-12-11T22:29:49.355Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4313,7 +4313,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:51.058Z"
+  "coletadoEm": "2026-12-11T22:29:52.135Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4339,7 +4339,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:53.966Z"
+  "coletadoEm": "2026-12-11T22:29:55.250Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4365,7 +4365,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:57.212Z"
+  "coletadoEm": "2026-12-11T22:29:57.566Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4391,7 +4391,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:00.547Z"
+  "coletadoEm": "2026-12-11T22:30:01.005Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4417,7 +4417,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:03.249Z"
+  "coletadoEm": "2026-12-11T22:30:04.334Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4443,7 +4443,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:06.746Z"
+  "coletadoEm": "2026-12-11T22:30:07.404Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4469,7 +4469,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:09.817Z"
+  "coletadoEm": "2026-12-11T22:30:10.620Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4495,7 +4495,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:12.352Z"
+  "coletadoEm": "2026-12-11T22:30:13.774Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4521,7 +4521,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:15.514Z"
+  "coletadoEm": "2026-12-11T22:30:17.378Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4547,7 +4547,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:18.217Z"
+  "coletadoEm": "2026-12-11T22:30:21.208Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4573,7 +4573,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:20.762Z"
+  "coletadoEm": "2026-12-11T22:30:25.566Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4599,7 +4599,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:23.257Z"
+  "coletadoEm": "2026-12-11T22:30:27.771Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4625,7 +4625,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:26.155Z"
+  "coletadoEm": "2026-12-11T22:30:30.836Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4651,7 +4651,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:28.990Z"
+  "coletadoEm": "2026-12-11T22:30:33.406Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4677,7 +4677,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:31.854Z"
+  "coletadoEm": "2026-12-11T22:30:36.818Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4703,7 +4703,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:34.769Z"
+  "coletadoEm": "2026-12-11T22:30:40.210Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4729,7 +4729,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:37.130Z"
+  "coletadoEm": "2026-12-11T22:30:42.482Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4755,7 +4755,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:39.746Z"
+  "coletadoEm": "2026-12-11T22:30:44.630Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4781,7 +4781,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:42.942Z"
+  "coletadoEm": "2026-12-11T22:30:46.889Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4807,7 +4807,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:45.755Z"
+  "coletadoEm": "2026-12-11T22:30:49.494Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4833,7 +4833,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:48.350Z"
+  "coletadoEm": "2026-12-11T22:30:51.855Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4859,7 +4859,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:50.734Z"
+  "coletadoEm": "2026-12-11T22:30:54.112Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4885,7 +4885,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:53.948Z"
+  "coletadoEm": "2026-12-11T22:30:56.671Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4911,7 +4911,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:56.499Z"
+  "coletadoEm": "2026-12-11T22:30:58.798Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4937,7 +4937,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:59.312Z"
+  "coletadoEm": "2026-12-11T22:31:01.460Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4963,7 +4963,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:01.725Z"
+  "coletadoEm": "2026-12-11T22:31:03.736Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -4989,7 +4989,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:04.246Z"
+  "coletadoEm": "2026-12-11T22:31:06.155Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5015,7 +5015,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:07.608Z"
+  "coletadoEm": "2026-12-11T22:31:09.912Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5041,7 +5041,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:10.235Z"
+  "coletadoEm": "2026-12-11T22:31:12.429Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5067,7 +5067,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:13.459Z"
+  "coletadoEm": "2026-12-11T22:31:14.638Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5093,7 +5093,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:16.022Z"
+  "coletadoEm": "2026-12-11T22:31:17.551Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5119,7 +5119,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:18.570Z"
+  "coletadoEm": "2026-12-11T22:31:19.996Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5145,7 +5145,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:20.892Z"
+  "coletadoEm": "2026-12-11T22:31:22.829Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5171,7 +5171,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:23.946Z"
+  "coletadoEm": "2026-12-11T22:31:25.192Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5197,7 +5197,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:26.540Z"
+  "coletadoEm": "2026-12-11T22:31:28.325Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5223,7 +5223,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:29.828Z"
+  "coletadoEm": "2026-12-11T22:31:30.539Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5249,7 +5249,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:33.162Z"
+  "coletadoEm": "2026-12-11T22:31:34.238Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5275,7 +5275,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:36.375Z"
+  "coletadoEm": "2026-12-11T22:31:37.970Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5301,7 +5301,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:39.675Z"
+  "coletadoEm": "2026-12-11T22:31:41.268Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5327,7 +5327,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:42.754Z"
+  "coletadoEm": "2026-12-11T22:31:44.295Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5353,7 +5353,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:45.834Z"
+  "coletadoEm": "2026-12-11T22:31:47.687Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5379,7 +5379,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:50.097Z"
+  "coletadoEm": "2026-12-11T22:31:52.821Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5405,7 +5405,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:52.632Z"
+  "coletadoEm": "2026-12-11T22:31:56.096Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5431,7 +5431,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:55.217Z"
+  "coletadoEm": "2026-12-11T22:31:59.641Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5457,7 +5457,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:58.459Z"
+  "coletadoEm": "2026-12-11T22:32:02.059Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5483,7 +5483,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:51:01.026Z"
+  "coletadoEm": "2026-12-11T22:32:04.530Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5509,7 +5509,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:03.645Z"
+  "coletadoEm": "2026-12-11T22:32:06.831Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5535,7 +5535,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:06.581Z"
+  "coletadoEm": "2026-12-11T22:32:09.843Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5561,7 +5561,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:09.473Z"
+  "coletadoEm": "2026-12-11T22:32:12.303Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5587,7 +5587,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:12.445Z"
+  "coletadoEm": "2026-12-11T22:32:15.501Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5613,7 +5613,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:14.792Z"
+  "coletadoEm": "2026-12-11T22:32:17.817Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5639,7 +5639,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:17.129Z"
+  "coletadoEm": "2026-12-11T22:32:21.059Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5665,7 +5665,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:19.858Z"
+  "coletadoEm": "2026-12-11T22:32:24.197Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5691,7 +5691,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:22.454Z"
+  "coletadoEm": "2026-12-11T22:32:28.273Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5717,7 +5717,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:25.753Z"
+  "coletadoEm": "2026-12-11T22:32:30.666Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5743,7 +5743,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:29.526Z"
+  "coletadoEm": "2026-12-11T22:32:34.193Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5769,7 +5769,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:32.929Z"
+  "coletadoEm": "2026-12-11T22:32:37.901Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5795,7 +5795,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:36.115Z"
+  "coletadoEm": "2026-12-11T22:32:40.981Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5821,7 +5821,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:39.203Z"
+  "coletadoEm": "2026-12-11T22:32:44.225Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5847,7 +5847,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:41.836Z"
+  "coletadoEm": "2026-12-11T22:32:47.560Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5873,7 +5873,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:44.363Z"
+  "coletadoEm": "2026-12-11T22:32:50.901Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5899,7 +5899,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:47.789Z"
+  "coletadoEm": "2026-12-11T22:32:53.377Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5925,7 +5925,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:51.515Z"
+  "coletadoEm": "2026-12-11T22:32:56.642Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5951,7 +5951,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:54.507Z"
+  "coletadoEm": "2026-12-11T22:33:00.000Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -5977,7 +5977,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:58.091Z"
+  "coletadoEm": "2026-12-11T22:33:03.046Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6003,7 +6003,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:00.646Z"
+  "coletadoEm": "2026-12-11T22:33:06.204Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6029,7 +6029,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:03.304Z"
+  "coletadoEm": "2026-12-11T22:33:09.322Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6055,7 +6055,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:06.471Z"
+  "coletadoEm": "2026-12-11T22:33:12.355Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6081,7 +6081,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:09.010Z"
+  "coletadoEm": "2026-12-11T22:33:15.415Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6107,7 +6107,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:12.545Z"
+  "coletadoEm": "2026-12-11T22:33:17.936Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6133,7 +6133,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:16.159Z"
+  "coletadoEm": "2026-12-11T22:33:21.049Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6159,7 +6159,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:19.251Z"
+  "coletadoEm": "2026-12-11T22:33:24.106Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6185,7 +6185,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:22.934Z"
+  "coletadoEm": "2026-12-11T22:33:27.830Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6211,7 +6211,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:25.982Z"
+  "coletadoEm": "2026-12-11T22:33:30.782Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6237,7 +6237,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:29.387Z"
+  "coletadoEm": "2026-12-11T22:33:34.403Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6263,7 +6263,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:32.803Z"
+  "coletadoEm": "2026-12-11T22:33:37.714Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6289,7 +6289,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:35.333Z"
+  "coletadoEm": "2026-12-11T22:33:40.997Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6315,7 +6315,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:38.589Z"
+  "coletadoEm": "2026-12-11T22:33:44.079Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6341,7 +6341,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:41.888Z"
+  "coletadoEm": "2026-12-11T22:33:47.309Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6367,7 +6367,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:45.410Z"
+  "coletadoEm": "2026-12-11T22:33:50.272Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6393,7 +6393,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:47.954Z"
+  "coletadoEm": "2026-12-11T22:33:54.016Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6419,7 +6419,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:51.367Z"
+  "coletadoEm": "2026-12-11T22:33:55.570Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6445,7 +6445,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:53.926Z"
+  "coletadoEm": "2026-12-11T22:33:58.982Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6471,7 +6471,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:57.456Z"
+  "coletadoEm": "2026-12-11T22:34:01.926Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6497,7 +6497,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:59.956Z"
+  "coletadoEm": "2026-12-11T22:34:04.324Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6523,7 +6523,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:03.527Z"
+  "coletadoEm": "2026-12-11T22:34:07.331Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6549,7 +6549,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:06.090Z"
+  "coletadoEm": "2026-12-11T22:34:09.587Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6575,7 +6575,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:08.641Z"
+  "coletadoEm": "2026-12-11T22:34:12.011Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6601,7 +6601,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:13.677Z"
+  "coletadoEm": "2026-12-11T22:34:14.210Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6627,7 +6627,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:17.198Z"
+  "coletadoEm": "2026-12-11T22:34:16.632Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6653,7 +6653,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:53:20.240Z"
+  "coletadoEm": "2026-12-11T22:34:19.642Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6679,7 +6679,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:24.208Z"
+  "coletadoEm": "2026-12-11T22:34:22.063Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6705,7 +6705,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:26.783Z"
+  "coletadoEm": "2026-12-11T22:34:24.477Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6731,7 +6731,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:29.163Z"
+  "coletadoEm": "2026-12-11T22:34:27.656Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6757,7 +6757,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:53:31.680Z"
+  "coletadoEm": "2026-12-11T22:34:30.691Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6783,7 +6783,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:35.473Z"
+  "coletadoEm": "2026-12-11T22:34:33.116Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6809,7 +6809,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:38.108Z"
+  "coletadoEm": "2026-12-11T22:34:36.487Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6835,7 +6835,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:41.378Z"
+  "coletadoEm": "2026-12-11T22:34:38.038Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6861,7 +6861,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:43.891Z"
+  "coletadoEm": "2026-12-11T22:34:40.975Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6887,7 +6887,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:46.478Z"
+  "coletadoEm": "2026-12-11T22:34:43.572Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6913,7 +6913,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:53:49.035Z"
+  "coletadoEm": "2026-12-11T22:34:46.052Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6939,7 +6939,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:52.608Z"
+  "coletadoEm": "2026-12-11T22:34:49.336Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6965,7 +6965,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:55.676Z"
+  "coletadoEm": "2026-12-11T22:34:52.278Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -6991,7 +6991,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:59.322Z"
+  "coletadoEm": "2026-12-11T22:34:55.033Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7017,7 +7017,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:02.520Z"
+  "coletadoEm": "2026-12-11T22:34:58.239Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7043,7 +7043,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:05.271Z"
+  "coletadoEm": "2026-12-11T22:35:01.255Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7069,7 +7069,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:08.680Z"
+  "coletadoEm": "2026-12-11T22:35:04.251Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7095,7 +7095,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:12.049Z"
+  "coletadoEm": "2026-12-11T22:35:08.752Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7121,7 +7121,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:14.556Z"
+  "coletadoEm": "2026-12-11T22:35:11.692Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7147,7 +7147,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:17.086Z"
+  "coletadoEm": "2026-12-11T22:35:14.910Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7173,7 +7173,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:19.581Z"
+  "coletadoEm": "2026-12-11T22:35:17.879Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7199,7 +7199,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:22.790Z"
+  "coletadoEm": "2026-12-11T22:35:20.946Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7225,7 +7225,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:26.359Z"
+  "coletadoEm": "2026-12-11T22:35:25.986Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7251,7 +7251,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:29.705Z"
+  "coletadoEm": "2026-12-11T22:35:30.609Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7277,7 +7277,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:33.101Z"
+  "coletadoEm": "2026-12-11T22:35:33.705Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7303,7 +7303,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:35.652Z"
+  "coletadoEm": "2026-12-11T22:35:36.108Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7329,7 +7329,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:39.229Z"
+  "coletadoEm": "2026-12-11T22:35:38.659Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7355,7 +7355,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:54:41.862Z"
+  "coletadoEm": "2026-12-11T22:35:41.714Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7381,7 +7381,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:45.084Z"
+  "coletadoEm": "2026-12-11T22:35:45.010Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7407,7 +7407,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:47.902Z"
+  "coletadoEm": "2026-12-11T22:35:48.209Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7433,7 +7433,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:51.034Z"
+  "coletadoEm": "2026-12-11T22:35:51.971Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7459,7 +7459,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:54.815Z"
+  "coletadoEm": "2026-12-11T22:35:56.005Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7485,7 +7485,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:59.178Z"
+  "coletadoEm": "2026-12-11T22:35:59.585Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7511,7 +7511,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:55:02.425Z"
+  "coletadoEm": "2026-12-11T22:36:04.040Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7537,7 +7537,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:55:05.370Z"
+  "coletadoEm": "2026-12-11T22:36:06.969Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7563,7 +7563,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:55:08.248Z"
+  "coletadoEm": "2026-12-11T22:36:08.523Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7589,7 +7589,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:55:10.458Z"
+  "coletadoEm": "2026-12-11T22:36:10.079Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7615,7 +7615,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:55:12.859Z"
+  "coletadoEm": "2026-12-11T22:36:11.636Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7641,7 +7641,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:55:16.192Z"
+  "coletadoEm": "2026-12-11T22:36:14.647Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7667,7 +7667,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:55:19.481Z"
+  "coletadoEm": "2026-12-11T22:36:17.771Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7693,7 +7693,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:55:22.893Z"
+  "coletadoEm": "2026-12-11T22:36:20.770Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7719,7 +7719,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:55:25.834Z"
+  "coletadoEm": "2026-12-11T22:36:23.987Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7745,7 +7745,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:55:28.962Z"
+  "coletadoEm": "2026-12-11T22:36:27.033Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7771,7 +7771,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:55:32.149Z"
+  "coletadoEm": "2026-12-11T22:36:30.669Z"
  },
  {
   "fonte": "sitemap-cobasi",
@@ -7797,6 +7797,6 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:55:33.688Z"
+  "coletadoEm": "2026-12-11T22:36:34.144Z"
  }
 ]

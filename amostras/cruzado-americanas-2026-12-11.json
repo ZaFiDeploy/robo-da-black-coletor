@@ -286,5 +286,29 @@
    "disponivel": true,
    "coletadoEm": "2026-12-11T09:05:27.625Z"
   }
+ },
+ {
+  "url": "https://www.rihappy.com.br/fisher-price-brilliant-basics-potinhos-empilhar-rolar-w4472-100002091/p",
+  "loja": "Ri Happy",
+  "titulo": "Potinhos Empilhar &amp; Rolar - Brilliant Basics - Fisher-Price",
+  "preco": 66.99,
+  "de": 109.99,
+  "ean": "0746775053383",
+  "por": "ean",
+  "candidatos": 2,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Brinquedo de Empilhar Educativo Fisher-Price Brilliant Basics com 10 Potes e 1 Bola",
+   "ean": "0746775053383",
+   "marca": "Fisher Price",
+   "modelo": "180852900",
+   "preco": 59.99,
+   "de": 119.9,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/potinho-empilhar---rolar-8329147/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37144362/image-f16d6a4654964b45a7e3e94c01ac41f6.jpg?v=639011429854370000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-11T22:48:39.099Z"
+  }
  }
 ]

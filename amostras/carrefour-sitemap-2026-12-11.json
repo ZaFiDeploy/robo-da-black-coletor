@@ -19,7 +19,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:40:39.090Z"
+  "coletadoEm": "2026-12-11T22:20:06.982Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -41,7 +41,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:40:41.583Z"
+  "coletadoEm": "2026-12-11T22:20:09.742Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -63,7 +63,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:40:55.588Z"
+  "coletadoEm": "2026-12-11T22:20:25.696Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -85,7 +85,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:06.385Z"
+  "coletadoEm": "2026-12-11T22:20:37.875Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -107,7 +107,29 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:41:17.481Z"
+  "coletadoEm": "2026-12-11T22:20:49.576Z"
+ },
+ {
+  "fonte": "sitemap-carrefour",
+  "loja": "Carrefour",
+  "titulo": "Cafeteira Oster Inox 1,2L - 220V",
+  "ean": "7898700210934",
+  "marca": "Oster",
+  "modelo": "MP910366423",
+  "cat": null,
+  "catLoja": null,
+  "caminhoLoja": [],
+  "preco": 144,
+  "de": null,
+  "url": "https://www.carrefour.com.br/produto/cafeteira-oster-inox-12l-220v-9319605",
+  "img": "https://carrefourbr.vtexassets.com/arquivos/ids/42029106/90e93d2da4c845b082c7e99296c97926.jpg?v=637837369120500000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-11T22:20:53.519Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -129,7 +151,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:41:23.666Z"
+  "coletadoEm": "2026-12-11T22:20:56.196Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -151,7 +173,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:41:41.286Z"
+  "coletadoEm": "2026-12-11T22:21:14.312Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -173,7 +195,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:41:44.277Z"
+  "coletadoEm": "2026-12-11T22:21:18.534Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -195,7 +217,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:42:00.150Z"
+  "coletadoEm": "2026-12-11T22:21:34.517Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -217,7 +239,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:05.884Z"
+  "coletadoEm": "2026-12-11T22:21:40.206Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -239,7 +261,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:29.007Z"
+  "coletadoEm": "2026-12-11T22:22:05.762Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -261,7 +283,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:31.544Z"
+  "coletadoEm": "2026-12-11T22:22:08.464Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -283,7 +305,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:34.152Z"
+  "coletadoEm": "2026-12-11T22:22:11.768Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -305,7 +327,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:36.888Z"
+  "coletadoEm": "2026-12-11T22:22:15.384Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -327,7 +349,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:39.419Z"
+  "coletadoEm": "2026-12-11T22:22:17.377Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -339,7 +361,7 @@
   "cat": null,
   "catLoja": null,
   "caminhoLoja": [],
-  "preco": 99.9,
+  "preco": 89.9,
   "de": null,
   "url": "https://www.carrefour.com.br/produto/colchao-inflavel-casal-carrefour-carrefour-4788501",
   "img": "https://carrefourbr.vtexassets.com/arquivos/ids/26351806/8920109_1.jpg?v=637728642806470000",
@@ -349,7 +371,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:41.866Z"
+  "coletadoEm": "2026-12-11T22:22:19.789Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -371,7 +393,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:44.350Z"
+  "coletadoEm": "2026-12-11T22:22:21.794Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -383,7 +405,7 @@
   "cat": null,
   "catLoja": null,
   "caminhoLoja": [],
-  "preco": 1513.9,
+  "preco": 1559.6,
   "de": null,
   "url": "https://www.carrefour.com.br/produto/kit-4-pneus-aro-16-18555r16-westlake-83v-z108-cr65854-10837874",
   "img": "https://carrefourbr.vtexassets.com/arquivos/ids/18279996/kit-4-pneus-aro-16-westlake-185-55r16-rp28-cr65854-1.jpg?v=639283566579700000",
@@ -393,7 +415,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:42:46.840Z"
+  "coletadoEm": "2026-12-11T22:22:24.486Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -405,7 +427,7 @@
   "cat": null,
   "catLoja": null,
   "caminhoLoja": [],
-  "preco": 69.99,
+  "preco": 69.9,
   "de": null,
   "url": "https://www.carrefour.com.br/produto/colchao-inflavel-solteiro-carrefour-azul-4788502",
   "img": "https://carrefourbr.vtexassets.com/arquivos/ids/26351750/8920087_1.jpg?v=637728642155900000",
@@ -415,7 +437,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:42:50.009Z"
+  "coletadoEm": "2026-12-11T22:22:27.043Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -437,7 +459,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:42:53.357Z"
+  "coletadoEm": "2026-12-11T22:22:30.037Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -459,7 +481,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:42:55.657Z"
+  "coletadoEm": "2026-12-11T22:22:32.553Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -481,7 +503,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:00.384Z"
+  "coletadoEm": "2026-12-11T22:22:35.993Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -503,7 +525,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:02.842Z"
+  "coletadoEm": "2026-12-11T22:22:38.325Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -525,7 +547,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:08.278Z"
+  "coletadoEm": "2026-12-11T22:22:44.576Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -547,7 +569,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:22.258Z"
+  "coletadoEm": "2026-12-11T22:22:58.090Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -569,7 +591,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:30.299Z"
+  "coletadoEm": "2026-12-11T22:23:06.280Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -591,7 +613,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:43:44.067Z"
+  "coletadoEm": "2026-12-11T22:23:19.585Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -613,7 +635,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:43:57.629Z"
+  "coletadoEm": "2026-12-11T22:23:33.672Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -635,7 +657,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:05.863Z"
+  "coletadoEm": "2026-12-11T22:23:42.595Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -657,7 +679,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:11.700Z"
+  "coletadoEm": "2026-12-11T22:23:47.692Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -679,7 +701,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:44:17.871Z"
+  "coletadoEm": "2026-12-11T22:23:53.552Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -701,7 +723,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:46:12.946Z"
+  "coletadoEm": "2026-12-11T22:26:04.750Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -723,7 +745,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:46:17.687Z"
+  "coletadoEm": "2026-12-11T22:26:10.621Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -745,7 +767,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:20.599Z"
+  "coletadoEm": "2026-12-11T22:26:14.113Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -767,7 +789,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:46:26.090Z"
+  "coletadoEm": "2026-12-11T22:26:19.157Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -789,7 +811,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:14.698Z"
+  "coletadoEm": "2026-12-11T22:27:08.969Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -811,7 +833,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:47:26.625Z"
+  "coletadoEm": "2026-12-11T22:27:20.432Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -833,7 +855,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:29.314Z"
+  "coletadoEm": "2026-12-11T22:27:23.892Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -855,7 +877,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:44.316Z"
+  "coletadoEm": "2026-12-11T22:27:41.338Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -877,7 +899,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:47:47.391Z"
+  "coletadoEm": "2026-12-11T22:27:43.861Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -899,7 +921,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:17.368Z"
+  "coletadoEm": "2026-12-11T22:28:15.099Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -921,7 +943,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:25.108Z"
+  "coletadoEm": "2026-12-11T22:28:25.284Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -943,7 +965,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:30.016Z"
+  "coletadoEm": "2026-12-11T22:28:28.209Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -965,7 +987,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:48:35.515Z"
+  "coletadoEm": "2026-12-11T22:28:35.769Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -987,7 +1009,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:11.095Z"
+  "coletadoEm": "2026-12-11T22:29:15.108Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1009,7 +1031,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:13.854Z"
+  "coletadoEm": "2026-12-11T22:29:20.703Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1031,7 +1053,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:19.833Z"
+  "coletadoEm": "2026-12-11T22:29:26.193Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1053,7 +1075,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:22.759Z"
+  "coletadoEm": "2026-12-11T22:29:29.252Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1075,7 +1097,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:25.588Z"
+  "coletadoEm": "2026-12-11T22:29:31.839Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1097,7 +1119,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:28.628Z"
+  "coletadoEm": "2026-12-11T22:29:35.040Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1119,7 +1141,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:36.758Z"
+  "coletadoEm": "2026-12-11T22:29:44.800Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1141,7 +1163,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:43.988Z"
+  "coletadoEm": "2026-12-11T22:29:53.506Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1163,7 +1185,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:46.619Z"
+  "coletadoEm": "2026-12-11T22:29:56.520Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1185,7 +1207,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:49:55.071Z"
+  "coletadoEm": "2026-12-11T22:30:06.295Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1207,7 +1229,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:00.191Z"
+  "coletadoEm": "2026-12-11T22:30:11.737Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1229,7 +1251,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:20.130Z"
+  "coletadoEm": "2026-12-11T22:30:27.410Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1251,7 +1273,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:29.904Z"
+  "coletadoEm": "2026-12-11T22:30:34.780Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1273,7 +1295,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:50:47.868Z"
+  "coletadoEm": "2026-12-11T22:30:54.240Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1295,7 +1317,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:08.544Z"
+  "coletadoEm": "2026-12-11T22:31:14.532Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1317,7 +1339,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:18.198Z"
+  "coletadoEm": "2026-12-11T22:31:24.654Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1339,7 +1361,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:20.405Z"
+  "coletadoEm": "2026-12-11T22:31:27.670Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1361,7 +1383,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:51:27.263Z"
+  "coletadoEm": "2026-12-11T22:31:36.141Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1383,7 +1405,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:51:29.458Z"
+  "coletadoEm": "2026-12-11T22:31:38.936Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1405,7 +1427,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:51:31.886Z"
+  "coletadoEm": "2026-12-11T22:31:41.425Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1427,7 +1449,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:51:34.767Z"
+  "coletadoEm": "2026-12-11T22:31:43.756Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1449,7 +1471,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:51:38.534Z"
+  "coletadoEm": "2026-12-11T22:31:46.417Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1471,7 +1493,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:51:41.231Z"
+  "coletadoEm": "2026-12-11T22:31:48.965Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1493,7 +1515,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:51:43.500Z"
+  "coletadoEm": "2026-12-11T22:31:51.288Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1515,7 +1537,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:51:45.767Z"
+  "coletadoEm": "2026-12-11T22:31:54.164Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1537,7 +1559,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:51:50.188Z"
+  "coletadoEm": "2026-12-11T22:31:59.811Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1559,7 +1581,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:51:54.726Z"
+  "coletadoEm": "2026-12-11T22:32:04.949Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1581,7 +1603,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:07.754Z"
+  "coletadoEm": "2026-12-11T22:32:15.557Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1603,7 +1625,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:17.680Z"
+  "coletadoEm": "2026-12-11T22:32:24.456Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1625,7 +1647,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:19.945Z"
+  "coletadoEm": "2026-12-11T22:32:27.519Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1647,7 +1669,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:22.467Z"
+  "coletadoEm": "2026-12-11T22:32:29.917Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1669,7 +1691,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:25.907Z"
+  "coletadoEm": "2026-12-11T22:32:33.277Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1691,7 +1713,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:52:28.138Z"
+  "coletadoEm": "2026-12-11T22:32:35.846Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1713,7 +1735,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:30.641Z"
+  "coletadoEm": "2026-12-11T22:32:38.762Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1735,7 +1757,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:33.234Z"
+  "coletadoEm": "2026-12-11T22:32:41.514Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1757,7 +1779,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:35.847Z"
+  "coletadoEm": "2026-12-11T22:32:43.950Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1779,7 +1801,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:38.198Z"
+  "coletadoEm": "2026-12-11T22:32:47.258Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1801,7 +1823,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:40.758Z"
+  "coletadoEm": "2026-12-11T22:32:50.031Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1823,7 +1845,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:43.133Z"
+  "coletadoEm": "2026-12-11T22:32:52.286Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1845,7 +1867,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:45.901Z"
+  "coletadoEm": "2026-12-11T22:32:55.074Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1867,7 +1889,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:48.155Z"
+  "coletadoEm": "2026-12-11T22:32:58.365Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1889,7 +1911,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:50.599Z"
+  "coletadoEm": "2026-12-11T22:33:00.879Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1911,7 +1933,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:52.706Z"
+  "coletadoEm": "2026-12-11T22:33:03.584Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1933,7 +1955,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:55.191Z"
+  "coletadoEm": "2026-12-11T22:33:06.064Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1955,7 +1977,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:52:58.820Z"
+  "coletadoEm": "2026-12-11T22:33:08.560Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1977,7 +1999,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:53:01.479Z"
+  "coletadoEm": "2026-12-11T22:33:11.095Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -1999,7 +2021,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:53:03.969Z"
+  "coletadoEm": "2026-12-11T22:33:13.701Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2021,7 +2043,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:53:06.578Z"
+  "coletadoEm": "2026-12-11T22:33:16.168Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2043,7 +2065,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:53:08.990Z"
+  "coletadoEm": "2026-12-11T22:33:22.503Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2065,7 +2087,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-11T08:53:11.432Z"
+  "coletadoEm": "2026-12-11T22:33:24.810Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2087,7 +2109,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:14.152Z"
+  "coletadoEm": "2026-12-11T22:33:27.518Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2109,7 +2131,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:16.844Z"
+  "coletadoEm": "2026-12-11T22:33:30.673Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2131,7 +2153,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:31.574Z"
+  "coletadoEm": "2026-12-11T22:33:36.354Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2153,7 +2175,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:34.124Z"
+  "coletadoEm": "2026-12-11T22:33:39.785Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2175,7 +2197,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:37.029Z"
+  "coletadoEm": "2026-12-11T22:33:42.358Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2197,7 +2219,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:39.532Z"
+  "coletadoEm": "2026-12-11T22:33:45.567Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2219,7 +2241,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:42.000Z"
+  "coletadoEm": "2026-12-11T22:33:48.731Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2241,7 +2263,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:44.555Z"
+  "coletadoEm": "2026-12-11T22:33:51.527Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2263,7 +2285,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:47.341Z"
+  "coletadoEm": "2026-12-11T22:33:54.278Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2285,7 +2307,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:49.929Z"
+  "coletadoEm": "2026-12-11T22:33:57.396Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2307,7 +2329,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:52.543Z"
+  "coletadoEm": "2026-12-11T22:33:59.825Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2329,7 +2351,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:53:55.380Z"
+  "coletadoEm": "2026-12-11T22:34:03.532Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2351,7 +2373,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:00.328Z"
+  "coletadoEm": "2026-12-11T22:34:09.307Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2373,7 +2395,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:03.088Z"
+  "coletadoEm": "2026-12-11T22:34:12.195Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2395,7 +2417,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:05.981Z"
+  "coletadoEm": "2026-12-11T22:34:14.505Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2417,7 +2439,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:08.266Z"
+  "coletadoEm": "2026-12-11T22:34:18.446Z"
  },
  {
   "fonte": "sitemap-carrefour",
@@ -2439,6 +2461,6 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-11T08:54:14.314Z"
+  "coletadoEm": "2026-12-11T22:34:25.513Z"
  }
 ]
