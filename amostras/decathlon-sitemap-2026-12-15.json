@@ -392,656 +392,6 @@
  {
   "fonte": "sitemap-decathlon",
   "loja": "Decathlon",
-  "titulo": "Tênis Umbro Essential",
-  "ean": "7909943272198",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 227.99,
-  "de": 299.99,
-  "url": "https://www.decathlon.com.br/tenis-umbro-essential-2145650950/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150119741/17204655092612.jpg?v=638562099925330000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:30:21.735Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Futsal Umbro Force Masculina - Preto e Branco",
-  "ean": "7909943265367",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 179.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-force-masculina---preto-e-branco-2145650981/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150689701/17201283296915.jpg?v=638563631447000000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:30:26.024Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta de Treino Masculina Under Armour Tech Vent BRZ",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 124.99,
-  "de": 199.99,
-  "url": "https://www.decathlon.com.br/camiseta-de-treino-masculina-under-armour-tech-vent-brz-2145650983/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150191923/17201237279212.jpg?v=638562260321870000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:30:29.189Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta New Balance Impact Run Feminina",
-  "ean": null,
-  "marca": "New Balance",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 89.9,
-  "de": 149.9,
-  "url": "https://www.decathlon.com.br/camiseta-new-balance-impact-run-feminina-2145651014/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150167257/17189952329792.jpg?v=638562189402170000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:30:32.973Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Fila Float Maxxi 2 Pro Feminino",
-  "ean": "7909946262790",
-  "marca": "Fila",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 769.9,
-  "de": 1099.9,
-  "url": "https://www.decathlon.com.br/tenis-fila-float-maxxi-2-pro-feminino-2145651036/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/171092781/17613305746847.jpg?v=638969274875670000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:30:37.376Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Fight Short Venum Black Belt New Style Black",
-  "ean": "7894401144172",
-  "marca": "VENUM",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Inferiores",
-   "Bermudas e Shorts"
-  ],
-  "preco": 219.9,
-  "de": null,
-  "url": "https://www.decathlon.com.br/fight-short-venum-black-belt-new-style-black-2145651095/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150153198/17198232415090.jpg?v=638562138793330000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:30:40.305Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Bretelle ciclismo feminino ERT Elite Cycling Team forro gel",
-  "ean": null,
-  "marca": "ERT",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Conjunto",
-   "Bretelles"
-  ],
-  "preco": 235.9,
-  "de": 249.9,
-  "url": "https://www.decathlon.com.br/bretelle-ciclismo-feminino-ert-elite-cycling-team-forro-gel-2145651074/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150152859/17201210144663.jpg?v=638562138303900000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:30:43.309Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Infantil Running Cool Ride 2 101107107-90",
-  "ean": null,
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 329.9,
-  "de": 364.9,
-  "url": "https://www.decathlon.com.br/tenis-infantil-running-cool-ride-2-101107107-90-2145651114/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150721141/17194299448221.jpg?v=638563640477970000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:30:46.547Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Futsal Penalty Furia Y3 124283/2200",
-  "ean": null,
-  "marca": "Penalty",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 163.9,
-  "de": 199.9,
-  "url": "https://www.decathlon.com.br/chuteira-futsal-penalty-furia-y3-124283-2200-2145651115/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150153264/17194288080298.jpg?v=638562138933930000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:30:49.872Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Bota Bull Terrier Tornado Preto Masculino",
-  "ean": "7895010764294",
-  "marca": "BULL TERRIER",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Botas"
-  ],
-  "preco": 460.9,
-  "de": 575.9,
-  "url": "https://www.decathlon.com.br/bota-bull-terrier-tornado-preto-masculino-2145651129/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150156890/17202096913559.jpg?v=638562154955830000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:30:53.154Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Bota Bull Terrier SparksII Burnet Masculino",
-  "ean": "7895010904591",
-  "marca": "BULL TERRIER",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Botas"
-  ],
-  "preco": 353.9,
-  "de": 441.9,
-  "url": "https://www.decathlon.com.br/bota-bull-terrier-sparksii-burnet-masculino-2145651131/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150154840/17202097262672.jpg?v=638562145188170000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:30:55.637Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Bota Bull Terrier SparksII Preto Masculino",
-  "ean": "7895010904669",
-  "marca": "BULL TERRIER",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Botas"
-  ],
-  "preco": 353.9,
-  "de": 441.9,
-  "url": "https://www.decathlon.com.br/bota-bull-terrier-sparksii-preto-masculino-2145651130/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150154835/17202061106403.jpg?v=638562145157370000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:30:58.434Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Jaqueta Masculina de Trilha NH900 Quechua Preta",
-  "ean": "3608391439996",
-  "marca": "QUECHUA",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Jaquetas"
-  ],
-  "preco": 379.99,
-  "de": 399.99,
-  "url": "https://www.decathlon.com.br/jaqueta-masculina-de-trilha-nh900-preta-8801260-quechua/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/162193066/nh500-hybrid-black-man-3xl-g1.jpg?v=638634975344900000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:31:02.147Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Olympikus Corre Supra",
-  "ean": "7894756637657",
-  "marca": "OLYMPIKUS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 989.99,
-  "de": 1199.99,
-  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-supra-2145651355/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150158280/17204907025424.jpg?v=638562165715230000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:31:05.234Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Olympikus Qu4dra BR1",
-  "ean": "7894756159463",
-  "marca": "OLYMPIKUS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 439.99,
-  "de": 499.99,
-  "url": "https://www.decathlon.com.br/tenis-olympikus-qu4dra-br1-2145651358/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150158666/17200519646074.jpg?v=638562166121600000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:31:07.977Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Olympikus Corre Supra",
-  "ean": "7894756637718",
-  "marca": "OLYMPIKUS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 989.99,
-  "de": 1199.99,
-  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-supra-2145651350/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/171234069/17204835643235.jpg?v=638973743800870000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:31:11.330Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Olympikus Corre Supra",
-  "ean": "7894756637992",
-  "marca": "OLYMPIKUS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 989.99,
-  "de": 1199.99,
-  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-supra-2145651354/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150158419/17204763430717.jpg?v=638562165854800000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:31:15.326Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Olympikus Corre Supra",
-  "ean": "7894756637756",
-  "marca": "OLYMPIKUS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 989.99,
-  "de": 1199.99,
-  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-supra-2145651353/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150158255/17204763549309.jpg?v=638562165675300000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:31:18.568Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Olympikus Corre Supra",
-  "ean": "7894756621861",
-  "marca": "OLYMPIKUS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 989.99,
-  "de": 1199.99,
-  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-supra-2145651349/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150158205/17205160630859.jpg?v=638562165650070000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:31:21.597Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Olympikus Corre Supra",
-  "ean": "7894756005470",
-  "marca": "OLYMPIKUS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 989.99,
-  "de": 1199.99,
-  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-supra-2145651348/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150160030/17204727704412.jpg?v=638562175305030000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:31:24.749Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camisa Masculina Umbro Legacy",
-  "ean": "7909943332809",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisas"
-  ],
-  "preco": 66.49,
-  "de": 69.99,
-  "url": "https://www.decathlon.com.br/camisa-masculina-umbro-legacy-2145651431/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150161661/17204649965583.jpg?v=638562183866570000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:31:28.308Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Antivibrador de Raquetes Flag Damp Babolat",
-  "ean": "3324921320298",
-  "marca": "BABOLAT",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Acessórios",
-  "caminhoLoja": [
-   "Acessórios",
-   "Apoio",
-   "Diversos"
-  ],
-  "preco": 79.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/antivibrador-de-raquetes-flag-damp-branca-8682901-babolat/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/156577343/-antivibrador-flag-damp-babolat-no-size1.jpg?v=638581967517300000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:31:31.219Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camisa Juvenil Umbro Térmica Light",
-  "ean": "7909943187997",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisas"
-  ],
-  "preco": 113.99,
-  "de": 119.99,
-  "url": "https://www.decathlon.com.br/camisa-juvenil-umbro-termica-light-2145651484/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150215131/17204649346056.jpg?v=638562304076130000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:31:34.436Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Umbro Essential",
-  "ean": "7909943333332",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 227.99,
-  "de": 299.99,
-  "url": "https://www.decathlon.com.br/tenis-umbro-essential-2145651491/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150245766/17204655502746.jpg?v=638562379040570000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:31:37.663Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Calção Juvenil Umbro Legacy",
-  "ean": "7909943396474",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Inferiores",
-   "Bermudas e Shorts"
-  ],
-  "preco": 47.49,
-  "de": 59.99,
-  "url": "https://www.decathlon.com.br/calcao-juvenil-umbro-legacy-2145651512/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150276012/17204642162225.jpg?v=638562449072800000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:31:41.023Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
   "titulo": "Camiseta Manga Longa Flex Compression Olympikus Masculina",
   "ean": "7894929962043",
   "marca": "OLYMPIKUS",
@@ -1509,473 +859,6 @@
  {
   "fonte": "sitemap-decathlon",
   "loja": "Decathlon",
-  "titulo": "Camiseta MCD More Core Division WT24 Masculina Branco",
-  "ean": "7908607789195",
-  "marca": "MCD",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 131.4,
-  "de": 183,
-  "url": "https://www.decathlon.com.br/camiseta-mcd-more-core-division-wt24-masculina-branco-2145583922/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/126795465/17105221524518.jpg?v=638485009761000000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:32:43.989Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta MCD More Core Division WT24 Masculina Azul Deep",
-  "ean": "7908607789294",
-  "marca": "MCD",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 131.4,
-  "de": 183,
-  "url": "https://www.decathlon.com.br/camiseta-mcd-more-core-division-wt24-masculina-azul-deep-2145583969/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/124648539/17105221268330.jpg?v=638478483623930000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:32:47.283Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta Hurley Bedrock SM24 Masculina Mescla Cinza",
-  "ean": "7909738768592",
-  "marca": "Hurley",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 131.4,
-  "de": 183,
-  "url": "https://www.decathlon.com.br/camiseta-hurley-bedrock-sm24-masculina-mescla-cinza-2145583963/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/124647377/17068012404774.jpg?v=638478481641500000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:32:50.451Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta MCD Lírios WT24 Masculina Azul Deep",
-  "ean": "7900121007366",
-  "marca": "MCD",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 150.3,
-  "de": 209,
-  "url": "https://www.decathlon.com.br/camiseta-mcd-lirios-wt24-masculina-azul-deep-2145583970/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/125292784/17105043091767.jpg?v=638480253535000000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:32:55.640Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Moletom MCD Canguru Santo Espirito WT24 Masculina Preto",
-  "ean": "7908607735932",
-  "marca": "MCD",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Agasalhos e Fleeces"
-  ],
-  "preco": 330.3,
-  "de": 459,
-  "url": "https://www.decathlon.com.br/moletom-mcd-canguru-santo-espirito-wt24-masculina-preto-2145583925/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/128690562/17105045609722.jpg?v=638491050402800000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:32:59.174Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta Quiksilver Omni Square WT24 Masculina Preto",
-  "ean": "7909846418884",
-  "marca": "Quiksilver",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 122.4,
-  "de": 170,
-  "url": "https://www.decathlon.com.br/camiseta-quiksilver-omni-square-wt24-masculina-preto-2145583962/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/125300127/17098177936316.jpg?v=638480254698800000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:33:02.374Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta Hurley O&O Solid SM24 Masculina Vermelho",
-  "ean": "7909738766963",
-  "marca": "Hurley",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 117.9,
-  "de": 163,
-  "url": "https://www.decathlon.com.br/camiseta-hurley-o-o-solid-sm24-masculina-vermelho-2145583983/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/124647557/16966193693953.jpg?v=638478481926830000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:33:06.287Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "REDE PARA FUTEBOL SOCIETY 4M FIO Nº 2 - MATRIX",
-  "ean": "7898007930382",
-  "marca": "Matrix",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Suplementos",
-  "caminhoLoja": [
-   "Suplementos",
-   "Complementos Alimentares"
-  ],
-  "preco": 169.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/rede-para-futebol-society-4m-fio-n%C2%BA-2---matrix-2145584326/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170771442/17582225338300.jpg?v=638959835583800000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:33:15.429Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Pochete Unissex Mizuno Run Flat",
-  "ean": "7894929819309",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Acessórios",
-  "caminhoLoja": [
-   "Acessórios",
-   "Trajes",
-   "Pochetes"
-  ],
-  "preco": 129.99,
-  "de": 159.99,
-  "url": "https://www.decathlon.com.br/pochete-unissex-mizuno-run-flat-2145584438/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170030211/17581421195554.jpg?v=638937389327670000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:33:19.659Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira de Campo Masculina Mizuno Morelia Neo IV Beta Japan",
-  "ean": "7894756320375",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 1599.99,
-  "de": 2299.99,
-  "url": "https://www.decathlon.com.br/chuteira-de-campo-masculina-mizuno-morelia-neo-iv-beta-japan-2145584439/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170028749/17581418811967.jpg?v=638937386934270000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:33:22.650Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Feminino Mizuno Wave Creation 25 SE",
-  "ean": "7894756524674",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 569.99,
-  "de": 999.99,
-  "url": "https://www.decathlon.com.br/tenis-feminino-mizuno-wave-creation-25-se-2145584506/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/124678574/17116566045949.jpg?v=638478525012230000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:33:26.703Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Jaqueta de Treino Feminina Mizuno Puff",
-  "ean": "7894929911027",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Jaquetas"
-  ],
-  "preco": 529.99,
-  "de": 569.99,
-  "url": "https://www.decathlon.com.br/jaqueta-de-treino-feminina-mizuno-puff-2145584579/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170394706/17581417912269.jpg?v=638948453342170000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:33:30.166Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta Manga Longa Feminina Mizuno Termica",
-  "ean": "7894756266833",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 179.99,
-  "de": 239.99,
-  "url": "https://www.decathlon.com.br/camiseta-manga-longa-feminina-mizuno-termica-2145584503/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170029084/17581419026036.jpg?v=638937387223630000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:33:33.492Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Regata de Corrida Feminina Mizuno Nirvana",
-  "ean": "7894756183185",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Regatas"
-  ],
-  "preco": 64.99,
-  "de": 109.99,
-  "url": "https://www.decathlon.com.br/regata-de-treino-feminina-mizuno-nirvana-2145584719/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170028465/17581418266637.jpg?v=638937386400800000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:33:36.510Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Society Masculina Mizuno Alpha Select",
-  "ean": "7893659945920",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 499.99,
-  "de": 799.99,
-  "url": "https://www.decathlon.com.br/chuteira-society-masculina-mizuno-alpha-select-2145584795/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170552531/17582254303929.jpg?v=638954648125300000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:33:39.617Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Conjunto de Agasalho Feminino Mizuno Hoodie 2",
-  "ean": "7894756173971",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Acessórios",
-  "caminhoLoja": [
-   "Acessórios",
-   "Apoio",
-   "Kits e Conjuntos"
-  ],
-  "preco": 249.99,
-  "de": 359.99,
-  "url": "https://www.decathlon.com.br/conjunto-de-agasalho-de-treino-feminino-mizuno-hoodie-2-2145584739/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170033634/17581417348775.jpg?v=638937395102000000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:33:42.255Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Society Masculina Mizuno Alpha Select",
-  "ean": "7893659946330",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 449.99,
-  "de": 799.99,
-  "url": "https://www.decathlon.com.br/chuteira-society-masculina-mizuno-alpha-select-2145584762/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170026294/17581414356875.jpg?v=638937382508100000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:33:45.669Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis de Tennis Feminino Mizuno Wave Exceed Tour 6 All Court",
-  "ean": "7894756355278",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 629.99,
-  "de": 999.99,
-  "url": "https://www.decathlon.com.br/tenis-de-tennis-feminino-mizuno-wave-exceed-tour-6-all-court-2145584769/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170028827/17581418726473.jpg?v=638937386995700000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:33:48.589Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
   "titulo": "Shorts de Treino Feminino Under Armour Tech Mesh",
   "ean": null,
   "marca": "UNDER ARMOUR",
@@ -2335,396 +1218,6 @@
   },
   "disponivel": true,
   "coletadoEm": "2026-12-15T13:34:37.531Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Shorts de Treino Masculino Under Armour Woven Graphic",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Inferiores",
-   "Bermudas e Shorts"
-  ],
-  "preco": 89.99,
-  "de": 229.99,
-  "url": "https://www.decathlon.com.br/shorts-de-treino-masculino-under-armour-woven-graphic-2145480979/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/72052775/16984212034685.jpg?v=638346259326400000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:34:40.406Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Meião de Futebol Unissex Mizuno Morelia",
-  "ean": "7894756924740",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Meias",
-   "Meiões"
-  ],
-  "preco": 39.99,
-  "de": 59.99,
-  "url": "https://www.decathlon.com.br/meiao-de-futebol-unissex-mizuno-morelia-2145481009/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/71939562/16984198081206.jpg?v=638346121522870000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:34:43.995Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Shorts de Corrida Feminino Under Armour Fly-by Printed",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Inferiores",
-   "Bermudas e Shorts"
-  ],
-  "preco": 99.99,
-  "de": 149.99,
-  "url": "https://www.decathlon.com.br/shorts-de-corrida-feminino-under-armour-fly-by-printed-2145480983/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/71935962/16984168769496.jpg?v=638346119379470000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:34:48.012Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Short Puma Board Médio Masculino",
-  "ean": "7890714630692",
-  "marca": "Puma",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Inferiores",
-   "Bermudas e Shorts"
-  ],
-  "preco": 179.9,
-  "de": 199.9,
-  "url": "https://www.decathlon.com.br/short-puma-board-medio-masculino-2145481091/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/71953794/16984756147343.jpg?v=638346124616270000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:34:51.473Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Futsal Mizuno Morelia Club In",
-  "ean": "7894929223625",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 245.66,
-  "de": 389.9,
-  "url": "https://www.decathlon.com.br/chuteira-futsal-mizuno-morelia-club-in-2145481629/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/71976211/16974630544966.jpg?v=638346148245830000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:34:54.936Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Puma Rickie Classic V PS Infantil",
-  "ean": "4099686241223",
-  "marca": "Puma",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 223.9,
-  "de": 359.9,
-  "url": "https://www.decathlon.com.br/tenis-puma-rickie-classic-v-ps-infantil-2145481805/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/175223225/17715328281578.jpg?v=639083963160470000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:35:00.153Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Olympikus Apolis Feminino",
-  "ean": "7894756841566",
-  "marca": "OLYMPIKUS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 223.41,
-  "de": 322.9,
-  "url": "https://www.decathlon.com.br/tenis-olympikus-apolis-feminino-2145481763/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169406943/17556121334067.jpg?v=638912089477570000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:35:03.807Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Puma Wired Run Slip On Infantil",
-  "ean": "4064536668505",
-  "marca": "Puma",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 164.9,
-  "de": 219.9,
-  "url": "https://www.decathlon.com.br/tenis-puma-wired-run-slip-on-infantil-2145481658/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183161912/17962314580582.jpg?v=639318283183000000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:35:07.248Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Mizuno Wave Invictus 3 Masculino",
-  "ean": "1234756494656",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 699.9,
-  "de": 869.9,
-  "url": "https://www.decathlon.com.br/tenis-mizuno-wave-invictus-3-masculino-2145482374/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/71981819/16945279884773.jpg?v=638346149327370000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:35:10.988Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Puma Wired Run Wns Bdp Feminino",
-  "ean": "4099684434948",
-  "marca": "Puma",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 192.9,
-  "de": 329.9,
-  "url": "https://www.decathlon.com.br/tenis-puma-wired-run-wns-bdp-feminino-2145484637/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/72088910/16971190252435.jpg?v=638346318682930000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:35:14.682Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Moletom de Treino Plus Size Feminino Under Armour Rival Fleece",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Agasalhos e Fleeces"
-  ],
-  "preco": 289.99,
-  "de": 379.99,
-  "url": "https://www.decathlon.com.br/moletom-de-treino-plus-size-feminino-under-armour-rival-fleece-2145484746/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/72861010/16984309949137.jpg?v=638347914354330000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:35:17.757Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Mormaii Max Masculino + 3 Pares de Meias",
-  "ean": "1239434480873",
-  "marca": "MORMAII",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 165.9,
-  "de": 209.9,
-  "url": "https://www.decathlon.com.br/tenis-mormaii-max-masculino---3-pares-de-meias-2145484836/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/72911465/16959262268444.jpg?v=638347990990000000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:35:19.314Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Mormaii Urban Storm Masculino + 3 Pares de Meias",
-  "ean": "1239434537546",
-  "marca": "MORMAII",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 162.9,
-  "de": 199.9,
-  "url": "https://www.decathlon.com.br/tenis-mormaii-urban-storm-masculino---3-pares-de-meias-2145484792/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/72912101/16959270857996.jpg?v=638347991308100000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:35:23.512Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Shorts de Corrida Feminino Under Armour Fly By Elite Day Of The Dead",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Inferiores",
-   "Bermudas e Shorts"
-  ],
-  "preco": 149.99,
-  "de": 229.99,
-  "url": "https://www.decathlon.com.br/shorts-de-corrida-feminino-under-armour-fly-by-elite-day-of-the-dead-2145485218/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/73416832/16987690271070.jpg?v=638348969674030000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:35:26.726Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta Santa Cruz Screaming Hand Front Masculina Amarelo",
-  "ean": "7909991894588",
-  "marca": "Santa Cruz",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 122.4,
-  "de": 170,
-  "url": "https://www.decathlon.com.br/camiseta-santa-cruz-screaming-hand-front-masculina-amarelo-2145485483/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/73409535/16946291278879.jpg?v=638348966099030000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-15T13:35:29.719Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4434,5 +2927,2318 @@
   },
   "disponivel": true,
   "coletadoEm": "2026-12-15T13:39:06.825Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Umbro Essential",
+  "ean": "7909943272198",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 227.99,
+  "de": 299.99,
+  "url": "https://www.decathlon.com.br/tenis-umbro-essential-2145650950/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150119741/17204655092612.jpg?v=638562099925330000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:29:45.761Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Futsal Umbro Force Masculina - Preto e Branco",
+  "ean": "7909943265367",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 179.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-force-masculina---preto-e-branco-2145650981/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150689701/17201283296915.jpg?v=638563631447000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:29:48.728Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta de Treino Masculina Under Armour Tech Vent BRZ",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 124.99,
+  "de": 199.99,
+  "url": "https://www.decathlon.com.br/camiseta-de-treino-masculina-under-armour-tech-vent-brz-2145650983/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150191923/17201237279212.jpg?v=638562260321870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:29:51.918Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta New Balance Impact Run Feminina",
+  "ean": null,
+  "marca": "New Balance",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 89.9,
+  "de": 149.9,
+  "url": "https://www.decathlon.com.br/camiseta-new-balance-impact-run-feminina-2145651014/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150167257/17189952329792.jpg?v=638562189402170000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:29:55.173Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Fila Float Maxxi 2 Pro Feminino",
+  "ean": "7909946262790",
+  "marca": "Fila",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 769.9,
+  "de": 1099.9,
+  "url": "https://www.decathlon.com.br/tenis-fila-float-maxxi-2-pro-feminino-2145651036/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/171092781/17613305746847.jpg?v=638969274875670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:29:59.552Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Fight Short Venum Black Belt New Style Black",
+  "ean": "7894401144172",
+  "marca": "VENUM",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 219.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/fight-short-venum-black-belt-new-style-black-2145651095/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150153198/17198232415090.jpg?v=638562138793330000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:02.346Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bretelle ciclismo feminino ERT Elite Cycling Team forro gel",
+  "ean": null,
+  "marca": "ERT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Conjunto",
+   "Bretelles"
+  ],
+  "preco": 235.9,
+  "de": 249.9,
+  "url": "https://www.decathlon.com.br/bretelle-ciclismo-feminino-ert-elite-cycling-team-forro-gel-2145651074/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150152859/17201210144663.jpg?v=638562138303900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:05.696Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Infantil Running Cool Ride 2 101107107-90",
+  "ean": null,
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 329.9,
+  "de": 364.9,
+  "url": "https://www.decathlon.com.br/tenis-infantil-running-cool-ride-2-101107107-90-2145651114/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150721141/17194299448221.jpg?v=638563640477970000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:08.967Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Futsal Penalty Furia Y3 124283/2200",
+  "ean": null,
+  "marca": "Penalty",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 163.9,
+  "de": 199.9,
+  "url": "https://www.decathlon.com.br/chuteira-futsal-penalty-furia-y3-124283-2200-2145651115/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150153264/17194288080298.jpg?v=638562138933930000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:11.993Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bota Bull Terrier Tornado Preto Masculino",
+  "ean": "7895010764256",
+  "marca": "BULL TERRIER",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Botas"
+  ],
+  "preco": 460.9,
+  "de": 575.9,
+  "url": "https://www.decathlon.com.br/bota-bull-terrier-tornado-preto-masculino-2145651129/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150156863/17202096913559.jpg?v=638562154903230000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:15.860Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bota Bull Terrier SparksII Burnet Masculino",
+  "ean": "7895010904591",
+  "marca": "BULL TERRIER",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Botas"
+  ],
+  "preco": 353.9,
+  "de": 441.9,
+  "url": "https://www.decathlon.com.br/bota-bull-terrier-sparksii-burnet-masculino-2145651131/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150154840/17202097262672.jpg?v=638562145188170000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:19.269Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bota Bull Terrier SparksII Preto Masculino",
+  "ean": "7895010904669",
+  "marca": "BULL TERRIER",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Botas"
+  ],
+  "preco": 353.9,
+  "de": 441.9,
+  "url": "https://www.decathlon.com.br/bota-bull-terrier-sparksii-preto-masculino-2145651130/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150154835/17202061106403.jpg?v=638562145157370000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:22.484Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Jaqueta Masculina de Trilha NH900 Quechua Preta",
+  "ean": "3608391439996",
+  "marca": "QUECHUA",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Jaquetas"
+  ],
+  "preco": 379.99,
+  "de": 399.99,
+  "url": "https://www.decathlon.com.br/jaqueta-masculina-de-trilha-nh900-preta-8801260-quechua/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/162193066/nh500-hybrid-black-man-3xl-g1.jpg?v=638634975344900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:24.953Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Corre Supra",
+  "ean": "7894756637657",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 989.99,
+  "de": 1199.99,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-supra-2145651355/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150158280/17204907025424.jpg?v=638562165715230000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:28.170Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Qu4dra BR1",
+  "ean": "7894756159463",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 439.99,
+  "de": 499.99,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-qu4dra-br1-2145651358/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150158666/17200519646074.jpg?v=638562166121600000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:33.057Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Corre Supra",
+  "ean": "7894756637718",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 989.99,
+  "de": 1199.99,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-supra-2145651350/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/171234069/17204835643235.jpg?v=638973743800870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:36.528Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Corre Supra",
+  "ean": "7894756637992",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 989.99,
+  "de": 1199.99,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-supra-2145651354/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150158419/17204763430717.jpg?v=638562165854800000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:39.232Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Corre Supra",
+  "ean": "7894756637756",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 989.99,
+  "de": 1199.99,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-supra-2145651353/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150158255/17204763549309.jpg?v=638562165675300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:43.386Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Corre Supra",
+  "ean": "7894756621861",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 989.99,
+  "de": 1199.99,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-supra-2145651349/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150158205/17205160630859.jpg?v=638562165650070000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:46.087Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Corre Supra",
+  "ean": "7894756005470",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 989.99,
+  "de": 1199.99,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-supra-2145651348/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150160030/17204727704412.jpg?v=638562175305030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:47.717Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Masculina Umbro Legacy",
+  "ean": "7909943332809",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 66.49,
+  "de": 69.99,
+  "url": "https://www.decathlon.com.br/camisa-masculina-umbro-legacy-2145651431/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150161661/17204649965583.jpg?v=638562183866570000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:51.217Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Antivibrador de Raquetes Flag Damp Babolat",
+  "ean": "3324921320298",
+  "marca": "BABOLAT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Diversos"
+  ],
+  "preco": 79.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/antivibrador-de-raquetes-flag-damp-branca-8682901-babolat/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/156577343/-antivibrador-flag-damp-babolat-no-size1.jpg?v=638581967517300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:54.665Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Juvenil Umbro Térmica Light",
+  "ean": "7909943187997",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 113.99,
+  "de": 119.99,
+  "url": "https://www.decathlon.com.br/camisa-juvenil-umbro-termica-light-2145651484/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150215131/17204649346056.jpg?v=638562304076130000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:30:57.349Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Umbro Essential",
+  "ean": "7909943333332",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 227.99,
+  "de": 299.99,
+  "url": "https://www.decathlon.com.br/tenis-umbro-essential-2145651491/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150245766/17204655502746.jpg?v=638562379040570000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:00.641Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calção Juvenil Umbro Legacy",
+  "ean": "7909943396474",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 47.49,
+  "de": 59.99,
+  "url": "https://www.decathlon.com.br/calcao-juvenil-umbro-legacy-2145651512/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150276012/17204642162225.jpg?v=638562449072800000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:04.035Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Juvenil Umbro Legacy",
+  "ean": "7909943394913",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 47.49,
+  "de": 69.99,
+  "url": "https://www.decathlon.com.br/camisa-juvenil-umbro-legacy-2145651516/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150276882/17204648222791.jpg?v=638562465986830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:07.965Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Juvenil Umbro Legacy",
+  "ean": "7909943394845",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 56.99,
+  "de": 59.99,
+  "url": "https://www.decathlon.com.br/camisa-juvenil-umbro-legacy-2145651515/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150276838/17204648341290.jpg?v=638562465883300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:11.044Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calção Masculino Umbro Striker Premium",
+  "ean": "7893419335053",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 66.49,
+  "de": 79.99,
+  "url": "https://www.decathlon.com.br/calcao-masculino-umbro-striker-premium-2145651560/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150473337/17204644577460.jpg?v=638563049204830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:16.177Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Campo Umbro Warskin Jr",
+  "ean": "7909943589036",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 85.49,
+  "de": 119.99,
+  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-warskin-jr-2145651673/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150724455/17204590112679.jpg?v=638563645304630000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:19.420Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Ml Juvenil Umbro Basic Uv",
+  "ean": "7909943167395",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 56.99,
+  "de": 99.99,
+  "url": "https://www.decathlon.com.br/camisa-ml-juvenil-umbro-basic-uv-2145651754/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150780148/17204650647236.jpg?v=638563843198700000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:22.800Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Juvenil Umbro Twr Pipe",
+  "ean": "7895470801102",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 56.99,
+  "de": 89.99,
+  "url": "https://www.decathlon.com.br/camisa-juvenil-umbro-twr-pipe-2145651751/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150780323/17204649003323.jpg?v=638563843319530000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:25.766Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Ml Juvenil Umbro Basic Uv",
+  "ean": "7909943167241",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 56.99,
+  "de": 99.99,
+  "url": "https://www.decathlon.com.br/camisa-ml-juvenil-umbro-basic-uv-2145651768/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150780544/17204655349502.jpg?v=638563843486900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:28.796Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Ml Juvenil Umbro Basic Uv",
+  "ean": "7909943167128",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 94.99,
+  "de": 99.99,
+  "url": "https://www.decathlon.com.br/camisa-ml-juvenil-umbro-basic-uv-2145651766/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150780354/17204650754908.jpg?v=638563843349770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:32.188Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa MCD Polo MCD WT24 Masculina Preto",
+  "ean": "7908607791877",
+  "marca": "MCD",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 235.8,
+  "de": 327,
+  "url": "https://www.decathlon.com.br/camisa-mcd-polo-mcd-wt24-masculina-preto-2145652081/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150811703/17196013365895.jpg?v=638563893297670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:37.443Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Lost Its Only Magic WT24 Masculina Preto",
+  "ean": "7900121013381",
+  "marca": "Lost",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 122.4,
+  "de": 170,
+  "url": "https://www.decathlon.com.br/camiseta-lost-its-only-magic-wt24-masculina-preto-2145652202/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150807620/17201065630362.jpg?v=638563882646870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:40.854Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Tommy Hilfiger Tevo 16C Masculino Black",
+  "ean": "7793579223880",
+  "marca": "Tommy Hilfiger",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 566.1,
+  "de": 787,
+  "url": "https://www.decathlon.com.br/tenis-tommy-hilfiger-tevo-16c-masculino-black-2145652236/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150809435/17201167437237.jpg?v=638563883531300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:44.066Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom RVCA Canguru VA Essential HD 305 WT24 Preto",
+  "ean": "7909846394850",
+  "marca": "RVCA",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 263.7,
+  "de": 367,
+  "url": "https://www.decathlon.com.br/moletom-rvca-canguru-va-essential-hd-305-wt24-preto-2145652542/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150808978/17146774253465.jpg?v=638563882980770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:47.096Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom MCD Careca Varsity WT24 Masculino Preto",
+  "ean": "7908607777253",
+  "marca": "MCD",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 282.6,
+  "de": 393,
+  "url": "https://www.decathlon.com.br/moletom-mcd-careca-varsity-wt24-masculino-preto-2145652550/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/151465661/17201062590144.jpg?v=638565718110270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:50.124Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom Element Canguru Blazin Chest 280G WT24 Azul Claro",
+  "ean": "7909846381348",
+  "marca": "Element",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 282.6,
+  "de": 393,
+  "url": "https://www.decathlon.com.br/moletom-element-canguru-blazin-chest-280g-wt24-azul-claro-2145652221/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150807704/17201074821645.jpg?v=638563882664600000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:53.294Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Futsal Puma Ultra Play IT Bdp Unissex",
+  "ean": "4067978239968",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 249.9,
+  "de": 349.9,
+  "url": "https://www.decathlon.com.br/chuteira-futsal-puma-ultra-play-it-bdp-unissex-2145652645/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150811994/17170088503514.jpg?v=638563893871470000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:55.963Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta MCD More Core Division WT24 Masculina Branco",
+  "ean": "7908607789195",
+  "marca": "MCD",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 131.4,
+  "de": 183,
+  "url": "https://www.decathlon.com.br/camiseta-mcd-more-core-division-wt24-masculina-branco-2145583922/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/126795465/17105221524518.jpg?v=638485009761000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:31:58.787Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta MCD More Core Division WT24 Masculina Azul Deep",
+  "ean": "7908607789294",
+  "marca": "MCD",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 131.4,
+  "de": 183,
+  "url": "https://www.decathlon.com.br/camiseta-mcd-more-core-division-wt24-masculina-azul-deep-2145583969/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/124648539/17105221268330.jpg?v=638478483623930000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:32:03.411Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Hurley Bedrock SM24 Masculina Mescla Cinza",
+  "ean": "7909738768592",
+  "marca": "Hurley",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 131.4,
+  "de": 183,
+  "url": "https://www.decathlon.com.br/camiseta-hurley-bedrock-sm24-masculina-mescla-cinza-2145583963/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/124647377/17068012404774.jpg?v=638478481641500000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:32:06.254Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta MCD Lírios WT24 Masculina Azul Deep",
+  "ean": "7900121007366",
+  "marca": "MCD",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 150.3,
+  "de": 209,
+  "url": "https://www.decathlon.com.br/camiseta-mcd-lirios-wt24-masculina-azul-deep-2145583970/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/125292784/17105043091767.jpg?v=638480253535000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:32:08.981Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom MCD Canguru Santo Espirito WT24 Masculina Preto",
+  "ean": "7908607735932",
+  "marca": "MCD",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 330.3,
+  "de": 459,
+  "url": "https://www.decathlon.com.br/moletom-mcd-canguru-santo-espirito-wt24-masculina-preto-2145583925/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/128690562/17105045609722.jpg?v=638491050402800000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:32:11.763Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Quiksilver Omni Square WT24 Masculina Preto",
+  "ean": "7909846418884",
+  "marca": "Quiksilver",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 122.4,
+  "de": 170,
+  "url": "https://www.decathlon.com.br/camiseta-quiksilver-omni-square-wt24-masculina-preto-2145583962/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/125300127/17098177936316.jpg?v=638480254698800000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:32:14.752Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Hurley O&O Solid SM24 Masculina Vermelho",
+  "ean": "7909738766963",
+  "marca": "Hurley",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 117.9,
+  "de": 163,
+  "url": "https://www.decathlon.com.br/camiseta-hurley-o-o-solid-sm24-masculina-vermelho-2145583983/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/124647557/16966193693953.jpg?v=638478481926830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:32:17.861Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "REDE PARA FUTEBOL SOCIETY 4M FIO Nº 2 - MATRIX",
+  "ean": "7898007930382",
+  "marca": "Matrix",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Complementos Alimentares"
+  ],
+  "preco": 169.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/rede-para-futebol-society-4m-fio-n%C2%BA-2---matrix-2145584326/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170771442/17582225338300.jpg?v=638959835583800000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:32:28.038Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Pochete Unissex Mizuno Run Flat",
+  "ean": "7894929819309",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Pochetes"
+  ],
+  "preco": 129.99,
+  "de": 159.99,
+  "url": "https://www.decathlon.com.br/pochete-unissex-mizuno-run-flat-2145584438/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170030211/17581421195554.jpg?v=638937389327670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:32:31.064Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira de Campo Masculina Mizuno Morelia Neo IV Beta Japan",
+  "ean": "7894756320375",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 1599.99,
+  "de": 2299.99,
+  "url": "https://www.decathlon.com.br/chuteira-de-campo-masculina-mizuno-morelia-neo-iv-beta-japan-2145584439/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170028749/17581418811967.jpg?v=638937386934270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:32:34.283Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Feminino Mizuno Wave Creation 25 SE",
+  "ean": "7894756524674",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 569.99,
+  "de": 999.99,
+  "url": "https://www.decathlon.com.br/tenis-feminino-mizuno-wave-creation-25-se-2145584506/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/124678574/17116566045949.jpg?v=638478525012230000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:32:37.643Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Jaqueta de Treino Feminina Mizuno Puff",
+  "ean": "7894929911027",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Jaquetas"
+  ],
+  "preco": 529.99,
+  "de": 569.99,
+  "url": "https://www.decathlon.com.br/jaqueta-de-treino-feminina-mizuno-puff-2145584579/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170394706/17581417912269.jpg?v=638948453342170000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:32:41.084Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Manga Longa Feminina Mizuno Termica",
+  "ean": "7894756266833",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 179.99,
+  "de": 239.99,
+  "url": "https://www.decathlon.com.br/camiseta-manga-longa-feminina-mizuno-termica-2145584503/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170029084/17581419026036.jpg?v=638937387223630000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:32:44.433Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Regata de Corrida Feminina Mizuno Nirvana",
+  "ean": "7894756183185",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Regatas"
+  ],
+  "preco": 64.99,
+  "de": 109.99,
+  "url": "https://www.decathlon.com.br/regata-de-treino-feminina-mizuno-nirvana-2145584719/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170028465/17581418266637.jpg?v=638937386400800000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:32:47.352Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Society Masculina Mizuno Alpha Select",
+  "ean": "7893659945920",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 499.99,
+  "de": 799.99,
+  "url": "https://www.decathlon.com.br/chuteira-society-masculina-mizuno-alpha-select-2145584795/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170552531/17582254303929.jpg?v=638954648125300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:32:50.608Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Conjunto de Agasalho Feminino Mizuno Hoodie 2",
+  "ean": "7894756173971",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Kits e Conjuntos"
+  ],
+  "preco": 249.99,
+  "de": 359.99,
+  "url": "https://www.decathlon.com.br/conjunto-de-agasalho-de-treino-feminino-mizuno-hoodie-2-2145584739/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170033634/17581417348775.jpg?v=638937395102000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:32:54.628Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Society Masculina Mizuno Alpha Select",
+  "ean": "7893659946330",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 449.99,
+  "de": 799.99,
+  "url": "https://www.decathlon.com.br/chuteira-society-masculina-mizuno-alpha-select-2145584762/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170026294/17581414356875.jpg?v=638937382508100000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:32:57.889Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis de Tennis Feminino Mizuno Wave Exceed Tour 6 All Court",
+  "ean": "7894756355278",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 629.99,
+  "de": 999.99,
+  "url": "https://www.decathlon.com.br/tenis-de-tennis-feminino-mizuno-wave-exceed-tour-6-all-court-2145584769/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170028827/17581418726473.jpg?v=638937386995700000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:33:00.816Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Jaqueta Puffer Olympikus Feminina",
+  "ean": "7894756020480",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Jaquetas"
+  ],
+  "preco": 299.99,
+  "de": 399.99,
+  "url": "https://www.decathlon.com.br/jaqueta-puffer-olympikus-feminina-2145585455/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170047396/17581447911716.jpg?v=638937416051530000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:33:18.282Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom Cropped Olympikus Feminino",
+  "ean": "7893659552524",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Tops e Croppeds"
+  ],
+  "preco": 159.99,
+  "de": 229.99,
+  "url": "https://www.decathlon.com.br/moletom-cropped-olympikus-feminino-2145585456/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/124699545/17119914842796.jpg?v=638478547848930000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:33:21.802Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom Cropped Olympikus Feminino",
+  "ean": "7893659952553",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Tops e Croppeds"
+  ],
+  "preco": 89.99,
+  "de": 229.99,
+  "url": "https://www.decathlon.com.br/moletom-cropped-olympikus-feminino-2145585618/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/125342810/17116603231805.jpg?v=638480395122870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:33:24.595Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bermuda Basic 6 Olympikus Feminina",
+  "ean": "7894929994006",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 99.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bermuda-basic-6-olympikus-feminina-2145585602/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170048708/17581450244388.jpg?v=638937418388300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:33:27.518Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom Cropped Olympikus Feminino",
+  "ean": "7894756317955",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Tops e Croppeds"
+  ],
+  "preco": 159.99,
+  "de": 229.99,
+  "url": "https://www.decathlon.com.br/moletom-cropped-olympikus-feminino-2145585625/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/124701305/17116674564364.jpg?v=638478548367430000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:33:30.699Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Top Basic Olympikus Feminino",
+  "ean": "7894756020084",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Tops e Croppeds"
+  ],
+  "preco": 49.99,
+  "de": 89.99,
+  "url": "https://www.decathlon.com.br/top-basic-olympikus-feminino-2145585504/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170048098/17581449018538.jpg?v=638937417177630000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:33:33.910Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Acqua Feminino",
+  "ean": "7894756598811",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 249.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-acqua-feminino-2145585491/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/124702011/17116781314655.jpg?v=638478548835730000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:33:37.270Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Triunfo 3 Masculino",
+  "ean": "7894929818357",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 179.99,
+  "de": 229.99,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-triunfo-3-masculino-2145585645/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/124701736/17116603636403.jpg?v=638478548602330000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:33:39.902Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Jaqueta Puffer Olympikus Feminina",
+  "ean": "7894756020640",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Jaquetas"
+  ],
+  "preco": 299.99,
+  "de": 399.99,
+  "url": "https://www.decathlon.com.br/jaqueta-puffer-olympikus-feminina-2145585649/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170047556/17581448118412.jpg?v=638937416301530000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:33:42.648Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "BALDE MASSAGISTA PROFISSIONAL POKER",
+  "ean": null,
+  "marca": "POKER",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Massageadores"
+  ],
+  "preco": 209.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/balde-massagista-profissional-poker-2145586331/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/124711796/17119749306971.jpg?v=638478560319570000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:33:45.391Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis de Treino Masculino Under Armour Tribase Reps",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 349.99,
+  "de": 499.99,
+  "url": "https://www.decathlon.com.br/tenis-de-treino-masculino-under-armour-tribase-reps-2145586334/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/172708938/17120888927798.jpg?v=639302013992970000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:33:49.378Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Volcom Circle Stone WT24 Masculina Verde Militar",
+  "ean": "7909738821334",
+  "marca": "Volcom",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 103.5,
+  "de": 144,
+  "url": "https://www.decathlon.com.br/camiseta-volcom-circle-stone-wt24-masculina-verde-militar-2145586365/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/124722003/17099245317582.jpg?v=638478596875700000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:33:53.381Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Mochila Olympikus Sportstyle",
+  "ean": "7894929956684",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Mochilas"
+  ],
+  "preco": 249.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/mochila-olympikus-sportstyle-2145586375/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/124737855/17119950559654.jpg?v=638478609181770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:33:58.250Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bolsa Olympikus Gym Sack",
+  "ean": "7894756377508",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Mochilas"
+  ],
+  "preco": 99.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bolsa-olympikus-gym-sack-2145586394/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170049245/17581451626428.jpg?v=638937419760130000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:00.908Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Manga Curta Essential Olympikus Feminina",
+  "ean": "7894756913096",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 69.99,
+  "de": 89.99,
+  "url": "https://www.decathlon.com.br/camiseta-manga-curta-essential-olympikus-feminina-2145586474/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170049321/17581451747146.jpg?v=638937419870700000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:04.291Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Shorts de Treino Masculino Under Armour Woven Graphic",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 89.99,
+  "de": 229.99,
+  "url": "https://www.decathlon.com.br/shorts-de-treino-masculino-under-armour-woven-graphic-2145480979/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/72052775/16984212034685.jpg?v=638346259326400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:07.357Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Meião de Futebol Unissex Mizuno Morelia",
+  "ean": "7894756924740",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Meias",
+   "Meiões"
+  ],
+  "preco": 39.99,
+  "de": 59.99,
+  "url": "https://www.decathlon.com.br/meiao-de-futebol-unissex-mizuno-morelia-2145481009/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/71939562/16984198081206.jpg?v=638346121522870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:10.394Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Shorts de Corrida Feminino Under Armour Fly-by Printed",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 99.99,
+  "de": 149.99,
+  "url": "https://www.decathlon.com.br/shorts-de-corrida-feminino-under-armour-fly-by-printed-2145480983/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/71935962/16984168769496.jpg?v=638346119379470000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:14.079Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Short Puma Board Médio Masculino",
+  "ean": "7890714630692",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 179.9,
+  "de": 199.9,
+  "url": "https://www.decathlon.com.br/short-puma-board-medio-masculino-2145481091/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/71953794/16984756147343.jpg?v=638346124616270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:17.537Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Rua Masculino",
+  "ean": "7894756618533",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 217.9,
+  "de": 249.9,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-rua-masculino-2145481459/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183399482/17969439417969.jpg?v=639325409057030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:21.710Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Futsal Mizuno Morelia Club In",
+  "ean": "7894929223625",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 245.66,
+  "de": 389.9,
+  "url": "https://www.decathlon.com.br/chuteira-futsal-mizuno-morelia-club-in-2145481629/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/71976211/16974630544966.jpg?v=638346148245830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:25.089Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Puma Rickie Classic V PS Infantil",
+  "ean": "4099686241223",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 223.9,
+  "de": 359.9,
+  "url": "https://www.decathlon.com.br/tenis-puma-rickie-classic-v-ps-infantil-2145481805/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/175223225/17715328281578.jpg?v=639083963160470000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:28.176Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Apolis Feminino",
+  "ean": "7894756841566",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 223.41,
+  "de": 322.9,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-apolis-feminino-2145481763/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169406943/17556121334067.jpg?v=638912089477570000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:32.209Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Puma Wired Run Slip On Infantil",
+  "ean": "4064536668505",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 164.9,
+  "de": 219.9,
+  "url": "https://www.decathlon.com.br/tenis-puma-wired-run-slip-on-infantil-2145481658/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183161912/17962314580582.jpg?v=639318283183000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:35.619Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Mizuno Wave Invictus 3 Masculino",
+  "ean": "1234756494656",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 699.9,
+  "de": 869.9,
+  "url": "https://www.decathlon.com.br/tenis-mizuno-wave-invictus-3-masculino-2145482374/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/71981819/16945279884773.jpg?v=638346149327370000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:39.553Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Puma Wired Run Wns Bdp Feminino",
+  "ean": "4099684434948",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 192.9,
+  "de": 329.9,
+  "url": "https://www.decathlon.com.br/tenis-puma-wired-run-wns-bdp-feminino-2145484637/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/72088910/16971190252435.jpg?v=638346318682930000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:42.546Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom de Treino Plus Size Feminino Under Armour Rival Fleece",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 289.99,
+  "de": 379.99,
+  "url": "https://www.decathlon.com.br/moletom-de-treino-plus-size-feminino-under-armour-rival-fleece-2145484746/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/72861010/16984309949137.jpg?v=638347914354330000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:46.091Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Mormaii Max Masculino + 3 Pares de Meias",
+  "ean": "1239434480873",
+  "marca": "MORMAII",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 165.9,
+  "de": 209.9,
+  "url": "https://www.decathlon.com.br/tenis-mormaii-max-masculino---3-pares-de-meias-2145484836/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/72911465/16959262268444.jpg?v=638347990990000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:49.036Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Mormaii Urban Storm Masculino + 3 Pares de Meias",
+  "ean": "1239434537546",
+  "marca": "MORMAII",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 162.9,
+  "de": 199.9,
+  "url": "https://www.decathlon.com.br/tenis-mormaii-urban-storm-masculino---3-pares-de-meias-2145484792/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/72912101/16959270857996.jpg?v=638347991308100000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:52.501Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Shorts de Corrida Feminino Under Armour Fly By Elite Day Of The Dead",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 149.99,
+  "de": 229.99,
+  "url": "https://www.decathlon.com.br/shorts-de-corrida-feminino-under-armour-fly-by-elite-day-of-the-dead-2145485218/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/73416832/16987690271070.jpg?v=638348969674030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:55.595Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Santa Cruz Screaming Hand Front Masculina Amarelo",
+  "ean": "7909991894588",
+  "marca": "Santa Cruz",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 122.4,
+  "de": 170,
+  "url": "https://www.decathlon.com.br/camiseta-santa-cruz-screaming-hand-front-masculina-amarelo-2145485483/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/73409535/16946291278879.jpg?v=638348966099030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-16T01:34:59.106Z"
  }
 ]
