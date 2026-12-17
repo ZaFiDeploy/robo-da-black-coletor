@@ -1,8 +1,8 @@
 {
- "geradoEm": "2026-12-16T23:58:57.261Z",
- "checadoEm": "16/12, 20:58",
- "total": 16288,
- "monitorados": 33823,
+ "geradoEm": "2026-12-17T12:18:48.755Z",
+ "checadoEm": "17/12, 09:18",
+ "total": 16383,
+ "monitorados": 34079,
  "lojasMonitoradas": [
   "KaBuM!",
   "Decathlon",
@@ -17,11 +17,11 @@
  ],
  "checadas": 670,
  "porClasse": {
-  "imperdivel": 47,
-  "otimo": 76,
-  "bom": 106,
-  "nao_checado": 15618,
-  "falso": 441
+  "imperdivel": 48,
+  "otimo": 75,
+  "bom": 101,
+  "nao_checado": 15713,
+  "falso": 446
  },
  "lojas": [
   "KaBuM!",
@@ -46,7 +46,7 @@
   "outros": {
    "nome": "Outros",
    "arquivo": "ofertas-outros.json",
-   "n": 3444,
+   "n": 3472,
    "checadas": 62,
    "lojas": [
     "KaBuM!",
@@ -61,7 +61,7 @@
   "MLB1430": {
    "nome": "Calçados, Roupas e Bolsas",
    "arquivo": "ofertas-MLB1430.json",
-   "n": 8222,
+   "n": 8274,
    "checadas": 178,
    "lojas": [
     "Decathlon",
@@ -88,13 +88,13 @@
   "MLB5726": {
    "nome": "Eletrodomésticos",
    "arquivo": "ofertas-MLB5726.json",
-   "n": 86,
-   "checadas": 40,
+   "n": 84,
+   "checadas": 37,
    "lojas": [
     "KaBuM!",
     "Mercado Livre",
-    "Carrefour",
     "Americanas",
+    "Carrefour",
     "Polishop",
     "Renner",
     "Ri Happy",
@@ -104,8 +104,8 @@
   "MLB1574": {
    "nome": "Casa, Móveis e Decoração",
    "arquivo": "ofertas-MLB1574.json",
-   "n": 371,
-   "checadas": 105,
+   "n": 372,
+   "checadas": 106,
    "lojas": [
     "Tok&Stok",
     "Americanas",
@@ -120,7 +120,7 @@
   "MLB3937": {
    "nome": "Joias e Relógios",
    "arquivo": "ofertas-MLB3937.json",
-   "n": 829,
+   "n": 840,
    "checadas": 2,
    "lojas": [
     "Mercado Livre",
@@ -144,7 +144,7 @@
   "MLB1246": {
    "nome": "Beleza e Cuidado Pessoal",
    "arquivo": "ofertas-MLB1246.json",
-   "n": 535,
+   "n": 538,
    "checadas": 16,
    "lojas": [
     "Mercado Livre",
@@ -157,7 +157,7 @@
   "MLB1071": {
    "nome": "Pet Shop",
    "arquivo": "ofertas-MLB1071.json",
-   "n": 216,
+   "n": 217,
    "checadas": 74,
    "lojas": [
     "Cobasi",
@@ -169,11 +169,24 @@
     "Polishop"
    ]
   },
+  "MLB1648": {
+   "nome": "Informática",
+   "arquivo": "ofertas-MLB1648.json",
+   "n": 1276,
+   "checadas": 99,
+   "lojas": [
+    "KaBuM!",
+    "Mercado Livre",
+    "Ri Happy",
+    "Americanas",
+    "Renner"
+   ]
+  },
   "MLB1276": {
    "nome": "Esportes e Fitness",
    "arquivo": "ofertas-MLB1276.json",
    "n": 170,
-   "checadas": 5,
+   "checadas": 6,
    "lojas": [
     "Americanas",
     "Ri Happy",
@@ -219,17 +232,16 @@
     "Cobasi"
    ]
   },
-  "MLB1648": {
-   "nome": "Informática",
-   "arquivo": "ofertas-MLB1648.json",
-   "n": 1277,
-   "checadas": 99,
+  "MLB1144": {
+   "nome": "Games",
+   "arquivo": "ofertas-MLB1144.json",
+   "n": 66,
+   "checadas": 7,
    "lojas": [
     "KaBuM!",
-    "Mercado Livre",
+    "Renner",
     "Ri Happy",
-    "Americanas",
-    "Renner"
+    "Mercado Livre"
    ]
   },
   "MLB1051": {
@@ -246,7 +258,7 @@
   "MLB1500": {
    "nome": "Construção",
    "arquivo": "ofertas-MLB1500.json",
-   "n": 126,
+   "n": 127,
    "checadas": 4,
    "lojas": [
     "KaBuM!",
@@ -278,18 +290,6 @@
     "Mercado Livre",
     "Ri Happy",
     "Decathlon"
-   ]
-  },
-  "MLB1144": {
-   "nome": "Games",
-   "arquivo": "ofertas-MLB1144.json",
-   "n": 65,
-   "checadas": 6,
-   "lojas": [
-    "Renner",
-    "Ri Happy",
-    "KaBuM!",
-    "Mercado Livre"
    ]
   },
   "MLB1039": {
