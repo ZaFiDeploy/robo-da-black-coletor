@@ -334,5 +334,29 @@
    "disponivel": true,
    "coletadoEm": "2026-12-18T12:00:33.437Z"
   }
+ },
+ {
+  "url": "https://www.rihappy.com.br/mini-bonecos-colecionaveis-toy-story-disney-pixar-mattel/p",
+  "loja": "Ri Happy",
+  "titulo": "Mini Bonecos Colecionáveis Toy Story Disney Pixar Mattel",
+  "preco": 41.99,
+  "de": 69.99,
+  "ean": "0194735356843",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Mini Bonecos Colecionáveis Toy Story Disney Pixar Mattel",
+   "ean": "0194735356843",
+   "marca": "Mattel",
+   "modelo": "241244500",
+   "preco": 53.99,
+   "de": 59.99,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/mini-bonecos-colecionaveis-toy-story-disney-pixar-mattel-8410944/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37742343/image-c266294a73744f22b8258c334824bfd2.jpg?v=639256809740600000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-18T21:45:49.604Z"
+  }
  }
 ]
