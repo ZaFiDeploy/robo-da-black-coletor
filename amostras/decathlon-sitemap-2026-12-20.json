@@ -2,422 +2,6 @@
  {
   "fonte": "sitemap-decathlon",
   "loja": "Decathlon",
-  "titulo": "Calça MCD Denim Skinny Fit WT24 Masculina Indigo",
-  "ean": "7908607753318",
-  "marca": "MCD",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Inferiores",
-   "Calças e Leggings"
-  ],
-  "preco": 349.2,
-  "de": 485,
-  "url": "https://www.decathlon.com.br/calca-mcd-denim-skinny-fit-wt24-masculina-indigo-2145655155/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/152046394/17201024810396.jpg?v=638567373288970000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:08.897Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tricot DC Shoes Athletic USA WT24 Masculino Marinho/Branco",
-  "ean": "7909846389542",
-  "marca": "DC Shoes",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Agasalhos e Fleeces"
-  ],
-  "preco": 339.3,
-  "de": 472,
-  "url": "https://www.decathlon.com.br/tricot-dc-shoes-athletic-usa-wt24-masculino-marinho-branco-2145655278/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/152065845/17104291289672.jpg?v=638567420125870000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:11.646Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Regata de Treino Masculina Under Armour Vanish Energy",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Regatas"
-  ],
-  "preco": 139.99,
-  "de": 229.99,
-  "url": "https://www.decathlon.com.br/regata-de-treino-masculina-under-armour-vanish-energy-2145655314/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170002134/17581380436383.jpg?v=638937348595800000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:14.752Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Colchão Inflável de Casal 191x137cm com Válvula WCT Fitness",
-  "ean": null,
-  "marca": "WCT FITNESS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Acessórios",
-  "caminhoLoja": [
-   "Acessórios",
-   "Apoio",
-   "Colchões e Colchonetes"
-  ],
-  "preco": 307.99,
-  "de": 549.9,
-  "url": "https://www.decathlon.com.br/colchao-camping-inflavel-casal-multiuso-bomba-de-inflar-comfort-wct-fitness-2145655323/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/152281939/17210746543870.jpg?v=638568135834700000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:17.394Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Colchão Solteiro de Ar Inflável Portátil 191cm WCT Fitness",
-  "ean": null,
-  "marca": "WCT FITNESS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Acessórios",
-  "caminhoLoja": [
-   "Acessórios",
-   "Apoio",
-   "Colchões e Colchonetes"
-  ],
-  "preco": 387.3,
-  "de": null,
-  "url": "https://www.decathlon.com.br/colchao-camping-inflavel-solteiro-multiuso-bomba-de-inflar-eletrico-comfort-wct-fitness-2145655324/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/152281940/17208076949728.jpg?v=638568135835800000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:18.920Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Shorts de Treino Feminino Under Armour Vanish SmartForm",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Inferiores",
-   "Bermudas e Shorts"
-  ],
-  "preco": 124.99,
-  "de": 299.99,
-  "url": "https://www.decathlon.com.br/shorts-de-treino-feminino-under-armour-vanish-smartform-2145655370/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169986046/17581358314980.jpg?v=638937326627400000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:21.839Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Shorts de Treino Feminino Under Armour Train Seamless",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Inferiores",
-   "Bermudas e Shorts"
-  ],
-  "preco": 149.99,
-  "de": 329.99,
-  "url": "https://www.decathlon.com.br/shorts-de-treino-feminino-under-armour-train-seamless-2145655405/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169990053/17581363948754.jpg?v=638937332135100000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:24.385Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta de Treino Feminina Under Armour Elite Vent",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 74.99,
-  "de": 189.99,
-  "url": "https://www.decathlon.com.br/camiseta-de-treino-feminina-under-armour-elite-vent-2145655761/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169987263/17581360196625.jpg?v=638937328352830000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:26.942Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta de Treino Feminina Under Armour Elite Vent",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 74.99,
-  "de": 189.99,
-  "url": "https://www.decathlon.com.br/camiseta-de-treino-feminina-under-armour-elite-vent-2145655828/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169973289/17581344592835.jpg?v=638937313231930000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:29.666Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta de Treino Feminina Under Armour Meridian Fitted",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 99.99,
-  "de": 259.99,
-  "url": "https://www.decathlon.com.br/camiseta-de-treino-feminina-under-armour-meridian-fitted-2145655578/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169985689/17581357825600.jpg?v=638937325966900000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:32.399Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Colete Feminino Under Armour Storm Insulated",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Coletes"
-  ],
-  "preco": 344.99,
-  "de": 659.99,
-  "url": "https://www.decathlon.com.br/colete-feminino-under-armour-storm-insulated-2145655857/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169980346/17581351178448.jpg?v=638937319346270000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:35.281Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Shorts de Treino Masculino Under Armour Essential Mesh",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Inferiores",
-   "Bermudas e Shorts"
-  ],
-  "preco": 229.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/shorts-de-treino-masculino-under-armour-essential-mesh-2145655745/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/152285322/17211354959883.jpg?v=638568145510900000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:38.281Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Shorts de Treino Feminino Under Armour HeatGear Authentics",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Inferiores",
-   "Bermudas e Shorts"
-  ],
-  "preco": 69.99,
-  "de": 169.99,
-  "url": "https://www.decathlon.com.br/shorts-de-treino-feminino-under-armour-heatgear-authentics-2145656004/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169986289/17581348984577.jpg?v=638937326862600000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:40.992Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis de Corrida Masculino Under Armour Velociti 3",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 549.99,
-  "de": 799.99,
-  "url": "https://www.decathlon.com.br/tenis-de-corrida-masculino-under-armour-velociti-3-2145656191/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170147151/17210891510281.jpg?v=638940609903630000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:46.014Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Infantil Under Armour Charged Quicker",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 369.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/tenis-infantil-under-armour-charged-quicker-2145656535/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/152302200/17210887948604.jpg?v=638568156057430000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:49.042Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis de Corrida Masculino Under Armour Infinite Pro",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 749.99,
-  "de": 999.99,
-  "url": "https://www.decathlon.com.br/tenis-de-corrida-masculino-under-armour-infinite-pro-eis-2145657037/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/152989041/17210887262598.jpg?v=638570047158530000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:52.093Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
   "titulo": "Tênis de Corrida Under Armour Charged Skyline 4",
   "ean": null,
   "marca": "UNDER ARMOUR",
@@ -444,6 +28,422 @@
  {
   "fonte": "sitemap-decathlon",
   "loja": "Decathlon",
+  "titulo": "Calça MCD Denim Skinny Fit WT24 Masculina Indigo",
+  "ean": "7908607753318",
+  "marca": "MCD",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Calças e Leggings"
+  ],
+  "preco": 349.2,
+  "de": 485,
+  "url": "https://www.decathlon.com.br/calca-mcd-denim-skinny-fit-wt24-masculina-indigo-2145655155/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/152046394/17201024810396.jpg?v=638567373288970000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-20T20:43:45.596Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tricot DC Shoes Athletic USA WT24 Masculino Marinho/Branco",
+  "ean": "7909846389542",
+  "marca": "DC Shoes",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 339.3,
+  "de": 472,
+  "url": "https://www.decathlon.com.br/tricot-dc-shoes-athletic-usa-wt24-masculino-marinho-branco-2145655278/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/152065845/17104291289672.jpg?v=638567420125870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-20T20:43:48.312Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Regata de Treino Masculina Under Armour Vanish Energy",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Regatas"
+  ],
+  "preco": 139.99,
+  "de": 229.99,
+  "url": "https://www.decathlon.com.br/regata-de-treino-masculina-under-armour-vanish-energy-2145655314/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170002134/17581380436383.jpg?v=638937348595800000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-20T20:43:51.385Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Colchão Inflável de Casal 191x137cm com Válvula WCT Fitness",
+  "ean": null,
+  "marca": "WCT FITNESS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Colchões e Colchonetes"
+  ],
+  "preco": 307.99,
+  "de": 549.9,
+  "url": "https://www.decathlon.com.br/colchao-camping-inflavel-casal-multiuso-bomba-de-inflar-comfort-wct-fitness-2145655323/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/152281939/17210746543870.jpg?v=638568135834700000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-20T20:43:54.499Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Colchão Solteiro de Ar Inflável Portátil 191cm WCT Fitness",
+  "ean": null,
+  "marca": "WCT FITNESS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Colchões e Colchonetes"
+  ],
+  "preco": 387.3,
+  "de": null,
+  "url": "https://www.decathlon.com.br/colchao-camping-inflavel-solteiro-multiuso-bomba-de-inflar-eletrico-comfort-wct-fitness-2145655324/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/152281940/17208076949728.jpg?v=638568135835800000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-20T20:43:57.471Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Shorts de Treino Feminino Under Armour Vanish SmartForm",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 124.99,
+  "de": 299.99,
+  "url": "https://www.decathlon.com.br/shorts-de-treino-feminino-under-armour-vanish-smartform-2145655370/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169986046/17581358314980.jpg?v=638937326627400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-20T20:44:00.933Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Shorts de Treino Feminino Under Armour Train Seamless",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 149.99,
+  "de": 329.99,
+  "url": "https://www.decathlon.com.br/shorts-de-treino-feminino-under-armour-train-seamless-2145655405/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169990053/17581363948754.jpg?v=638937332135100000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-20T20:44:04.531Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta de Treino Feminina Under Armour Elite Vent",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 74.99,
+  "de": 189.99,
+  "url": "https://www.decathlon.com.br/camiseta-de-treino-feminina-under-armour-elite-vent-2145655761/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169987263/17581360196625.jpg?v=638937328352830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-20T20:44:06.138Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta de Treino Feminina Under Armour Elite Vent",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 74.99,
+  "de": 189.99,
+  "url": "https://www.decathlon.com.br/camiseta-de-treino-feminina-under-armour-elite-vent-2145655828/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169973289/17581344592835.jpg?v=638937313231930000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-20T20:44:08.000Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta de Treino Feminina Under Armour Meridian Fitted",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 99.99,
+  "de": 259.99,
+  "url": "https://www.decathlon.com.br/camiseta-de-treino-feminina-under-armour-meridian-fitted-2145655578/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169985689/17581357825600.jpg?v=638937325966900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-20T20:44:11.228Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Colete Feminino Under Armour Storm Insulated",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Coletes"
+  ],
+  "preco": 344.99,
+  "de": 659.99,
+  "url": "https://www.decathlon.com.br/colete-feminino-under-armour-storm-insulated-2145655857/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169980346/17581351178448.jpg?v=638937319346270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-20T20:44:14.386Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Shorts de Treino Masculino Under Armour Essential Mesh",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 229.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/shorts-de-treino-masculino-under-armour-essential-mesh-2145655745/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/152285322/17211354959883.jpg?v=638568145510900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-20T20:44:17.867Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Shorts de Treino Feminino Under Armour HeatGear Authentics",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 69.99,
+  "de": 169.99,
+  "url": "https://www.decathlon.com.br/shorts-de-treino-feminino-under-armour-heatgear-authentics-2145656004/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169986289/17581348984577.jpg?v=638937326862600000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-20T20:44:20.890Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis de Corrida Masculino Under Armour Velociti 3",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 549.99,
+  "de": 799.99,
+  "url": "https://www.decathlon.com.br/tenis-de-corrida-masculino-under-armour-velociti-3-2145656191/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170147151/17210891510281.jpg?v=638940609903630000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-20T20:44:25.713Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Infantil Under Armour Charged Quicker",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 369.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/tenis-infantil-under-armour-charged-quicker-2145656535/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/152302200/17210887948604.jpg?v=638568156057430000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-20T20:44:27.443Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis de Corrida Masculino Under Armour Infinite Pro",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 749.99,
+  "de": 999.99,
+  "url": "https://www.decathlon.com.br/tenis-de-corrida-masculino-under-armour-infinite-pro-eis-2145657037/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/152989041/17210887262598.jpg?v=638570047158530000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-20T20:44:29.052Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
   "titulo": "Top de Treino Feminino Under Armour Seamless",
   "ean": null,
   "marca": "UNDER ARMOUR",
@@ -465,7 +465,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:05:58.617Z"
+  "coletadoEm": "2026-12-20T20:44:33.318Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -491,7 +491,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:01.852Z"
+  "coletadoEm": "2026-12-20T20:44:35.820Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -517,7 +517,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:05.051Z"
+  "coletadoEm": "2026-12-20T20:44:37.431Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -543,7 +543,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:08.350Z"
+  "coletadoEm": "2026-12-20T20:44:39.031Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -569,7 +569,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:11.565Z"
+  "coletadoEm": "2026-12-20T20:44:42.211Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -595,7 +595,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:15.471Z"
+  "coletadoEm": "2026-12-20T20:44:43.970Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -621,7 +621,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:19.463Z"
+  "coletadoEm": "2026-12-20T20:44:45.573Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -647,7 +647,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:22.711Z"
+  "coletadoEm": "2026-12-20T20:44:48.502Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -673,7 +673,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:25.577Z"
+  "coletadoEm": "2026-12-20T20:44:51.778Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -699,7 +699,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:28.457Z"
+  "coletadoEm": "2026-12-20T20:44:55.016Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -725,7 +725,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:31.346Z"
+  "coletadoEm": "2026-12-20T20:44:58.010Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -751,7 +751,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:34.780Z"
+  "coletadoEm": "2026-12-20T20:45:00.798Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -777,7 +777,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:37.768Z"
+  "coletadoEm": "2026-12-20T20:45:04.373Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -803,7 +803,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:40.340Z"
+  "coletadoEm": "2026-12-20T20:45:07.332Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -829,7 +829,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:43.099Z"
+  "coletadoEm": "2026-12-20T20:45:10.992Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -855,7 +855,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:46.039Z"
+  "coletadoEm": "2026-12-20T20:45:13.767Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -881,7 +881,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:48.764Z"
+  "coletadoEm": "2026-12-20T20:45:17.105Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -907,7 +907,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:51.455Z"
+  "coletadoEm": "2026-12-20T20:45:20.238Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -933,7 +933,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:54.378Z"
+  "coletadoEm": "2026-12-20T20:45:23.769Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -959,7 +959,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:56.991Z"
+  "coletadoEm": "2026-12-20T20:45:26.944Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -985,7 +985,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:06:59.766Z"
+  "coletadoEm": "2026-12-20T20:45:30.238Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1011,7 +1011,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:04.969Z"
+  "coletadoEm": "2026-12-20T20:45:35.721Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1037,7 +1037,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:07.518Z"
+  "coletadoEm": "2026-12-20T20:45:38.863Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1063,7 +1063,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:10.306Z"
+  "coletadoEm": "2026-12-20T20:45:42.335Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1089,7 +1089,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:13.357Z"
+  "coletadoEm": "2026-12-20T20:45:46.315Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1115,7 +1115,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:16.761Z"
+  "coletadoEm": "2026-12-20T20:45:49.839Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1141,7 +1141,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:20.466Z"
+  "coletadoEm": "2026-12-20T20:45:53.614Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1167,7 +1167,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:23.532Z"
+  "coletadoEm": "2026-12-20T20:45:56.846Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1193,7 +1193,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:26.422Z"
+  "coletadoEm": "2026-12-20T20:45:59.912Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1219,7 +1219,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:29.323Z"
+  "coletadoEm": "2026-12-20T20:46:03.362Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1245,7 +1245,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:32.091Z"
+  "coletadoEm": "2026-12-20T20:46:06.570Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1271,7 +1271,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:35.008Z"
+  "coletadoEm": "2026-12-20T20:46:09.650Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1297,7 +1297,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:37.576Z"
+  "coletadoEm": "2026-12-20T20:46:12.684Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1323,7 +1323,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:40.715Z"
+  "coletadoEm": "2026-12-20T20:46:16.127Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1349,7 +1349,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:43.462Z"
+  "coletadoEm": "2026-12-20T20:46:19.311Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1375,7 +1375,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:46.480Z"
+  "coletadoEm": "2026-12-20T20:46:23.185Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1400,7 +1400,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:49.355Z"
+  "coletadoEm": "2026-12-20T20:46:26.190Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1425,7 +1425,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:52.070Z"
+  "coletadoEm": "2026-12-20T20:46:28.915Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1450,7 +1450,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:54.884Z"
+  "coletadoEm": "2026-12-20T20:46:32.234Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1475,7 +1475,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:07:57.636Z"
+  "coletadoEm": "2026-12-20T20:46:35.945Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1500,7 +1500,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:00.190Z"
+  "coletadoEm": "2026-12-20T20:46:39.010Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1526,7 +1526,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:03.615Z"
+  "coletadoEm": "2026-12-20T20:46:41.998Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1552,7 +1552,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:06.247Z"
+  "coletadoEm": "2026-12-20T20:46:46.140Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1578,7 +1578,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:09.087Z"
+  "coletadoEm": "2026-12-20T20:46:48.788Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1604,7 +1604,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:13.592Z"
+  "coletadoEm": "2026-12-20T20:46:51.720Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1630,7 +1630,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:16.272Z"
+  "coletadoEm": "2026-12-20T20:46:54.940Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1656,7 +1656,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:18.956Z"
+  "coletadoEm": "2026-12-20T20:46:57.926Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1682,7 +1682,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:22.185Z"
+  "coletadoEm": "2026-12-20T20:47:01.588Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1708,7 +1708,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:25.035Z"
+  "coletadoEm": "2026-12-20T20:47:05.300Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1734,7 +1734,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:30.705Z"
+  "coletadoEm": "2026-12-20T20:47:10.940Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1759,7 +1759,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:34.184Z"
+  "coletadoEm": "2026-12-20T20:47:14.573Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1784,7 +1784,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:37.250Z"
+  "coletadoEm": "2026-12-20T20:47:17.892Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1809,7 +1809,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:40.155Z"
+  "coletadoEm": "2026-12-20T20:47:20.698Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1835,7 +1835,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:43.271Z"
+  "coletadoEm": "2026-12-20T20:47:22.556Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1861,7 +1861,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:44.799Z"
+  "coletadoEm": "2026-12-20T20:47:25.928Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1886,7 +1886,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:47.498Z"
+  "coletadoEm": "2026-12-20T20:47:29.153Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1911,7 +1911,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:50.250Z"
+  "coletadoEm": "2026-12-20T20:47:32.670Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1937,7 +1937,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:53.522Z"
+  "coletadoEm": "2026-12-20T20:47:36.076Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1963,7 +1963,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:56.290Z"
+  "coletadoEm": "2026-12-20T20:47:38.940Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1989,7 +1989,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:08:59.145Z"
+  "coletadoEm": "2026-12-20T20:47:42.676Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2015,7 +2015,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:01.998Z"
+  "coletadoEm": "2026-12-20T20:47:46.019Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2041,7 +2041,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:05.180Z"
+  "coletadoEm": "2026-12-20T20:47:49.028Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2067,7 +2067,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:08.378Z"
+  "coletadoEm": "2026-12-20T20:47:52.072Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2093,7 +2093,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:14.307Z"
+  "coletadoEm": "2026-12-20T20:47:55.362Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2119,7 +2119,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:17.347Z"
+  "coletadoEm": "2026-12-20T20:47:58.716Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2145,7 +2145,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:20.308Z"
+  "coletadoEm": "2026-12-20T20:48:02.053Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2171,7 +2171,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:23.740Z"
+  "coletadoEm": "2026-12-20T20:48:05.437Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2197,7 +2197,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:26.662Z"
+  "coletadoEm": "2026-12-20T20:48:09.130Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2223,7 +2223,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:30.476Z"
+  "coletadoEm": "2026-12-20T20:48:12.562Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2249,7 +2249,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:33.231Z"
+  "coletadoEm": "2026-12-20T20:48:16.046Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2275,7 +2275,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:36.146Z"
+  "coletadoEm": "2026-12-20T20:48:19.377Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2301,7 +2301,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:39.312Z"
+  "coletadoEm": "2026-12-20T20:48:22.412Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2327,7 +2327,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:42.788Z"
+  "coletadoEm": "2026-12-20T20:48:24.961Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2353,7 +2353,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:45.494Z"
+  "coletadoEm": "2026-12-20T20:48:27.759Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2379,7 +2379,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:48.054Z"
+  "coletadoEm": "2026-12-20T20:48:31.119Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2405,7 +2405,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:53.266Z"
+  "coletadoEm": "2026-12-20T20:48:36.947Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2431,7 +2431,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:56.212Z"
+  "coletadoEm": "2026-12-20T20:48:40.140Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2457,7 +2457,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:09:59.314Z"
+  "coletadoEm": "2026-12-20T20:48:43.541Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2482,7 +2482,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:02.041Z"
+  "coletadoEm": "2026-12-20T20:48:46.852Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2508,7 +2508,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:04.898Z"
+  "coletadoEm": "2026-12-20T20:48:50.180Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2534,7 +2534,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:08.492Z"
+  "coletadoEm": "2026-12-20T20:48:53.486Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2560,7 +2560,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:14.089Z"
+  "coletadoEm": "2026-12-20T20:48:57.223Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2586,7 +2586,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:16.915Z"
+  "coletadoEm": "2026-12-20T20:49:00.281Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2612,7 +2612,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:20.117Z"
+  "coletadoEm": "2026-12-20T20:49:02.874Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2638,7 +2638,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:27.209Z"
+  "coletadoEm": "2026-12-20T20:49:09.526Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2664,7 +2664,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:29.953Z"
+  "coletadoEm": "2026-12-20T20:49:12.950Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2690,7 +2690,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:32.925Z"
+  "coletadoEm": "2026-12-20T20:49:16.277Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2715,7 +2715,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:36.645Z"
+  "coletadoEm": "2026-12-20T20:49:19.530Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2740,7 +2740,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:39.463Z"
+  "coletadoEm": "2026-12-20T20:49:22.726Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2766,7 +2766,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:42.261Z"
+  "coletadoEm": "2026-12-20T20:49:25.926Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2792,7 +2792,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:45.949Z"
+  "coletadoEm": "2026-12-20T20:49:29.080Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2818,7 +2818,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:51.249Z"
+  "coletadoEm": "2026-12-20T20:49:34.153Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2844,7 +2844,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:54.161Z"
+  "coletadoEm": "2026-12-20T20:49:38.157Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2870,7 +2870,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:57.121Z"
+  "coletadoEm": "2026-12-20T20:49:41.202Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2896,7 +2896,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:10:59.969Z"
+  "coletadoEm": "2026-12-20T20:49:44.506Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2922,7 +2922,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:03.050Z"
+  "coletadoEm": "2026-12-20T20:49:48.731Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2948,7 +2948,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:06.170Z"
+  "coletadoEm": "2026-12-20T20:49:52.169Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2974,7 +2974,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:09.063Z"
+  "coletadoEm": "2026-12-20T20:49:55.896Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3000,7 +3000,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:12.012Z"
+  "coletadoEm": "2026-12-20T20:50:00.233Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3026,7 +3026,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:14.670Z"
+  "coletadoEm": "2026-12-20T20:50:03.646Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3052,7 +3052,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:17.592Z"
+  "coletadoEm": "2026-12-20T20:50:06.244Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3078,7 +3078,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:20.423Z"
+  "coletadoEm": "2026-12-20T20:50:09.430Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3104,7 +3104,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:23.181Z"
+  "coletadoEm": "2026-12-20T20:50:12.612Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3130,7 +3130,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:26.152Z"
+  "coletadoEm": "2026-12-20T20:50:15.171Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3156,7 +3156,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:29.183Z"
+  "coletadoEm": "2026-12-20T20:50:19.501Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3182,7 +3182,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:31.717Z"
+  "coletadoEm": "2026-12-20T20:50:22.502Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3208,7 +3208,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:34.505Z"
+  "coletadoEm": "2026-12-20T20:50:25.850Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3234,7 +3234,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:37.931Z"
+  "coletadoEm": "2026-12-20T20:50:29.091Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3260,7 +3260,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:40.839Z"
+  "coletadoEm": "2026-12-20T20:50:32.105Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3286,7 +3286,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:44.628Z"
+  "coletadoEm": "2026-12-20T20:50:35.306Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3312,7 +3312,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:47.167Z"
+  "coletadoEm": "2026-12-20T20:50:38.562Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3338,7 +3338,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:50.745Z"
+  "coletadoEm": "2026-12-20T20:50:41.846Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3364,7 +3364,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:53.423Z"
+  "coletadoEm": "2026-12-20T20:50:44.898Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3390,7 +3390,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:56.440Z"
+  "coletadoEm": "2026-12-20T20:50:48.560Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3416,7 +3416,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:11:59.363Z"
+  "coletadoEm": "2026-12-20T20:50:51.741Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3442,7 +3442,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:02.888Z"
+  "coletadoEm": "2026-12-20T20:50:54.453Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3468,7 +3468,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:06.130Z"
+  "coletadoEm": "2026-12-20T20:50:57.718Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3494,7 +3494,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:09.307Z"
+  "coletadoEm": "2026-12-20T20:51:01.257Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3520,7 +3520,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:12.705Z"
+  "coletadoEm": "2026-12-20T20:51:04.735Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3546,7 +3546,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:15.744Z"
+  "coletadoEm": "2026-12-20T20:51:07.491Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3572,7 +3572,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:18.646Z"
+  "coletadoEm": "2026-12-20T20:51:11.273Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3598,7 +3598,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:21.607Z"
+  "coletadoEm": "2026-12-20T20:51:14.119Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3624,7 +3624,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:24.676Z"
+  "coletadoEm": "2026-12-20T20:51:19.018Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3650,7 +3650,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:27.822Z"
+  "coletadoEm": "2026-12-20T20:51:22.399Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3676,7 +3676,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:32.196Z"
+  "coletadoEm": "2026-12-20T20:51:25.772Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3702,7 +3702,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:35.189Z"
+  "coletadoEm": "2026-12-20T20:51:28.274Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3728,7 +3728,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:38.178Z"
+  "coletadoEm": "2026-12-20T20:51:31.409Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3754,7 +3754,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:40.951Z"
+  "coletadoEm": "2026-12-20T20:51:34.625Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3780,7 +3780,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:46.214Z"
+  "coletadoEm": "2026-12-20T20:51:41.652Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3806,7 +3806,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:48.822Z"
+  "coletadoEm": "2026-12-20T20:51:44.966Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3832,7 +3832,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:51.766Z"
+  "coletadoEm": "2026-12-20T20:51:48.201Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3858,7 +3858,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:12:57.449Z"
+  "coletadoEm": "2026-12-20T20:51:56.007Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3884,7 +3884,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:01.387Z"
+  "coletadoEm": "2026-12-20T20:51:59.051Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3910,7 +3910,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:04.346Z"
+  "coletadoEm": "2026-12-20T20:52:01.714Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3936,7 +3936,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:07.287Z"
+  "coletadoEm": "2026-12-20T20:52:04.817Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3962,7 +3962,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:10.136Z"
+  "coletadoEm": "2026-12-20T20:52:07.913Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3988,7 +3988,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:13.120Z"
+  "coletadoEm": "2026-12-20T20:52:11.089Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4014,7 +4014,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:16.269Z"
+  "coletadoEm": "2026-12-20T20:52:13.577Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4040,7 +4040,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:19.188Z"
+  "coletadoEm": "2026-12-20T20:52:16.635Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4066,7 +4066,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:21.908Z"
+  "coletadoEm": "2026-12-20T20:52:19.779Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4091,7 +4091,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:24.850Z"
+  "coletadoEm": "2026-12-20T20:52:22.963Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4117,7 +4117,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:27.957Z"
+  "coletadoEm": "2026-12-20T20:52:25.805Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4143,7 +4143,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:31.099Z"
+  "coletadoEm": "2026-12-20T20:52:28.998Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4169,7 +4169,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:34.068Z"
+  "coletadoEm": "2026-12-20T20:52:33.199Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4195,7 +4195,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:36.844Z"
+  "coletadoEm": "2026-12-20T20:52:37.904Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4221,7 +4221,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:39.703Z"
+  "coletadoEm": "2026-12-20T20:52:40.837Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4247,7 +4247,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:42.247Z"
+  "coletadoEm": "2026-12-20T20:52:44.991Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4273,7 +4273,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:52.092Z"
+  "coletadoEm": "2026-12-20T20:52:57.175Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4298,7 +4298,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:54.963Z"
+  "coletadoEm": "2026-12-20T20:53:00.458Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4324,7 +4324,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:13:57.886Z"
+  "coletadoEm": "2026-12-20T20:53:03.403Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4350,7 +4350,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:00.299Z"
+  "coletadoEm": "2026-12-20T20:53:06.972Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4376,7 +4376,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:03.278Z"
+  "coletadoEm": "2026-12-20T20:53:09.921Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4402,7 +4402,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:11.140Z"
+  "coletadoEm": "2026-12-20T20:53:19.710Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4428,7 +4428,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:14.396Z"
+  "coletadoEm": "2026-12-20T20:53:22.585Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4453,7 +4453,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:17.607Z"
+  "coletadoEm": "2026-12-20T20:53:24.454Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4478,7 +4478,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:21.028Z"
+  "coletadoEm": "2026-12-20T20:53:27.819Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4504,7 +4504,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:23.933Z"
+  "coletadoEm": "2026-12-20T20:53:30.895Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4530,7 +4530,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:26.786Z"
+  "coletadoEm": "2026-12-20T20:53:33.966Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4556,7 +4556,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:30.345Z"
+  "coletadoEm": "2026-12-20T20:53:36.192Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4582,7 +4582,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:33.625Z"
+  "coletadoEm": "2026-12-20T20:53:39.685Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4608,7 +4608,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:39.354Z"
+  "coletadoEm": "2026-12-20T20:53:46.531Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4634,7 +4634,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:42.119Z"
+  "coletadoEm": "2026-12-20T20:53:50.429Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4659,7 +4659,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:45.632Z"
+  "coletadoEm": "2026-12-20T20:53:54.029Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4685,7 +4685,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:48.457Z"
+  "coletadoEm": "2026-12-20T20:53:57.242Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4711,7 +4711,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:51.566Z"
+  "coletadoEm": "2026-12-20T20:54:00.182Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4737,7 +4737,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:54.541Z"
+  "coletadoEm": "2026-12-20T20:54:03.431Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4763,7 +4763,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:14:57.819Z"
+  "coletadoEm": "2026-12-20T20:54:06.312Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4789,7 +4789,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:00.653Z"
+  "coletadoEm": "2026-12-20T20:54:09.641Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4815,7 +4815,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:04.798Z"
+  "coletadoEm": "2026-12-20T20:54:13.098Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4841,7 +4841,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:07.588Z"
+  "coletadoEm": "2026-12-20T20:54:15.561Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4867,7 +4867,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:10.417Z"
+  "coletadoEm": "2026-12-20T20:54:18.689Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4892,7 +4892,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:13.328Z"
+  "coletadoEm": "2026-12-20T20:54:21.645Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4917,7 +4917,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:16.173Z"
+  "coletadoEm": "2026-12-20T20:54:23.520Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4943,7 +4943,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:18.895Z"
+  "coletadoEm": "2026-12-20T20:54:28.659Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4969,7 +4969,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:21.609Z"
+  "coletadoEm": "2026-12-20T20:54:31.350Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4994,7 +4994,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:24.441Z"
+  "coletadoEm": "2026-12-20T20:54:34.081Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5020,7 +5020,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:27.294Z"
+  "coletadoEm": "2026-12-20T20:54:37.353Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5046,7 +5046,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:30.017Z"
+  "coletadoEm": "2026-12-20T20:54:40.706Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5072,7 +5072,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:32.585Z"
+  "coletadoEm": "2026-12-20T20:54:43.103Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5098,7 +5098,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:35.559Z"
+  "coletadoEm": "2026-12-20T20:54:44.930Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5124,7 +5124,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:38.339Z"
+  "coletadoEm": "2026-12-20T20:54:48.235Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5150,7 +5150,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:41.119Z"
+  "coletadoEm": "2026-12-20T20:54:52.168Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5176,7 +5176,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:44.189Z"
+  "coletadoEm": "2026-12-20T20:54:53.770Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5202,7 +5202,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:47.373Z"
+  "coletadoEm": "2026-12-20T20:54:56.370Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5228,7 +5228,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:50.445Z"
+  "coletadoEm": "2026-12-20T20:54:57.972Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5254,7 +5254,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:53.294Z"
+  "coletadoEm": "2026-12-20T20:55:00.529Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5280,7 +5280,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:56.246Z"
+  "coletadoEm": "2026-12-20T20:55:03.192Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5306,7 +5306,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:15:59.209Z"
+  "coletadoEm": "2026-12-20T20:55:06.729Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5332,7 +5332,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:02.044Z"
+  "coletadoEm": "2026-12-20T20:55:09.277Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5358,7 +5358,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:05.112Z"
+  "coletadoEm": "2026-12-20T20:55:12.625Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5384,7 +5384,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:07.879Z"
+  "coletadoEm": "2026-12-20T20:55:16.636Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5410,7 +5410,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:11.161Z"
+  "coletadoEm": "2026-12-20T20:55:20.141Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5436,7 +5436,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:14.819Z"
+  "coletadoEm": "2026-12-20T20:55:23.020Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5461,7 +5461,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:17.594Z"
+  "coletadoEm": "2026-12-20T20:55:25.694Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5487,7 +5487,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:20.059Z"
+  "coletadoEm": "2026-12-20T20:55:28.596Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5513,7 +5513,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:22.653Z"
+  "coletadoEm": "2026-12-20T20:55:31.496Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5539,7 +5539,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:25.056Z"
+  "coletadoEm": "2026-12-20T20:55:34.767Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5565,7 +5565,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:27.586Z"
+  "coletadoEm": "2026-12-20T20:55:36.635Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5591,7 +5591,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:30.244Z"
+  "coletadoEm": "2026-12-20T20:55:39.650Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5617,7 +5617,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:32.970Z"
+  "coletadoEm": "2026-12-20T20:55:42.930Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5643,7 +5643,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:35.879Z"
+  "coletadoEm": "2026-12-20T20:55:45.669Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5669,7 +5669,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:38.742Z"
+  "coletadoEm": "2026-12-20T20:55:49.314Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5695,7 +5695,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:41.421Z"
+  "coletadoEm": "2026-12-20T20:55:52.890Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5721,7 +5721,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:44.369Z"
+  "coletadoEm": "2026-12-20T20:55:56.516Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5746,7 +5746,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:47.376Z"
+  "coletadoEm": "2026-12-20T20:55:59.306Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5772,7 +5772,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:50.394Z"
+  "coletadoEm": "2026-12-20T20:56:01.607Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5798,7 +5798,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:53.046Z"
+  "coletadoEm": "2026-12-20T20:56:05.736Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5824,7 +5824,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:16:57.311Z"
+  "coletadoEm": "2026-12-20T20:56:09.741Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5850,7 +5850,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:00.875Z"
+  "coletadoEm": "2026-12-20T20:56:12.831Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5876,7 +5876,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:03.636Z"
+  "coletadoEm": "2026-12-20T20:56:16.139Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5902,7 +5902,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:06.496Z"
+  "coletadoEm": "2026-12-20T20:56:19.170Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5928,7 +5928,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:09.076Z"
+  "coletadoEm": "2026-12-20T20:56:22.197Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5954,7 +5954,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:11.414Z"
+  "coletadoEm": "2026-12-20T20:56:25.367Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5980,7 +5980,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:13.664Z"
+  "coletadoEm": "2026-12-20T20:56:27.734Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6006,7 +6006,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:16.378Z"
+  "coletadoEm": "2026-12-20T20:56:30.488Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6032,7 +6032,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:19.227Z"
+  "coletadoEm": "2026-12-20T20:56:35.287Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6058,7 +6058,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:22.104Z"
+  "coletadoEm": "2026-12-20T20:56:37.968Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6084,7 +6084,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:24.513Z"
+  "coletadoEm": "2026-12-20T20:56:40.926Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6110,7 +6110,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:27.167Z"
+  "coletadoEm": "2026-12-20T20:56:43.860Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6136,13 +6136,13 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:29.782Z"
+  "coletadoEm": "2026-12-20T20:56:46.979Z"
  },
  {
   "fonte": "sitemap-decathlon",
   "loja": "Decathlon",
   "titulo": "Tênis Skechers Bounder Quantarun Infantil",
-  "ean": "0199703554511",
+  "ean": "0199703554535",
   "marca": "SKECHERS",
   "modelo": null,
   "cat": null,
@@ -6155,14 +6155,14 @@
   "preco": 186.9,
   "de": 205.9,
   "url": "https://www.decathlon.com.br/tenis-skechers-bounder-quantarun-infantil-2146068422/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183214526/17964070493207.jpg?v=639320104985000000",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183214564/17964070557720.jpg?v=639320105070770000",
   "vendedor": {
    "oficial": true,
    "nome": null,
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:32.220Z"
+  "coletadoEm": "2026-12-20T20:56:49.685Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6188,7 +6188,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:34.965Z"
+  "coletadoEm": "2026-12-20T20:56:52.332Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6214,7 +6214,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:37.871Z"
+  "coletadoEm": "2026-12-20T20:56:55.431Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6240,7 +6240,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:41.249Z"
+  "coletadoEm": "2026-12-20T20:56:59.600Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6266,7 +6266,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:44.380Z"
+  "coletadoEm": "2026-12-20T20:57:02.912Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6292,7 +6292,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:47.403Z"
+  "coletadoEm": "2026-12-20T20:57:06.070Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6318,7 +6318,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:50.818Z"
+  "coletadoEm": "2026-12-20T20:57:08.634Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6344,7 +6344,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:53.273Z"
+  "coletadoEm": "2026-12-20T20:57:11.773Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6370,7 +6370,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:56.218Z"
+  "coletadoEm": "2026-12-20T20:57:15.032Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6396,7 +6396,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:17:59.345Z"
+  "coletadoEm": "2026-12-20T20:57:18.778Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6422,7 +6422,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:02.304Z"
+  "coletadoEm": "2026-12-20T20:57:22.266Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6448,7 +6448,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:05.454Z"
+  "coletadoEm": "2026-12-20T20:57:25.908Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6474,7 +6474,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:08.658Z"
+  "coletadoEm": "2026-12-20T20:57:29.328Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6500,7 +6500,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:13.992Z"
+  "coletadoEm": "2026-12-20T20:57:37.245Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6526,7 +6526,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:16.985Z"
+  "coletadoEm": "2026-12-20T20:57:40.537Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6552,7 +6552,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:20.563Z"
+  "coletadoEm": "2026-12-20T20:57:44.262Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6578,7 +6578,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:24.363Z"
+  "coletadoEm": "2026-12-20T20:57:47.873Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6604,7 +6604,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:27.144Z"
+  "coletadoEm": "2026-12-20T20:57:51.229Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6630,7 +6630,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:31.412Z"
+  "coletadoEm": "2026-12-20T20:57:54.715Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6656,7 +6656,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:34.201Z"
+  "coletadoEm": "2026-12-20T20:57:58.013Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6682,7 +6682,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:37.626Z"
+  "coletadoEm": "2026-12-20T20:58:01.114Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6708,7 +6708,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:40.804Z"
+  "coletadoEm": "2026-12-20T20:58:05.875Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6734,7 +6734,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:43.734Z"
+  "coletadoEm": "2026-12-20T20:58:10.045Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6760,7 +6760,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:46.525Z"
+  "coletadoEm": "2026-12-20T20:58:13.076Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6786,7 +6786,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:49.576Z"
+  "coletadoEm": "2026-12-20T20:58:16.185Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6812,7 +6812,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:52.555Z"
+  "coletadoEm": "2026-12-20T20:58:19.049Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6838,7 +6838,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:55.529Z"
+  "coletadoEm": "2026-12-20T20:58:22.087Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6864,7 +6864,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:18:58.690Z"
+  "coletadoEm": "2026-12-20T20:58:25.226Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6890,7 +6890,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:01.878Z"
+  "coletadoEm": "2026-12-20T20:58:28.367Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6916,7 +6916,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:05.258Z"
+  "coletadoEm": "2026-12-20T20:58:31.252Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6942,7 +6942,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:08.396Z"
+  "coletadoEm": "2026-12-20T20:58:35.519Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6968,7 +6968,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:11.187Z"
+  "coletadoEm": "2026-12-20T20:58:38.966Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6994,7 +6994,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:14.080Z"
+  "coletadoEm": "2026-12-20T20:58:42.019Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7020,7 +7020,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:17.307Z"
+  "coletadoEm": "2026-12-20T20:58:44.756Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7046,7 +7046,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:20.184Z"
+  "coletadoEm": "2026-12-20T20:58:47.699Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7072,7 +7072,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:23.066Z"
+  "coletadoEm": "2026-12-20T20:58:51.469Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7098,7 +7098,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:29.594Z"
+  "coletadoEm": "2026-12-20T20:58:55.018Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7124,7 +7124,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:32.483Z"
+  "coletadoEm": "2026-12-20T20:58:58.099Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7150,7 +7150,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:35.645Z"
+  "coletadoEm": "2026-12-20T20:59:01.792Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7176,7 +7176,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:39.147Z"
+  "coletadoEm": "2026-12-20T20:59:04.885Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7202,7 +7202,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:42.668Z"
+  "coletadoEm": "2026-12-20T20:59:08.225Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7228,7 +7228,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:44.192Z"
+  "coletadoEm": "2026-12-20T20:59:12.221Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7254,7 +7254,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:47.118Z"
+  "coletadoEm": "2026-12-20T20:59:16.441Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7280,7 +7280,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:50.019Z"
+  "coletadoEm": "2026-12-20T20:59:19.578Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7306,7 +7306,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:52.691Z"
+  "coletadoEm": "2026-12-20T20:59:22.673Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7332,7 +7332,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:55.341Z"
+  "coletadoEm": "2026-12-20T20:59:26.316Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7358,7 +7358,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:19:58.162Z"
+  "coletadoEm": "2026-12-20T20:59:29.840Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7384,6 +7384,6 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-20T11:20:01.889Z"
+  "coletadoEm": "2026-12-20T20:59:33.297Z"
  }
 ]
