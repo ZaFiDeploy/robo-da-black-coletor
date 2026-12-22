@@ -310,5 +310,29 @@
    "disponivel": true,
    "coletadoEm": "2026-12-21T14:24:21.181Z"
   }
+ },
+ {
+  "url": "https://www.rihappy.com.br/quebracabeca-nano-postais-do-mundo-franca-paris-500-pecas-toyster/p",
+  "loja": "Ri Happy",
+  "titulo": "Quebra-Cabeça - Nano - Postais Do Mundo: França - Paris - 500 Peças - Toyster",
+  "preco": 29.99,
+  "de": 49.99,
+  "ean": "7896054034176",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Quebra-cabeça Nano Infantil Toyster Postais do Mundo Paris 500 Peças 8 a 11 Anos",
+   "ean": "7896054034176",
+   "marca": "TOYSTER",
+   "modelo": "sap_4333168",
+   "preco": 34.99,
+   "de": null,
+   "vendedor": "AMERICANAS SA",
+   "url": "https://www.americanas.com.br/quebra-cabeca-nano-500pcs-paris-franca-/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37428598/QUEBRACABECANANO500PCSPARISFRANCA.png?v=639126540105570000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-22T00:15:25.706Z"
+  }
  }
 ]
