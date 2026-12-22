@@ -2,1163 +2,6 @@
  {
   "fonte": "sitemap-kabum",
   "loja": "KaBuM!",
-  "titulo": "Ventoinha C3Tech F7-100, 120mm, Preto - STORM F7-100BK",
-  "ean": null,
-  "marca": "C3Tech",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 24.99,
-  "de": null,
-  "url": "https://www.kabum.com.br/produto/69273/ventoinha-c3tech-f7-100-120mm-preto-storm-f7-100bk",
-  "img": "https://images.kabum.com.br/produtos/fotos/69273/69273_index_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:07.726Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Corsair QL Series, 120mm, RGB, Preto - CO-9050097",
-  "ean": null,
-  "marca": "Corsair",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 109.99,
-  "de": 164.44,
-  "url": "https://www.kabum.com.br/produto/108137/ventoinha-corsair-ql-series-120mm-rgb-preto-co-9050097",
-  "img": "https://images.kabum.com.br/produtos/fotos/108137/cooler-fan-corsair-qlseries-rgb-120mm-co-9050097-ww_1575571903_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:09.385Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Noctua, 120mm, Preto - NF-A12x25PWM CH.BK.S",
-  "ean": null,
-  "marca": "Noctua",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 339.99,
-  "de": 388.88,
-  "url": "https://www.kabum.com.br/produto/313504/ventoinha-noctua-120mm-preto-nf-a12x25pwm-ch-bk-s",
-  "img": "https://images.kabum.com.br/produtos/fotos/313504/cooler-fan-noctua-120mm-preto-nf-a12x25pwm-ch-bk-s_1647008590_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:11.010Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha C3Tech Storm, 80mm, Preto - F7-50BK",
-  "ean": null,
-  "marca": "C3TECH",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 9.99,
-  "de": 19.99,
-  "url": "https://www.kabum.com.br/produto/358558/ventoinha-c3tech-storm-80mm-preto-f7-50bk",
-  "img": "https://images.kabum.com.br/produtos/fotos/358558/cooler-fan-c3tech-storm-led-7-cores-80mm-preto-f7-50bk_1657909261_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:12.660Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha NZXT, 120mm, RGB, Preto - RF-R12SF-B1",
-  "ean": null,
-  "marca": "NZXT",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 89.99,
-  "de": 117.64,
-  "url": "https://www.kabum.com.br/produto/369233/ventoinha-nzxt-120mm-rgb-preto-rf-r12sf-b1",
-  "img": "https://images.kabum.com.br/produtos/fotos/369233/cooler-fan-nzxt-120mm-rgb-preto-rf-r12sf-b1_1667919256_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:14.268Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha NZXT, 120mm, RGB, Branco - RF-R12SF-W1",
-  "ean": null,
-  "marca": "NZXT",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 79.99,
-  "de": 133.22,
-  "url": "https://www.kabum.com.br/produto/369234/ventoinha-nzxt-120mm-rgb-branco-rf-r12sf-w1",
-  "img": "https://images.kabum.com.br/produtos/fotos/369234/cooler-fan-nzxt-120mm-rgb-branco-rf-r12sf-w1_1667922548_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:15.874Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha NZXT, 140mm, RGB, Preto - RF-R14SF-B1",
-  "ean": null,
-  "marca": "NZXT",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 124.99,
-  "de": 195.28,
-  "url": "https://www.kabum.com.br/produto/369235/ventoinha-nzxt-140mm-rgb-preto-rf-r14sf-b1",
-  "img": "https://images.kabum.com.br/produtos/fotos/369235/cooler-fan-nzxt-140mm-rgb-preto-rf-r14sf-b1_1667923040_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:17.481Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Kit Com 3 Ventoinhas NZXT, 120mm, RGB, Branco - RF-R12TF-W1",
-  "ean": null,
-  "marca": "NZXT",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 405.99,
-  "de": 522,
-  "url": "https://www.kabum.com.br/produto/369239/kit-com-3-ventoinhas-nzxt-120mm-rgb-branco-rf-r12tf-w1",
-  "img": "https://images.kabum.com.br/produtos/fotos/369239/kit-3-cooler-fan-nzxt-120mm-rgb-branco-rf-r12tf-w1_1667925640_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:19.983Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Kit Com 2 Ventoinhas NZXT, 140mm, RGB, Com Controlador, Preto - RF-R14DF-B1",
-  "ean": null,
-  "marca": "NZXT",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 299.99,
-  "de": 411,
-  "url": "https://www.kabum.com.br/produto/369240/kit-com-2-ventoinhas-nzxt-140mm-rgb-com-controlador-preto-rf-r14df-b1",
-  "img": "https://images.kabum.com.br/produtos/fotos/369240/kit-2-cooler-fan-nzxt-140mm-rgb-com-controlador-preto-rf-r14df-b1_1667931846_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:21.641Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha ASUS Tuf Gaming TF120, 120mm, Led ARGB, Branco - 90DA0033-B00000",
-  "ean": null,
-  "marca": "ASUS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 89.99,
-  "de": 117.64,
-  "url": "https://www.kabum.com.br/produto/442828/ventoinha-asus-tuf-gaming-tf120-120mm-led-argb-branco-90da0033-b00000",
-  "img": "https://images.kabum.com.br/produtos/fotos/442828/cooler-fan-asus-tuf-gaming-tf120-120mm-argb-branco-90da0033-b00000_1691407560_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:23.284Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Kit com 3 Ventoinhas ASUS Tuf Gaming TF120, 120mm, ARGB, Branco - 90DA0033-B00030",
-  "ean": null,
-  "marca": "ASUS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 319.99,
-  "de": 449.4,
-  "url": "https://www.kabum.com.br/produto/442829/kit-com-3-ventoinhas-asus-tuf-gaming-tf120-120mm-argb-branco-90da0033-b00030",
-  "img": "https://images.kabum.com.br/produtos/fotos/442829/kit-cooler-fan-3x-asus-tuf-gaming-tf120-120mm-argb-branco-90da0033-b00030_1691407971_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:24.908Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Corsair iCUE Link QX120, 120mm, RGB, Preto - CO-9051001-WW",
-  "ean": null,
-  "marca": "Corsair",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 199.99,
-  "de": 277.64,
-  "url": "https://www.kabum.com.br/produto/496594/ventoinha-corsair-icue-link-qx120-120mm-rgb-preto-co-9051001-ww",
-  "img": "https://images.kabum.com.br/produtos/fotos/496594/cooler-fan-corsair-qx-rgb-series-icue-link-qx120-rgb-kit-de-expansao-ventoinha-rgb-de-domo-magnetico-de-120mm-co-9051001-ww_1706296439_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:26.534Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Kit com  3 Ventoinhas Corsair iCUE LINK QX120, 120mm, RGB, Preto - CO-9051002-WW",
-  "ean": null,
-  "marca": "Corsair",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 529.99,
-  "de": 858.81,
-  "url": "https://www.kabum.com.br/produto/496597/kit-com-3-ventoinhas-corsair-icue-link-qx120-120mm-rgb-preto-co-9051002-ww",
-  "img": "https://images.kabum.com.br/produtos/fotos/496597/cooler-fan-corsair-qx-rgb-series-series-icue-link-qx120-rgb-kit-basico-ventoinha-rgb-de-domo-magnetico-de-120mm-co-9051002-ww_1706294976_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:28.146Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Corsair iCUE LINK QX140, 140mm, RGB, Preto - CO-9051003-WW",
-  "ean": null,
-  "marca": "Corsair",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 133.99,
-  "de": 222.21,
-  "url": "https://www.kabum.com.br/produto/496599/ventoinha-corsair-icue-link-qx140-140mm-rgb-preto-co-9051003-ww",
-  "img": "https://images.kabum.com.br/produtos/fotos/496599/cooler-fan-corsair-qx-rgb-series-icue-link-qx140-rgb-kit-de-expansao-ventoinha-rgb-de-domo-magnetico-de-140mm-co-9051003-ww_1706558326_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:29.766Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Kit Com 2 Ventoinhas Corsair iCUE LINK QX140, 140mm, RGB, Preto - CO-9051004-WW",
-  "ean": null,
-  "marca": "Corsair",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 488.99,
-  "de": 728.78,
-  "url": "https://www.kabum.com.br/produto/496600/kit-com-2-ventoinhas-corsair-icue-link-qx140-140mm-rgb-preto-co-9051004-ww",
-  "img": "https://images.kabum.com.br/produtos/fotos/496600/cooler-fan-corsair-qx-rgb-series-icue-link-qx140-rgb-kit-basico-ventoinha-rgb-de-domo-magnetico-de-140mm-co-9051004-ww_1706300250_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:31.421Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Corsair iCUE LINK QX120, 120mm, RGB, Branco -  CO-9051005-WW",
-  "ean": null,
-  "marca": "Corsair",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 179.99,
-  "de": 333.32,
-  "url": "https://www.kabum.com.br/produto/496602/ventoinha-corsair-icue-link-qx120-120mm-rgb-branco-co-9051005-ww",
-  "img": "https://images.kabum.com.br/produtos/fotos/496602/cooler-fan-corsair-qx-rgb-series-icue-link-qx120-rgb-white-fans-de-120-mm-kit-de-expansao-co-9051005-ww_1706298847_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:33.038Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha NZXT F120RGB Duo, 120mm, Led RGB, Branco - RF-D12SF-W1",
-  "ean": null,
-  "marca": "NZXT",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 134.99,
-  "de": 176.46,
-  "url": "https://www.kabum.com.br/produto/521708/ventoinha-nzxt-f120rgb-duo-120mm-led-rgb-branco-rf-d12sf-w1",
-  "img": "https://images.kabum.com.br/produtos/fotos/521708/cooler-fan-nzxt-f120rgb-duo-120mm-rgb-c-controlador-rgb-branco-rf-d12sf-w1_1726257943_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:34.682Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Kit com 3 Ventoinhas NZXT F120RGB Duo, 120mm, RGB, Branco - RF-D12TF-W1",
-  "ean": null,
-  "marca": "NZXT",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 599.99,
-  "de": 748.12,
-  "url": "https://www.kabum.com.br/produto/521712/kit-com-3-ventoinhas-nzxt-f120rgb-duo-120mm-rgb-branco-rf-d12tf-w1",
-  "img": "https://images.kabum.com.br/produtos/fotos/521712/kit-3-cooler-fan-nzxt-f120rgb-duo-120mm-rgb-branco-c-controlador-rgb-rf-d12tf-w1_1726243278_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:36.299Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha NZXT F140RGB Duo 140mm, Led RGB, Branco - RF-D14SF-W1",
-  "ean": null,
-  "marca": "NZXT",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 109.99,
-  "de": 171.65,
-  "url": "https://www.kabum.com.br/produto/521714/ventoinha-nzxt-f140rgb-duo-140mm-led-rgb-branco-rf-d14sf-w1",
-  "img": "https://images.kabum.com.br/produtos/fotos/521714/cooler-fan-nzxt-f140rgb-duo-140mm-rgb-branco-rf-d14sf-w1_1718214322_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:37.905Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Kit com 3 Ventoinhas Husky Arctic Breeze, 120mm, Iluminação ARGB, Preto - HKCF300PT",
-  "ean": null,
-  "marca": "Husky",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 99.99,
-  "de": 115.78,
-  "url": "https://www.kabum.com.br/produto/609931/kit-com-3-ventoinhas-husky-arctic-breeze-120mm-iluminacao-argb-preto-hkcf300pt",
-  "img": "https://images.kabum.com.br/produtos/fotos/609931/kit-com-3-ventoinhas-husky-arctic-breeze-120mm-iluminacao-argb-preto-hkcf300pt_1783023276_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:39.513Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Husky Arctic Breeze, 120mm, Iluminação ARGB, Preto - HCF300PT",
-  "ean": null,
-  "marca": "Husky",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 19.99,
-  "de": 42,
-  "url": "https://www.kabum.com.br/produto/609933/ventoinha-husky-arctic-breeze-120mm-iluminacao-argb-preto-hcf300pt",
-  "img": "https://images.kabum.com.br/produtos/fotos/609933/ventoinha-husky-arctic-breeze-120mm-iluminacao-argb-preto-hcf300pt_1783023715_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:41.188Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Single-Frame NZXT, 420mm, F420RGB Core Fan, Preto, RF-U42HF-B1",
-  "ean": null,
-  "marca": "NZXT",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 449.99,
-  "de": 617.67,
-  "url": "https://www.kabum.com.br/produto/728425/ventoinha-single-frame-nzxt-420mm-f420rgb-core-fan-preto-rf-u42hf-b1",
-  "img": "https://images.kabum.com.br/produtos/fotos/728425/single-frame-fan-nzxt-420mm-f420rgb-core-fan-preto-rf-u42hf-b1_1767192424_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:42.933Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Single-frame NZXT, 420mm, F420RGB Core Fan, Branco, RF-U42HF-W1",
-  "ean": null,
-  "marca": "NZXT",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 449.99,
-  "de": 575.9,
-  "url": "https://www.kabum.com.br/produto/728426/ventoinha-single-frame-nzxt-420mm-f420rgb-core-fan-branco-rf-u42hf-w1",
-  "img": "https://images.kabum.com.br/produtos/fotos/728426/single-frame-fan-nzxt-420mm-f420rgb-core-fan-branco-rf-u42hf-w1_1767192803_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:44.549Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Kit com 3 Ventoinhas ASUS TUF Gaming TR120, 120mm, ARGB, Preto - 90DA0090-B00020",
-  "ean": null,
-  "marca": "ASUS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 279.99,
-  "de": 388.78,
-  "url": "https://www.kabum.com.br/produto/847752/kit-com-3-ventoinhas-asus-tuf-gaming-tr120-120mm-argb-preto-90da0090-b00020",
-  "img": "https://images.kabum.com.br/produtos/fotos/847752/kit-com-3-ventoinhas-asus-tuf-gaming-tr120-com-controladora-120mm-led-argb-preto-90da0090-b00020_1761677414_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:46.238Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Asus TUF Gaming TR120 Reverse, 120mm, ARGB, Preto - 90DA00D0-B00000",
-  "ean": null,
-  "marca": "ASUS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 89.99,
-  "de": 209.99,
-  "url": "https://www.kabum.com.br/produto/847753/ventoinha-asus-tuf-gaming-tr120-reverse-120mm-argb-preto-90da00d0-b00000",
-  "img": "https://images.kabum.com.br/produtos/fotos/847753/ventoinha-asus-tuf-gaming-tr120-reverse-blade-120mm-led-argb-preto-90da0090-b00010_1752859668_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:47.863Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Kit com 3 Ventoinha Asus TUF Gaming TR120 Reverse , 120mm, ARGB, Preto - 90DA00D0-B00020",
-  "ean": null,
-  "marca": "ASUS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 269.99,
-  "de": 348.22,
-  "url": "https://www.kabum.com.br/produto/847754/kit-com-3-ventoinha-asus-tuf-gaming-tr120-reverse-120mm-argb-preto-90da00d0-b00020",
-  "img": "https://images.kabum.com.br/produtos/fotos/847754/kit-com-3-ventoinha-asus-tuf-gaming-tr120-reverse-blade-com-controladora-120mm-led-argb-preto-90da0090-b00030_1752861647_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:49.524Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha NZXT F280 RGB Core, 280mm, RGB, Preto - RF-U28HF-B1",
-  "ean": null,
-  "marca": "NZXT",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN"
-  ],
-  "preco": 189.99,
-  "de": 288.88,
-  "url": "https://www.kabum.com.br/produto/918340/ventoinha-nzxt-f280-rgb-core-280mm-rgb-preto-rf-u28hf-b1",
-  "img": "https://images.kabum.com.br/produtos/fotos/918340/ventoinha-nzxt-f280-rgb-core-280mm-rgb-preto-rf-u28hf-b1_1769535163_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:51.191Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Rise Mode Galaxy Motherboard, 120mm, RGB, Preto - RM-MB-01-12V",
-  "ean": null,
-  "marca": "Rise Mode",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN/120 mm",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN",
-   "120 mm"
-  ],
-  "preco": 20.99,
-  "de": 35.28,
-  "url": "https://www.kabum.com.br/produto/103911/ventoinha-rise-mode-galaxy-motherboard-120mm-rgb-preto-rm-mb-01-12v",
-  "img": "https://images.kabum.com.br/produtos/fotos/103911/cooler-fan-rise-mode-galaxy-motherboard-120mm-rgb-preto-rm-mb-01-12v_1663767634_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:52.884Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Rise Mode Motherboard Frost 5v, 120mm, Led ARGB, Branco - RM-MB-02-5V",
-  "ean": null,
-  "marca": "Rise Mode",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN/120 mm",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN",
-   "120 mm"
-  ],
-  "preco": 19.99,
-  "de": 52.93,
-  "url": "https://www.kabum.com.br/produto/114644/ventoinha-rise-mode-motherboard-frost-5v-120mm-led-argb-branco-rm-mb-02-5v",
-  "img": "https://images.kabum.com.br/produtos/fotos/114644/cooler-fan-rise-mode-120mm-argb-branco-rm-mb-02-5v_1663771546_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:54.487Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Rise Mode Motherboard Frost 12v, 120mm, RGB, Branco - RM-MB-02-12V",
-  "ean": null,
-  "marca": "Rise Mode",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN/120 mm",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN",
-   "120 mm"
-  ],
-  "preco": 21.99,
-  "de": 47.05,
-  "url": "https://www.kabum.com.br/produto/114645/ventoinha-rise-mode-motherboard-frost-12v-120mm-rgb-branco-rm-mb-02-12v",
-  "img": "https://images.kabum.com.br/produtos/fotos/114645/cooler-fan-rise-mode-120mm-rgb-branco-rm-mb-02-12v_1663772351_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:56.104Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Cooler FAN Thermaltake TT UX200 Aircooler, 120mm, ARGB - CL-P065-AL12SW-A",
-  "ean": null,
-  "marca": "Thermaltake",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN/120 mm",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN",
-   "120 mm"
-  ],
-  "preco": 192.99,
-  "de": 301.06,
-  "url": "https://www.kabum.com.br/produto/128332/cooler-fan-thermaltake-tt-ux200-aircooler-120mm-argb-cl-p065-al12sw-a",
-  "img": "https://images.kabum.com.br/produtos/fotos/128332/cooler-fan-thermaltake-tt-ux200-aircooler-120mm-argb-cl-p065-al12sw-a_1600775187_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:58.121Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Rise Mode Cool Motherboard, 120mm, ARGB, Preto - RM-ARGB-05-5V",
-  "ean": null,
-  "marca": "Rise Mode",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN/120 mm",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN",
-   "120 mm"
-  ],
-  "preco": 16.99,
-  "de": 27.05,
-  "url": "https://www.kabum.com.br/produto/153654/ventoinha-rise-mode-cool-motherboard-120mm-argb-preto-rm-argb-05-5v",
-  "img": "https://images.kabum.com.br/produtos/fotos/153654/cooler-fan-rise-mode-cool-motherboard-120mm-argb-preto-rm-argb-05-5v_1699706381_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:56:59.897Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Rise Mode Smart, RGB, 120mm, Preto - RM-FC-05-12V",
-  "ean": null,
-  "marca": "Rise Mode",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN/120 mm",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN",
-   "120 mm"
-  ],
-  "preco": 15.99,
-  "de": 22.21,
-  "url": "https://www.kabum.com.br/produto/250682/ventoinha-rise-mode-smart-rgb-120mm-preto-rm-fc-05-12v",
-  "img": "https://images.kabum.com.br/produtos/fotos/250682/cooler-fan-rise-mode-smart-rgb-120mm-preto-rm-fc-05-12v_1652899997_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": false,
-  "coletadoEm": "2026-12-22T12:57:01.634Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Kit Com 3 Ventoinhas Rise Mode Magneto, 120mm, ARGB, Branco - RM-MA-02-ARGB",
-  "ean": null,
-  "marca": "Rise Mode",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN/120 mm",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN",
-   "120 mm"
-  ],
-  "preco": 229.99,
-  "de": 341.06,
-  "url": "https://www.kabum.com.br/produto/457786/kit-com-3-ventoinhas-rise-mode-magneto-120mm-argb-branco-rm-ma-02-argb",
-  "img": "https://images.kabum.com.br/produtos/fotos/457786/kit-cooler-fan-gamer-rise-mode-magneto-120mm-argb-branco-rm-ma-02-argb_1705338469_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:03.325Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Kit Ventoinhas Liketec Colorful, 120mm, 3x Fans, RGB, Com Controladora e Controle, 6 Pinos - LF-KITRGB-COLORFUL-2025",
-  "ean": null,
-  "marca": "Liketec",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN/120 mm",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN",
-   "120 mm"
-  ],
-  "preco": 79.99,
-  "de": 105.87,
-  "url": "https://www.kabum.com.br/produto/495993/kit-ventoinha-liketec-colorful-120mm-3x-fans-rgb-com-controladora-e-controle-6-pinos-lf-kitrgb-colorful-2025",
-  "img": "https://images.kabum.com.br/produtos/fotos/495993/kit-cooler-liketec-colorful-120mm-3x-fans-rgb-com-controladora-e-controle-6-pinos-lf-kitrgb-colorful-2025_1794859474_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:04.977Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Kit Cooler Liketec Lighter, 120mm, 3x Fans, RGB, Com Controladora e Controle, 6 Pinos - LF-KITRGB-LIGHTER-2007",
-  "ean": null,
-  "marca": "Liketec",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN/120 mm",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN",
-   "120 mm"
-  ],
-  "preco": 89.99,
-  "de": 149.9,
-  "url": "https://www.kabum.com.br/produto/495994/kit-cooler-liketec-lighter-120mm-3x-fans-rgb-com-controladora-e-controle-6-pinos-lf-kitrgb-lighter-2007",
-  "img": "https://images.kabum.com.br/produtos/fotos/495994/kit-cooler-fan-3-unidades-liketec-120mm-rgb-controle-remoto-e-controladora-conexao-6-pinos-lf-kitargb-lighter-2007_1794858719_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:06.613Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Kit Com 3 Ventoinhas Corsair iCUE LINK QX120, 120mm, RGB, Branco - CO-9051006-WW",
-  "ean": null,
-  "marca": "Corsair",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN/120 mm",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN",
-   "120 mm"
-  ],
-  "preco": 549.99,
-  "de": 799.89,
-  "url": "https://www.kabum.com.br/produto/496620/kit-com-3-ventoinhas-corsair-icue-link-qx120-120mm-rgb-branco-co-9051006-ww",
-  "img": "https://images.kabum.com.br/produtos/fotos/496620/cooler-fan-corsair-qx-rgb-series-icue-link-qx120-rgb-branco-kit-basico-ventoinha-rgb-de-domo-magnetico-de-120mm-co-9051006-ww_1706297983_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:08.365Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha NZXT F120RGB, 120mm, Led RGB, Branco - RF-R12SF-W1",
-  "ean": null,
-  "marca": "NZXT",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN/120 mm",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN",
-   "120 mm"
-  ],
-  "preco": 119.99,
-  "de": 171.65,
-  "url": "https://www.kabum.com.br/produto/521827/ventoinha-nzxt-f120rgb-120mm-led-rgb-branco-rf-r12sf-w1",
-  "img": "https://images.kabum.com.br/produtos/fotos/521827/cooler-fan-nzxt-f120rgb-120mm-rgb-fans-single-branco-rf-r12sf-w1_1726680464_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:09.959Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Ventoinha Lian Li UNI FAN AL V2, 120mm, RGB, Preto - UF-AL120V2-1B",
-  "ean": null,
-  "marca": "Lian Li",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN/120 mm",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN",
-   "120 mm"
-  ],
-  "preco": 205.99,
-  "de": 258.71,
-  "url": "https://www.kabum.com.br/produto/526035/ventoinha-lian-li-uni-fan-al-v2-120mm-rgb-preto-uf-al120v2-1b",
-  "img": "https://images.kabum.com.br/produtos/fotos/526035/cooler-fan-lian-li-120mm-rgb-preto-uf-al120v2-1b_1725386778_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:11.616Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Kit com 3 Ventoinhas Lian Li UNI FAN AL V2, 120mm, RGB, Branco - UF-AL120V2-3W",
-  "ean": null,
-  "marca": "Lian Li",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Hardware/Coolers/FAN/120 mm",
-  "caminhoLoja": [
-   "Hardware",
-   "Coolers",
-   "FAN",
-   "120 mm"
-  ],
-  "preco": 639.99,
-  "de": 862.11,
-  "url": "https://www.kabum.com.br/produto/526036/kit-com-3-ventoinhas-lian-li-uni-fan-al-v2-120mm-rgb-branco-uf-al120v2-3w",
-  "img": "https://images.kabum.com.br/produtos/fotos/526036/kit-com-3-ventoinhas-lian-li-uni-fan-al-v2-120mm-rgb-branco-uf-al120v2-3w_1741721143_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:13.340Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Headset Gamer Fortrek PRO H2 com LED Azul, P2, Preto - H2",
-  "ean": null,
-  "marca": "Fortrek",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Periféricos/Headset Gamer/Com Fio",
-  "caminhoLoja": [
-   "Periféricos",
-   "Headset Gamer",
-   "Com Fio"
-  ],
-  "preco": 79.99,
-  "de": 129.4,
-  "url": "https://www.kabum.com.br/produto/97355/headset-gamer-fortrek-pro-h2-com-led-azul-p2-preto-h2",
-  "img": "https://images.kabum.com.br/produtos/fotos/97355/97355_1531249533_index_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:14.933Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Headset Gamer Havit, Drivers 53mm,  Microfone Plugável, 3.5mm, PC, PS4, XBOX ONE, Preto - HV-H2002D",
-  "ean": null,
-  "marca": "Havit",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Periféricos/Headset Gamer/Com Fio",
-  "caminhoLoja": [
-   "Periféricos",
-   "Headset Gamer",
-   "Com Fio"
-  ],
-  "preco": 189.99,
-  "de": 263.52,
-  "url": "https://www.kabum.com.br/produto/102770/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d",
-  "img": "https://images.kabum.com.br/produtos/fotos/102770/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d_1772477463_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:16.562Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Headset Gamer Logitech G PRO X 7.1 Dolby Surround - 981-000817",
-  "ean": null,
-  "marca": "Logitech G",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Periféricos/Headset Gamer/Com Fio",
-  "caminhoLoja": [
-   "Periféricos",
-   "Headset Gamer",
-   "Com Fio"
-  ],
-  "preco": 759.99,
-  "de": 1263.14,
-  "url": "https://www.kabum.com.br/produto/102827/headset-gamer-logitech-g-pro-x-7-1-dolby-surround-981-000817",
-  "img": "https://images.kabum.com.br/produtos/fotos/102827/headset-gamer-logitech-g-pro-x-7-1-dolby-surround-981-000817_1744814719_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:18.228Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
-  "titulo": "Headset Gamer Havit H2232D RGB, Drivers 50mm, Som Surround, Design Confortável, Preto - H2232D",
-  "ean": null,
-  "marca": "Havit",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Periféricos/Headset Gamer/Com Fio",
-  "caminhoLoja": [
-   "Periféricos",
-   "Headset Gamer",
-   "Com Fio"
-  ],
-  "preco": 89.99,
-  "de": 158.81,
-  "url": "https://www.kabum.com.br/produto/104952/headset-gamer-havit-h2232d-rgb-drivers-50mm-som-surround-design-confortavel-preto-h2232d",
-  "img": "https://images.kabum.com.br/produtos/fotos/104952/headset-gamer-havit-h2232d-rgb-drivers-50mm-h2232d-_headset-gamer-havit-h2232d-rgb-drivers-50mm-h2232d-_1570468766_g.jpg",
-  "vendedor": {
-   "oficial": true,
-   "nome": "KaBuM!",
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:19.901Z"
- },
- {
-  "fonte": "sitemap-kabum",
-  "loja": "KaBuM!",
   "titulo": "Headset Gamer HP H320, LED, Drivers 50mm - 8AA13AAUUF",
   "ean": null,
   "marca": "Hp",
@@ -1185,6 +28,1163 @@
  {
   "fonte": "sitemap-kabum",
   "loja": "KaBuM!",
+  "titulo": "Ventoinha C3Tech F7-100, 120mm, Preto - STORM F7-100BK",
+  "ean": null,
+  "marca": "C3Tech",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 24.99,
+  "de": null,
+  "url": "https://www.kabum.com.br/produto/69273/ventoinha-c3tech-f7-100-120mm-preto-storm-f7-100bk",
+  "img": "https://images.kabum.com.br/produtos/fotos/69273/69273_index_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:15.205Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Corsair QL Series, 120mm, RGB, Preto - CO-9050097",
+  "ean": null,
+  "marca": "Corsair",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 109.99,
+  "de": 164.44,
+  "url": "https://www.kabum.com.br/produto/108137/ventoinha-corsair-ql-series-120mm-rgb-preto-co-9050097",
+  "img": "https://images.kabum.com.br/produtos/fotos/108137/cooler-fan-corsair-qlseries-rgb-120mm-co-9050097-ww_1575571903_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:16.820Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Noctua, 120mm, Preto - NF-A12x25PWM CH.BK.S",
+  "ean": null,
+  "marca": "Noctua",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 339.99,
+  "de": 388.88,
+  "url": "https://www.kabum.com.br/produto/313504/ventoinha-noctua-120mm-preto-nf-a12x25pwm-ch-bk-s",
+  "img": "https://images.kabum.com.br/produtos/fotos/313504/cooler-fan-noctua-120mm-preto-nf-a12x25pwm-ch-bk-s_1647008590_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:18.471Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha C3Tech Storm, 80mm, Preto - F7-50BK",
+  "ean": null,
+  "marca": "C3TECH",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 9.99,
+  "de": 19.99,
+  "url": "https://www.kabum.com.br/produto/358558/ventoinha-c3tech-storm-80mm-preto-f7-50bk",
+  "img": "https://images.kabum.com.br/produtos/fotos/358558/cooler-fan-c3tech-storm-led-7-cores-80mm-preto-f7-50bk_1657909261_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:20.105Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha NZXT, 120mm, RGB, Preto - RF-R12SF-B1",
+  "ean": null,
+  "marca": "NZXT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 89.99,
+  "de": 117.64,
+  "url": "https://www.kabum.com.br/produto/369233/ventoinha-nzxt-120mm-rgb-preto-rf-r12sf-b1",
+  "img": "https://images.kabum.com.br/produtos/fotos/369233/cooler-fan-nzxt-120mm-rgb-preto-rf-r12sf-b1_1667919256_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:21.749Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha NZXT, 120mm, RGB, Branco - RF-R12SF-W1",
+  "ean": null,
+  "marca": "NZXT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 79.99,
+  "de": 133.22,
+  "url": "https://www.kabum.com.br/produto/369234/ventoinha-nzxt-120mm-rgb-branco-rf-r12sf-w1",
+  "img": "https://images.kabum.com.br/produtos/fotos/369234/cooler-fan-nzxt-120mm-rgb-branco-rf-r12sf-w1_1667922548_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:23.359Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha NZXT, 140mm, RGB, Preto - RF-R14SF-B1",
+  "ean": null,
+  "marca": "NZXT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 124.99,
+  "de": 195.28,
+  "url": "https://www.kabum.com.br/produto/369235/ventoinha-nzxt-140mm-rgb-preto-rf-r14sf-b1",
+  "img": "https://images.kabum.com.br/produtos/fotos/369235/cooler-fan-nzxt-140mm-rgb-preto-rf-r14sf-b1_1667923040_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:24.963Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Kit Com 3 Ventoinhas NZXT, 120mm, RGB, Branco - RF-R12TF-W1",
+  "ean": null,
+  "marca": "NZXT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 405.99,
+  "de": 522,
+  "url": "https://www.kabum.com.br/produto/369239/kit-com-3-ventoinhas-nzxt-120mm-rgb-branco-rf-r12tf-w1",
+  "img": "https://images.kabum.com.br/produtos/fotos/369239/kit-3-cooler-fan-nzxt-120mm-rgb-branco-rf-r12tf-w1_1667925640_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:26.609Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Kit Com 2 Ventoinhas NZXT, 140mm, RGB, Com Controlador, Preto - RF-R14DF-B1",
+  "ean": null,
+  "marca": "NZXT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 299.99,
+  "de": 411,
+  "url": "https://www.kabum.com.br/produto/369240/kit-com-2-ventoinhas-nzxt-140mm-rgb-com-controlador-preto-rf-r14df-b1",
+  "img": "https://images.kabum.com.br/produtos/fotos/369240/kit-2-cooler-fan-nzxt-140mm-rgb-com-controlador-preto-rf-r14df-b1_1667931846_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:28.217Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha ASUS Tuf Gaming TF120, 120mm, Led ARGB, Branco - 90DA0033-B00000",
+  "ean": null,
+  "marca": "ASUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 89.99,
+  "de": 117.64,
+  "url": "https://www.kabum.com.br/produto/442828/ventoinha-asus-tuf-gaming-tf120-120mm-led-argb-branco-90da0033-b00000",
+  "img": "https://images.kabum.com.br/produtos/fotos/442828/cooler-fan-asus-tuf-gaming-tf120-120mm-argb-branco-90da0033-b00000_1691407560_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:29.831Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Kit com 3 Ventoinhas ASUS Tuf Gaming TF120, 120mm, ARGB, Branco - 90DA0033-B00030",
+  "ean": null,
+  "marca": "ASUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 319.99,
+  "de": 449.4,
+  "url": "https://www.kabum.com.br/produto/442829/kit-com-3-ventoinhas-asus-tuf-gaming-tf120-120mm-argb-branco-90da0033-b00030",
+  "img": "https://images.kabum.com.br/produtos/fotos/442829/kit-cooler-fan-3x-asus-tuf-gaming-tf120-120mm-argb-branco-90da0033-b00030_1691407971_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:31.568Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Corsair iCUE Link QX120, 120mm, RGB, Preto - CO-9051001-WW",
+  "ean": null,
+  "marca": "Corsair",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 199.99,
+  "de": 277.64,
+  "url": "https://www.kabum.com.br/produto/496594/ventoinha-corsair-icue-link-qx120-120mm-rgb-preto-co-9051001-ww",
+  "img": "https://images.kabum.com.br/produtos/fotos/496594/cooler-fan-corsair-qx-rgb-series-icue-link-qx120-rgb-kit-de-expansao-ventoinha-rgb-de-domo-magnetico-de-120mm-co-9051001-ww_1706296439_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:33.285Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Kit com  3 Ventoinhas Corsair iCUE LINK QX120, 120mm, RGB, Preto - CO-9051002-WW",
+  "ean": null,
+  "marca": "Corsair",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 529.99,
+  "de": 858.81,
+  "url": "https://www.kabum.com.br/produto/496597/kit-com-3-ventoinhas-corsair-icue-link-qx120-120mm-rgb-preto-co-9051002-ww",
+  "img": "https://images.kabum.com.br/produtos/fotos/496597/cooler-fan-corsair-qx-rgb-series-series-icue-link-qx120-rgb-kit-basico-ventoinha-rgb-de-domo-magnetico-de-120mm-co-9051002-ww_1706294976_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:35.004Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Corsair iCUE LINK QX140, 140mm, RGB, Preto - CO-9051003-WW",
+  "ean": null,
+  "marca": "Corsair",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 133.99,
+  "de": 222.21,
+  "url": "https://www.kabum.com.br/produto/496599/ventoinha-corsair-icue-link-qx140-140mm-rgb-preto-co-9051003-ww",
+  "img": "https://images.kabum.com.br/produtos/fotos/496599/cooler-fan-corsair-qx-rgb-series-icue-link-qx140-rgb-kit-de-expansao-ventoinha-rgb-de-domo-magnetico-de-140mm-co-9051003-ww_1706558326_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:36.686Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Kit Com 2 Ventoinhas Corsair iCUE LINK QX140, 140mm, RGB, Preto - CO-9051004-WW",
+  "ean": null,
+  "marca": "Corsair",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 488.99,
+  "de": 728.78,
+  "url": "https://www.kabum.com.br/produto/496600/kit-com-2-ventoinhas-corsair-icue-link-qx140-140mm-rgb-preto-co-9051004-ww",
+  "img": "https://images.kabum.com.br/produtos/fotos/496600/cooler-fan-corsair-qx-rgb-series-icue-link-qx140-rgb-kit-basico-ventoinha-rgb-de-domo-magnetico-de-140mm-co-9051004-ww_1706300250_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:38.339Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Corsair iCUE LINK QX120, 120mm, RGB, Branco -  CO-9051005-WW",
+  "ean": null,
+  "marca": "Corsair",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 179.99,
+  "de": 333.32,
+  "url": "https://www.kabum.com.br/produto/496602/ventoinha-corsair-icue-link-qx120-120mm-rgb-branco-co-9051005-ww",
+  "img": "https://images.kabum.com.br/produtos/fotos/496602/cooler-fan-corsair-qx-rgb-series-icue-link-qx120-rgb-white-fans-de-120-mm-kit-de-expansao-co-9051005-ww_1706298847_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:39.989Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha NZXT F120RGB Duo, 120mm, Led RGB, Branco - RF-D12SF-W1",
+  "ean": null,
+  "marca": "NZXT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 134.99,
+  "de": 176.46,
+  "url": "https://www.kabum.com.br/produto/521708/ventoinha-nzxt-f120rgb-duo-120mm-led-rgb-branco-rf-d12sf-w1",
+  "img": "https://images.kabum.com.br/produtos/fotos/521708/cooler-fan-nzxt-f120rgb-duo-120mm-rgb-c-controlador-rgb-branco-rf-d12sf-w1_1726257943_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:41.646Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Kit com 3 Ventoinhas NZXT F120RGB Duo, 120mm, RGB, Branco - RF-D12TF-W1",
+  "ean": null,
+  "marca": "NZXT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 599.99,
+  "de": 748.12,
+  "url": "https://www.kabum.com.br/produto/521712/kit-com-3-ventoinhas-nzxt-f120rgb-duo-120mm-rgb-branco-rf-d12tf-w1",
+  "img": "https://images.kabum.com.br/produtos/fotos/521712/kit-3-cooler-fan-nzxt-f120rgb-duo-120mm-rgb-branco-c-controlador-rgb-rf-d12tf-w1_1726243278_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:43.266Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha NZXT F140RGB Duo 140mm, Led RGB, Branco - RF-D14SF-W1",
+  "ean": null,
+  "marca": "NZXT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 109.99,
+  "de": 171.65,
+  "url": "https://www.kabum.com.br/produto/521714/ventoinha-nzxt-f140rgb-duo-140mm-led-rgb-branco-rf-d14sf-w1",
+  "img": "https://images.kabum.com.br/produtos/fotos/521714/cooler-fan-nzxt-f140rgb-duo-140mm-rgb-branco-rf-d14sf-w1_1718214322_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:44.900Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Kit com 3 Ventoinhas Husky Arctic Breeze, 120mm, Iluminação ARGB, Preto - HKCF300PT",
+  "ean": null,
+  "marca": "Husky",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 99.99,
+  "de": 115.78,
+  "url": "https://www.kabum.com.br/produto/609931/kit-com-3-ventoinhas-husky-arctic-breeze-120mm-iluminacao-argb-preto-hkcf300pt",
+  "img": "https://images.kabum.com.br/produtos/fotos/609931/kit-com-3-ventoinhas-husky-arctic-breeze-120mm-iluminacao-argb-preto-hkcf300pt_1783023276_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:46.615Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Husky Arctic Breeze, 120mm, Iluminação ARGB, Preto - HCF300PT",
+  "ean": null,
+  "marca": "Husky",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 19.99,
+  "de": 42,
+  "url": "https://www.kabum.com.br/produto/609933/ventoinha-husky-arctic-breeze-120mm-iluminacao-argb-preto-hcf300pt",
+  "img": "https://images.kabum.com.br/produtos/fotos/609933/ventoinha-husky-arctic-breeze-120mm-iluminacao-argb-preto-hcf300pt_1783023715_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:48.281Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Single-Frame NZXT, 420mm, F420RGB Core Fan, Preto, RF-U42HF-B1",
+  "ean": null,
+  "marca": "NZXT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 449.99,
+  "de": 617.67,
+  "url": "https://www.kabum.com.br/produto/728425/ventoinha-single-frame-nzxt-420mm-f420rgb-core-fan-preto-rf-u42hf-b1",
+  "img": "https://images.kabum.com.br/produtos/fotos/728425/single-frame-fan-nzxt-420mm-f420rgb-core-fan-preto-rf-u42hf-b1_1767192424_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:49.922Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Single-frame NZXT, 420mm, F420RGB Core Fan, Branco, RF-U42HF-W1",
+  "ean": null,
+  "marca": "NZXT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 449.99,
+  "de": 575.9,
+  "url": "https://www.kabum.com.br/produto/728426/ventoinha-single-frame-nzxt-420mm-f420rgb-core-fan-branco-rf-u42hf-w1",
+  "img": "https://images.kabum.com.br/produtos/fotos/728426/single-frame-fan-nzxt-420mm-f420rgb-core-fan-branco-rf-u42hf-w1_1767192803_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:51.569Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Kit com 3 Ventoinhas ASUS TUF Gaming TR120, 120mm, ARGB, Preto - 90DA0090-B00020",
+  "ean": null,
+  "marca": "ASUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 279.99,
+  "de": 388.78,
+  "url": "https://www.kabum.com.br/produto/847752/kit-com-3-ventoinhas-asus-tuf-gaming-tr120-120mm-argb-preto-90da0090-b00020",
+  "img": "https://images.kabum.com.br/produtos/fotos/847752/kit-com-3-ventoinhas-asus-tuf-gaming-tr120-com-controladora-120mm-led-argb-preto-90da0090-b00020_1761677414_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:53.254Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Asus TUF Gaming TR120 Reverse, 120mm, ARGB, Preto - 90DA00D0-B00000",
+  "ean": null,
+  "marca": "ASUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 89.99,
+  "de": 209.99,
+  "url": "https://www.kabum.com.br/produto/847753/ventoinha-asus-tuf-gaming-tr120-reverse-120mm-argb-preto-90da00d0-b00000",
+  "img": "https://images.kabum.com.br/produtos/fotos/847753/ventoinha-asus-tuf-gaming-tr120-reverse-blade-120mm-led-argb-preto-90da0090-b00010_1752859668_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:54.905Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Kit com 3 Ventoinha Asus TUF Gaming TR120 Reverse , 120mm, ARGB, Preto - 90DA00D0-B00020",
+  "ean": null,
+  "marca": "ASUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 269.99,
+  "de": 348.22,
+  "url": "https://www.kabum.com.br/produto/847754/kit-com-3-ventoinha-asus-tuf-gaming-tr120-reverse-120mm-argb-preto-90da00d0-b00020",
+  "img": "https://images.kabum.com.br/produtos/fotos/847754/kit-com-3-ventoinha-asus-tuf-gaming-tr120-reverse-blade-com-controladora-120mm-led-argb-preto-90da0090-b00030_1752861647_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:56.547Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha NZXT F280 RGB Core, 280mm, RGB, Preto - RF-U28HF-B1",
+  "ean": null,
+  "marca": "NZXT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN"
+  ],
+  "preco": 189.99,
+  "de": 288.88,
+  "url": "https://www.kabum.com.br/produto/918340/ventoinha-nzxt-f280-rgb-core-280mm-rgb-preto-rf-u28hf-b1",
+  "img": "https://images.kabum.com.br/produtos/fotos/918340/ventoinha-nzxt-f280-rgb-core-280mm-rgb-preto-rf-u28hf-b1_1769535163_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:58.222Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Rise Mode Galaxy Motherboard, 120mm, RGB, Preto - RM-MB-01-12V",
+  "ean": null,
+  "marca": "Rise Mode",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN/120 mm",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN",
+   "120 mm"
+  ],
+  "preco": 20.99,
+  "de": 35.28,
+  "url": "https://www.kabum.com.br/produto/103911/ventoinha-rise-mode-galaxy-motherboard-120mm-rgb-preto-rm-mb-01-12v",
+  "img": "https://images.kabum.com.br/produtos/fotos/103911/cooler-fan-rise-mode-galaxy-motherboard-120mm-rgb-preto-rm-mb-01-12v_1663767634_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:26:59.884Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Rise Mode Motherboard Frost 5v, 120mm, Led ARGB, Branco - RM-MB-02-5V",
+  "ean": null,
+  "marca": "Rise Mode",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN/120 mm",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN",
+   "120 mm"
+  ],
+  "preco": 19.99,
+  "de": 52.93,
+  "url": "https://www.kabum.com.br/produto/114644/ventoinha-rise-mode-motherboard-frost-5v-120mm-led-argb-branco-rm-mb-02-5v",
+  "img": "https://images.kabum.com.br/produtos/fotos/114644/cooler-fan-rise-mode-120mm-argb-branco-rm-mb-02-5v_1663771546_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:27:01.532Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Rise Mode Motherboard Frost 12v, 120mm, RGB, Branco - RM-MB-02-12V",
+  "ean": null,
+  "marca": "Rise Mode",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN/120 mm",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN",
+   "120 mm"
+  ],
+  "preco": 21.99,
+  "de": 47.05,
+  "url": "https://www.kabum.com.br/produto/114645/ventoinha-rise-mode-motherboard-frost-12v-120mm-rgb-branco-rm-mb-02-12v",
+  "img": "https://images.kabum.com.br/produtos/fotos/114645/cooler-fan-rise-mode-120mm-rgb-branco-rm-mb-02-12v_1663772351_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:27:03.190Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Cooler FAN Thermaltake TT UX200 Aircooler, 120mm, ARGB - CL-P065-AL12SW-A",
+  "ean": null,
+  "marca": "Thermaltake",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN/120 mm",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN",
+   "120 mm"
+  ],
+  "preco": 192.99,
+  "de": 301.06,
+  "url": "https://www.kabum.com.br/produto/128332/cooler-fan-thermaltake-tt-ux200-aircooler-120mm-argb-cl-p065-al12sw-a",
+  "img": "https://images.kabum.com.br/produtos/fotos/128332/cooler-fan-thermaltake-tt-ux200-aircooler-120mm-argb-cl-p065-al12sw-a_1600775187_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:27:04.842Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Rise Mode Cool Motherboard, 120mm, ARGB, Preto - RM-ARGB-05-5V",
+  "ean": null,
+  "marca": "Rise Mode",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN/120 mm",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN",
+   "120 mm"
+  ],
+  "preco": 16.99,
+  "de": 27.05,
+  "url": "https://www.kabum.com.br/produto/153654/ventoinha-rise-mode-cool-motherboard-120mm-argb-preto-rm-argb-05-5v",
+  "img": "https://images.kabum.com.br/produtos/fotos/153654/cooler-fan-rise-mode-cool-motherboard-120mm-argb-preto-rm-argb-05-5v_1699706381_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:27:06.573Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Rise Mode Smart, RGB, 120mm, Preto - RM-FC-05-12V",
+  "ean": null,
+  "marca": "Rise Mode",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN/120 mm",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN",
+   "120 mm"
+  ],
+  "preco": 15.99,
+  "de": 22.21,
+  "url": "https://www.kabum.com.br/produto/250682/ventoinha-rise-mode-smart-rgb-120mm-preto-rm-fc-05-12v",
+  "img": "https://images.kabum.com.br/produtos/fotos/250682/cooler-fan-rise-mode-smart-rgb-120mm-preto-rm-fc-05-12v_1652899997_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": false,
+  "coletadoEm": "2026-12-22T22:27:08.200Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Kit Com 3 Ventoinhas Rise Mode Magneto, 120mm, ARGB, Branco - RM-MA-02-ARGB",
+  "ean": null,
+  "marca": "Rise Mode",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN/120 mm",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN",
+   "120 mm"
+  ],
+  "preco": 229.99,
+  "de": 341.06,
+  "url": "https://www.kabum.com.br/produto/457786/kit-com-3-ventoinhas-rise-mode-magneto-120mm-argb-branco-rm-ma-02-argb",
+  "img": "https://images.kabum.com.br/produtos/fotos/457786/kit-cooler-fan-gamer-rise-mode-magneto-120mm-argb-branco-rm-ma-02-argb_1705338469_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:27:09.848Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Kit Ventoinhas Liketec Colorful, 120mm, 3x Fans, RGB, Com Controladora e Controle, 6 Pinos - LF-KITRGB-COLORFUL-2025",
+  "ean": null,
+  "marca": "Liketec",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN/120 mm",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN",
+   "120 mm"
+  ],
+  "preco": 79.99,
+  "de": 105.87,
+  "url": "https://www.kabum.com.br/produto/495993/kit-ventoinha-liketec-colorful-120mm-3x-fans-rgb-com-controladora-e-controle-6-pinos-lf-kitrgb-colorful-2025",
+  "img": "https://images.kabum.com.br/produtos/fotos/495993/kit-cooler-liketec-colorful-120mm-3x-fans-rgb-com-controladora-e-controle-6-pinos-lf-kitrgb-colorful-2025_1794859474_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:27:11.560Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Kit Cooler Liketec Lighter, 120mm, 3x Fans, RGB, Com Controladora e Controle, 6 Pinos - LF-KITRGB-LIGHTER-2007",
+  "ean": null,
+  "marca": "Liketec",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN/120 mm",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN",
+   "120 mm"
+  ],
+  "preco": 89.99,
+  "de": 149.9,
+  "url": "https://www.kabum.com.br/produto/495994/kit-cooler-liketec-lighter-120mm-3x-fans-rgb-com-controladora-e-controle-6-pinos-lf-kitrgb-lighter-2007",
+  "img": "https://images.kabum.com.br/produtos/fotos/495994/kit-cooler-fan-3-unidades-liketec-120mm-rgb-controle-remoto-e-controladora-conexao-6-pinos-lf-kitargb-lighter-2007_1794858719_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:27:13.254Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Kit Com 3 Ventoinhas Corsair iCUE LINK QX120, 120mm, RGB, Branco - CO-9051006-WW",
+  "ean": null,
+  "marca": "Corsair",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN/120 mm",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN",
+   "120 mm"
+  ],
+  "preco": 549.99,
+  "de": 799.89,
+  "url": "https://www.kabum.com.br/produto/496620/kit-com-3-ventoinhas-corsair-icue-link-qx120-120mm-rgb-branco-co-9051006-ww",
+  "img": "https://images.kabum.com.br/produtos/fotos/496620/cooler-fan-corsair-qx-rgb-series-icue-link-qx120-rgb-branco-kit-basico-ventoinha-rgb-de-domo-magnetico-de-120mm-co-9051006-ww_1706297983_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:27:14.899Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha NZXT F120RGB, 120mm, Led RGB, Branco - RF-R12SF-W1",
+  "ean": null,
+  "marca": "NZXT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN/120 mm",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN",
+   "120 mm"
+  ],
+  "preco": 119.99,
+  "de": 171.65,
+  "url": "https://www.kabum.com.br/produto/521827/ventoinha-nzxt-f120rgb-120mm-led-rgb-branco-rf-r12sf-w1",
+  "img": "https://images.kabum.com.br/produtos/fotos/521827/cooler-fan-nzxt-f120rgb-120mm-rgb-fans-single-branco-rf-r12sf-w1_1726680464_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:27:16.539Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Ventoinha Lian Li UNI FAN AL V2, 120mm, RGB, Preto - UF-AL120V2-1B",
+  "ean": null,
+  "marca": "Lian Li",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN/120 mm",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN",
+   "120 mm"
+  ],
+  "preco": 205.99,
+  "de": 258.71,
+  "url": "https://www.kabum.com.br/produto/526035/ventoinha-lian-li-uni-fan-al-v2-120mm-rgb-preto-uf-al120v2-1b",
+  "img": "https://images.kabum.com.br/produtos/fotos/526035/cooler-fan-lian-li-120mm-rgb-preto-uf-al120v2-1b_1725386778_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:27:18.186Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Kit com 3 Ventoinhas Lian Li UNI FAN AL V2, 120mm, RGB, Branco - UF-AL120V2-3W",
+  "ean": null,
+  "marca": "Lian Li",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Hardware/Coolers/FAN/120 mm",
+  "caminhoLoja": [
+   "Hardware",
+   "Coolers",
+   "FAN",
+   "120 mm"
+  ],
+  "preco": 639.99,
+  "de": 862.11,
+  "url": "https://www.kabum.com.br/produto/526036/kit-com-3-ventoinhas-lian-li-uni-fan-al-v2-120mm-rgb-branco-uf-al120v2-3w",
+  "img": "https://images.kabum.com.br/produtos/fotos/526036/kit-com-3-ventoinhas-lian-li-uni-fan-al-v2-120mm-rgb-branco-uf-al120v2-3w_1741721143_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:27:19.836Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Headset Gamer Fortrek PRO H2 com LED Azul, P2, Preto - H2",
+  "ean": null,
+  "marca": "Fortrek",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Periféricos/Headset Gamer/Com Fio",
+  "caminhoLoja": [
+   "Periféricos",
+   "Headset Gamer",
+   "Com Fio"
+  ],
+  "preco": 79.99,
+  "de": 129.4,
+  "url": "https://www.kabum.com.br/produto/97355/headset-gamer-fortrek-pro-h2-com-led-azul-p2-preto-h2",
+  "img": "https://images.kabum.com.br/produtos/fotos/97355/97355_1531249533_index_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:27:21.522Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Headset Gamer Havit, Drivers 53mm,  Microfone Plugável, 3.5mm, PC, PS4, XBOX ONE, Preto - HV-H2002D",
+  "ean": null,
+  "marca": "Havit",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Periféricos/Headset Gamer/Com Fio",
+  "caminhoLoja": [
+   "Periféricos",
+   "Headset Gamer",
+   "Com Fio"
+  ],
+  "preco": 189.99,
+  "de": 263.52,
+  "url": "https://www.kabum.com.br/produto/102770/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d",
+  "img": "https://images.kabum.com.br/produtos/fotos/102770/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d_1772477463_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:27:23.195Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Headset Gamer Logitech G PRO X 7.1 Dolby Surround - 981-000817",
+  "ean": null,
+  "marca": "Logitech G",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Periféricos/Headset Gamer/Com Fio",
+  "caminhoLoja": [
+   "Periféricos",
+   "Headset Gamer",
+   "Com Fio"
+  ],
+  "preco": 759.99,
+  "de": 1263.14,
+  "url": "https://www.kabum.com.br/produto/102827/headset-gamer-logitech-g-pro-x-7-1-dolby-surround-981-000817",
+  "img": "https://images.kabum.com.br/produtos/fotos/102827/headset-gamer-logitech-g-pro-x-7-1-dolby-surround-981-000817_1744814719_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:27:24.877Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Headset Gamer Havit H2232D RGB, Drivers 50mm, Som Surround, Design Confortável, Preto - H2232D",
+  "ean": null,
+  "marca": "Havit",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Periféricos/Headset Gamer/Com Fio",
+  "caminhoLoja": [
+   "Periféricos",
+   "Headset Gamer",
+   "Com Fio"
+  ],
+  "preco": 89.99,
+  "de": 158.81,
+  "url": "https://www.kabum.com.br/produto/104952/headset-gamer-havit-h2232d-rgb-drivers-50mm-som-surround-design-confortavel-preto-h2232d",
+  "img": "https://images.kabum.com.br/produtos/fotos/104952/headset-gamer-havit-h2232d-rgb-drivers-50mm-h2232d-_headset-gamer-havit-h2232d-rgb-drivers-50mm-h2232d-_1570468766_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:27:26.535Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
   "titulo": "Headset Gamer Fortrek Vickers RGB, Drivers 50mm - 70556",
   "ean": null,
   "marca": "Fortrek",
@@ -1206,7 +1206,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:23.141Z"
+  "coletadoEm": "2026-12-22T22:27:28.235Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1232,7 +1232,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:24.736Z"
+  "coletadoEm": "2026-12-22T22:27:29.924Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1258,7 +1258,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:26.351Z"
+  "coletadoEm": "2026-12-22T22:27:31.591Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1284,7 +1284,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:28.016Z"
+  "coletadoEm": "2026-12-22T22:27:33.244Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1310,7 +1310,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:29.678Z"
+  "coletadoEm": "2026-12-22T22:27:34.900Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1336,7 +1336,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:31.294Z"
+  "coletadoEm": "2026-12-22T22:27:36.571Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1352,7 +1352,7 @@
    "Headset Gamer",
    "Com Fio"
   ],
-  "preco": 400,
+  "preco": 389.99,
   "de": 468.82,
   "url": "https://www.kabum.com.br/produto/181876/headset-gamer-logitech-g335-3-5mm-para-pc-playstation-xbox-switch-mobile-driver-40mm-arco-ajustavel-preto-981-000977",
   "img": "https://images.kabum.com.br/produtos/fotos/181876/headset-gamer-logitech-g335-3-5mm-para-pc-playstation-xbox-switch-mobile-driver-40mm-arco-ajustavel-preto-981-000977_1781110720_g.jpg",
@@ -1362,7 +1362,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:32.941Z"
+  "coletadoEm": "2026-12-22T22:27:38.262Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1388,7 +1388,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:34.562Z"
+  "coletadoEm": "2026-12-22T22:27:39.973Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1414,7 +1414,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:36.225Z"
+  "coletadoEm": "2026-12-22T22:27:41.662Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1440,7 +1440,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:37.823Z"
+  "coletadoEm": "2026-12-22T22:27:43.411Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1466,7 +1466,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:39.418Z"
+  "coletadoEm": "2026-12-22T22:27:45.096Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1492,7 +1492,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:41.043Z"
+  "coletadoEm": "2026-12-22T22:27:46.720Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1518,7 +1518,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:42.674Z"
+  "coletadoEm": "2026-12-22T22:27:48.382Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1544,7 +1544,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:44.338Z"
+  "coletadoEm": "2026-12-22T22:27:50.052Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1570,7 +1570,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:45.988Z"
+  "coletadoEm": "2026-12-22T22:27:51.791Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1596,7 +1596,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:47.683Z"
+  "coletadoEm": "2026-12-22T22:27:53.443Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1622,7 +1622,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:49.383Z"
+  "coletadoEm": "2026-12-22T22:27:55.105Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1648,7 +1648,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:51.036Z"
+  "coletadoEm": "2026-12-22T22:27:56.716Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1674,7 +1674,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:52.660Z"
+  "coletadoEm": "2026-12-22T22:27:58.498Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1690,7 +1690,7 @@
    "Headset Gamer",
    "Com Fio"
   ],
-  "preco": 379.99,
+  "preco": 299.99,
   "de": 705.87,
   "url": "https://www.kabum.com.br/produto/404400/headset-gamer-logitech-g-astro-a10-drivers-40mm-p3-ps-e-pc-preto-939-002056",
   "img": "https://images.kabum.com.br/produtos/fotos/404400/headset-gamer-astro-a10-drivers-40mm-p3-ps-e-pc-preto-939-002056_1670867073_g.jpg",
@@ -1700,7 +1700,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:54.326Z"
+  "coletadoEm": "2026-12-22T22:28:00.192Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1726,7 +1726,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:55.994Z"
+  "coletadoEm": "2026-12-22T22:28:01.832Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1752,7 +1752,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:57.745Z"
+  "coletadoEm": "2026-12-22T22:28:03.503Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1778,7 +1778,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:57:59.533Z"
+  "coletadoEm": "2026-12-22T22:28:05.130Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1804,7 +1804,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:01.177Z"
+  "coletadoEm": "2026-12-22T22:28:06.757Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1830,7 +1830,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:02.838Z"
+  "coletadoEm": "2026-12-22T22:28:08.479Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1856,7 +1856,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:04.489Z"
+  "coletadoEm": "2026-12-22T22:28:10.125Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1882,7 +1882,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:06.098Z"
+  "coletadoEm": "2026-12-22T22:28:11.852Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1908,7 +1908,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:07.721Z"
+  "coletadoEm": "2026-12-22T22:28:13.496Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1934,7 +1934,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:09.320Z"
+  "coletadoEm": "2026-12-22T22:28:15.125Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1960,7 +1960,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:10.972Z"
+  "coletadoEm": "2026-12-22T22:28:16.825Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -1986,7 +1986,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:12.584Z"
+  "coletadoEm": "2026-12-22T22:28:18.495Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2012,7 +2012,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:14.194Z"
+  "coletadoEm": "2026-12-22T22:28:20.261Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2038,7 +2038,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:15.811Z"
+  "coletadoEm": "2026-12-22T22:28:21.899Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2064,7 +2064,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:17.426Z"
+  "coletadoEm": "2026-12-22T22:28:23.605Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2090,7 +2090,33 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:19.045Z"
+  "coletadoEm": "2026-12-22T22:28:25.244Z"
+ },
+ {
+  "fonte": "sitemap-kabum",
+  "loja": "KaBuM!",
+  "titulo": "Headset Gamer Razer KRAKEN V3 X, Chroma RGB, Som Surround 7.1, Drivers 50mm - RZ0403750300",
+  "ean": null,
+  "marca": "Razer",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Periféricos/Headset Gamer/Com Fio",
+  "caminhoLoja": [
+   "Periféricos",
+   "Headset Gamer",
+   "Com Fio"
+  ],
+  "preco": 369.99,
+  "de": 941.16,
+  "url": "https://www.kabum.com.br/produto/476973/headset-gamer-razer-kraken-v3-x-chroma-rgb-som-surround-7-1-drivers-50mm-rz0403750300",
+  "img": "https://images.kabum.com.br/produtos/fotos/476973/headset-gamer-razer-kraken-v3-x-chroma-rgb-som-surround-7-1-drivers-50mm-rz0403750300_1701180414_g.jpg",
+  "vendedor": {
+   "oficial": true,
+   "nome": "KaBuM!",
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-22T22:28:26.921Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2117,7 +2143,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:20.706Z"
+  "coletadoEm": "2026-12-22T22:28:28.563Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2144,7 +2170,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:22.340Z"
+  "coletadoEm": "2026-12-22T22:28:30.207Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2171,7 +2197,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:23.938Z"
+  "coletadoEm": "2026-12-22T22:28:31.906Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2198,7 +2224,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:30.018Z"
+  "coletadoEm": "2026-12-22T22:28:39.245Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2225,7 +2251,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:31.682Z"
+  "coletadoEm": "2026-12-22T22:28:40.949Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2252,7 +2278,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:33.359Z"
+  "coletadoEm": "2026-12-22T22:28:42.609Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2279,7 +2305,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:34.996Z"
+  "coletadoEm": "2026-12-22T22:28:44.287Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2306,7 +2332,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:36.634Z"
+  "coletadoEm": "2026-12-22T22:28:45.977Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2333,7 +2359,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:38.230Z"
+  "coletadoEm": "2026-12-22T22:28:47.685Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2360,7 +2386,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:39.831Z"
+  "coletadoEm": "2026-12-22T22:28:49.308Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2387,7 +2413,7 @@
    "reputacao": null
   },
   "disponivel": false,
-  "coletadoEm": "2026-12-22T12:58:41.755Z"
+  "coletadoEm": "2026-12-22T22:28:51.042Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2413,7 +2439,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:43.597Z"
+  "coletadoEm": "2026-12-22T22:28:52.750Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2439,7 +2465,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:45.396Z"
+  "coletadoEm": "2026-12-22T22:28:54.403Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2465,7 +2491,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:47.013Z"
+  "coletadoEm": "2026-12-22T22:28:56.010Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2491,7 +2517,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:48.576Z"
+  "coletadoEm": "2026-12-22T22:28:57.688Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2516,8 +2542,8 @@
    "nome": "Magalu",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:50.212Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-22T22:28:59.328Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2543,7 +2569,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:51.851Z"
+  "coletadoEm": "2026-12-22T22:29:00.940Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2569,7 +2595,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:53.526Z"
+  "coletadoEm": "2026-12-22T22:29:02.606Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2595,7 +2621,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:55.177Z"
+  "coletadoEm": "2026-12-22T22:29:04.292Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2621,7 +2647,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:56.812Z"
+  "coletadoEm": "2026-12-22T22:29:05.939Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2647,7 +2673,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:58:58.498Z"
+  "coletadoEm": "2026-12-22T22:29:07.561Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2673,7 +2699,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:00.196Z"
+  "coletadoEm": "2026-12-22T22:29:09.195Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2699,7 +2725,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:01.810Z"
+  "coletadoEm": "2026-12-22T22:29:10.925Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2725,7 +2751,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:03.465Z"
+  "coletadoEm": "2026-12-22T22:29:12.638Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2751,7 +2777,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:05.188Z"
+  "coletadoEm": "2026-12-22T22:29:14.312Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2777,7 +2803,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:06.887Z"
+  "coletadoEm": "2026-12-22T22:29:16.141Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2803,7 +2829,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:08.486Z"
+  "coletadoEm": "2026-12-22T22:29:17.795Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2829,7 +2855,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:10.174Z"
+  "coletadoEm": "2026-12-22T22:29:19.428Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2855,7 +2881,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:11.900Z"
+  "coletadoEm": "2026-12-22T22:29:21.054Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2881,7 +2907,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:13.511Z"
+  "coletadoEm": "2026-12-22T22:29:22.706Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2907,7 +2933,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:15.129Z"
+  "coletadoEm": "2026-12-22T22:29:24.464Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2933,7 +2959,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:16.756Z"
+  "coletadoEm": "2026-12-22T22:29:26.152Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2959,7 +2985,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:18.383Z"
+  "coletadoEm": "2026-12-22T22:29:27.781Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -2985,7 +3011,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:20.054Z"
+  "coletadoEm": "2026-12-22T22:29:29.452Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3001,7 +3027,7 @@
    "Notebooks",
    "Notebook Lenovo"
   ],
-  "preco": 3899,
+  "preco": 3999,
   "de": 5881.17,
   "url": "https://www.kabum.com.br/produto/876251/notebook-lenovo-ideapad-slim-3i-core-i5-13420h-8gb-ram-512gb-tela-15-3-fhd-win11-83ns0002br",
   "img": "https://images.kabum.com.br/produtos/fotos/876251/notebook-lenovo-ideapad-slim-3i-core-i5-13420h-8gb-ram-512gb-win11-83ns0002br_1751480019_g.jpg",
@@ -3011,7 +3037,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:21.705Z"
+  "coletadoEm": "2026-12-22T22:29:31.071Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3037,7 +3063,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:23.329Z"
+  "coletadoEm": "2026-12-22T22:29:32.802Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3053,8 +3079,8 @@
    "Notebooks",
    "Notebook Lenovo"
   ],
-  "preco": 6999.9,
-  "de": 11470.87,
+  "preco": 9750.24,
+  "de": null,
   "url": "https://www.kabum.com.br/produto/1003399/notebook-gamer-lenovo-loq-15irx9-15-6-full-hd-144hz-intel-core-i5-13450hx-16gb-512gb-ssd-nvidia-rtx-4050-linux-83khs00300",
   "img": "https://images.kabum.com.br/produtos/fotos/1003399/notebook-gamer-lenovo-loq-15irx9-15-6-full-hd-144hz-intel-core-i5-13450hx-16gb-512gb-ssd-nvidia-rtx-4050-linux-83khs00300_1793398034_g.jpg",
   "vendedor": {
@@ -3063,7 +3089,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:25.003Z"
+  "coletadoEm": "2026-12-22T22:29:34.463Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3089,7 +3115,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:26.986Z"
+  "coletadoEm": "2026-12-22T22:29:36.115Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3115,7 +3141,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:28.588Z"
+  "coletadoEm": "2026-12-22T22:29:37.752Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3129,7 +3155,7 @@
   "caminhoLoja": [
    "Segurança"
   ],
-  "preco": 632.47,
+  "preco": 605.03,
   "de": null,
   "url": "https://www.kabum.com.br/produto/301655/kit-motor-automatizador-portao-eletronico-rossi-dz-nano-vip-127v-500kg-1-4-deslizante-com-abertura-super-rapida-3-metros-de-cremalheira-220v",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/301655/large/Kit-Motor-Automatizador-Port-o-Eletr-nico-Rossi-Dz-Nano-Vip-127v-500kg-1-4-Deslizante-Com-Abertura-Super-R-pida-3-Metros-De-Cremalheira-220v_1761826442.jpg",
@@ -3139,7 +3165,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:30.361Z"
+  "coletadoEm": "2026-12-22T22:29:39.388Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3153,7 +3179,7 @@
   "caminhoLoja": [
    "Segurança"
   ],
-  "preco": 539.32,
+  "preco": 539.42,
   "de": null,
   "url": "https://www.kabum.com.br/produto/304204/kit-motor-automatizador-de-portao-eletronico-dz-nano-127v-1-4-rossi-para-portoes-ate-600kg-2-5-metros",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/304204/large/Kit-Motor-Automatizador-De-Port-o-Eletr-nico-Dz-Nano-127v-1-4-Rossi-Para-Port-es-At-600kg-2-5-Metros_1781879324.jpg",
@@ -3163,7 +3189,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:32.050Z"
+  "coletadoEm": "2026-12-22T22:29:41.049Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3187,7 +3213,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:33.750Z"
+  "coletadoEm": "2026-12-22T22:29:42.825Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3213,7 +3239,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:35.543Z"
+  "coletadoEm": "2026-12-22T22:29:44.503Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3239,7 +3265,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:37.213Z"
+  "coletadoEm": "2026-12-22T22:29:46.182Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3265,7 +3291,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:38.850Z"
+  "coletadoEm": "2026-12-22T22:29:47.872Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3291,7 +3317,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:40.500Z"
+  "coletadoEm": "2026-12-22T22:29:49.588Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3317,7 +3343,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:42.105Z"
+  "coletadoEm": "2026-12-22T22:29:51.222Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3343,7 +3369,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:43.749Z"
+  "coletadoEm": "2026-12-22T22:29:52.860Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3369,7 +3395,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:45.404Z"
+  "coletadoEm": "2026-12-22T22:29:54.625Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3395,7 +3421,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:47.095Z"
+  "coletadoEm": "2026-12-22T22:29:56.487Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3421,7 +3447,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:48.792Z"
+  "coletadoEm": "2026-12-22T22:29:58.179Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3447,7 +3473,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:50.465Z"
+  "coletadoEm": "2026-12-22T22:29:59.814Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3473,7 +3499,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:52.075Z"
+  "coletadoEm": "2026-12-22T22:30:01.495Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3499,7 +3525,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:53.788Z"
+  "coletadoEm": "2026-12-22T22:30:03.152Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3525,7 +3551,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:55.406Z"
+  "coletadoEm": "2026-12-22T22:30:04.788Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3551,7 +3577,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:57.535Z"
+  "coletadoEm": "2026-12-22T22:30:06.451Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3577,7 +3603,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T12:59:59.189Z"
+  "coletadoEm": "2026-12-22T22:30:08.098Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3603,7 +3629,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:00.904Z"
+  "coletadoEm": "2026-12-22T22:30:09.742Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3628,7 +3654,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:02.540Z"
+  "coletadoEm": "2026-12-22T22:30:11.422Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3653,7 +3679,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:04.217Z"
+  "coletadoEm": "2026-12-22T22:30:13.073Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3678,7 +3704,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:05.868Z"
+  "coletadoEm": "2026-12-22T22:30:14.704Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3703,7 +3729,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:07.648Z"
+  "coletadoEm": "2026-12-22T22:30:16.333Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3728,7 +3754,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:09.309Z"
+  "coletadoEm": "2026-12-22T22:30:17.976Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3753,7 +3779,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:10.979Z"
+  "coletadoEm": "2026-12-22T22:30:19.893Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3779,7 +3805,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:12.751Z"
+  "coletadoEm": "2026-12-22T22:30:21.562Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3805,7 +3831,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:14.427Z"
+  "coletadoEm": "2026-12-22T22:30:23.191Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3831,7 +3857,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:16.165Z"
+  "coletadoEm": "2026-12-22T22:30:24.825Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3857,7 +3883,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:17.806Z"
+  "coletadoEm": "2026-12-22T22:30:26.458Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3883,7 +3909,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:19.464Z"
+  "coletadoEm": "2026-12-22T22:30:28.085Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3909,7 +3935,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:21.064Z"
+  "coletadoEm": "2026-12-22T22:30:29.777Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3935,7 +3961,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:22.747Z"
+  "coletadoEm": "2026-12-22T22:30:31.444Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3961,7 +3987,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:24.380Z"
+  "coletadoEm": "2026-12-22T22:30:33.133Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -3987,7 +4013,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:25.981Z"
+  "coletadoEm": "2026-12-22T22:30:34.777Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4003,7 +4029,7 @@
    "Alarmes e Sensores",
    "Alarmes"
   ],
-  "preco": 609.99,
+  "preco": 569.99,
   "de": null,
   "url": "https://www.kabum.com.br/produto/217311/central-de-alarme-intelbras-amt-2010-10-zonas-alarme-monitorado-via-linha-telefonica",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/217311/large/Central-De-Alarme-Intelbras-Amt-2010-10-Zonas-Alarme-Monitorado-Via-Linha-Telef-nica_1793241526.jpg",
@@ -4013,7 +4039,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:27.661Z"
+  "coletadoEm": "2026-12-22T22:30:36.464Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4039,7 +4065,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:29.338Z"
+  "coletadoEm": "2026-12-22T22:30:38.155Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4065,7 +4091,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:31.062Z"
+  "coletadoEm": "2026-12-22T22:30:39.844Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4091,7 +4117,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:32.733Z"
+  "coletadoEm": "2026-12-22T22:30:41.474Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4117,7 +4143,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:34.380Z"
+  "coletadoEm": "2026-12-22T22:30:43.108Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4143,7 +4169,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:36.113Z"
+  "coletadoEm": "2026-12-22T22:30:44.742Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4168,7 +4194,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:37.736Z"
+  "coletadoEm": "2026-12-22T22:30:46.399Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4193,7 +4219,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:39.370Z"
+  "coletadoEm": "2026-12-22T22:30:48.052Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4218,8 +4244,8 @@
    "nome": "TRUEX INFORMATICA E HARDWARE",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:41.001Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-22T22:30:49.702Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4244,8 +4270,8 @@
    "nome": "TRUEX INFORMATICA E HARDWARE",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:42.618Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-22T22:30:51.327Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4270,8 +4296,8 @@
    "nome": "TRUEX INFORMATICA E HARDWARE",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:44.254Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-22T22:30:53.083Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4298,7 +4324,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:46.003Z"
+  "coletadoEm": "2026-12-22T22:30:54.805Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4325,7 +4351,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:47.654Z"
+  "coletadoEm": "2026-12-22T22:30:56.466Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4342,7 +4368,7 @@
    "Racing",
    "Volantes e Pedais"
   ],
-  "preco": 2077.34,
+  "preco": 2454.33,
   "de": null,
   "url": "https://www.kabum.com.br/produto/134591/volante-logitech-driving-force-g920-plataforma-compativel-xbox-one-e-pc-rotacao-900graus-941-000122",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/134591/large/Volante-Logitech-Driving-Force-G920-Plataforma-Compat-vel-Xbox-One-e-PC-Rota-o-900Graus-941-000122_1797283716.jpg",
@@ -4352,7 +4378,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:49.383Z"
+  "coletadoEm": "2026-12-22T22:30:58.156Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4379,7 +4405,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:51.057Z"
+  "coletadoEm": "2026-12-22T22:30:59.778Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4406,7 +4432,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:53.250Z"
+  "coletadoEm": "2026-12-22T22:31:01.417Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4423,7 +4449,7 @@
    "Racing",
    "Volantes e Pedais"
   ],
-  "preco": 3114.67,
+  "preco": 3679.9,
   "de": null,
   "url": "https://www.kabum.com.br/produto/230074/volante-logitech-g923-ps5-ps4-pc-com-force-feedback-trueforce-941-000148",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/230074/large/Volante-Logitech-G923-Ps5-Ps4-Pc-Com-Force-Feedback-Trueforce-941-000148_1797283716.jpg",
@@ -4433,7 +4459,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:55.005Z"
+  "coletadoEm": "2026-12-22T22:31:03.069Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4460,7 +4486,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:56.690Z"
+  "coletadoEm": "2026-12-22T22:31:04.831Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4487,7 +4513,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:00:58.418Z"
+  "coletadoEm": "2026-12-22T22:31:06.630Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4514,7 +4540,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:00.164Z"
+  "coletadoEm": "2026-12-22T22:31:08.303Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4541,7 +4567,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:01.863Z"
+  "coletadoEm": "2026-12-22T22:31:10.018Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4568,7 +4594,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:03.546Z"
+  "coletadoEm": "2026-12-22T22:31:11.732Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4585,7 +4611,7 @@
    "Racing",
    "Volantes e Pedais"
   ],
-  "preco": 2043.22,
+  "preco": 1998.8,
   "de": 2649.99,
   "url": "https://www.kabum.com.br/produto/448560/volante-para-ps5-ps4-ps3-e-pc-logitech",
   "img": "https://images.kabum.com.br/produtos/fotos/magalu/448560/Volante-para-PS5-PS4-PS3-e-PC-Logitech_1680029516_g.jpg",
@@ -4595,7 +4621,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:05.490Z"
+  "coletadoEm": "2026-12-22T22:31:13.409Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4622,7 +4648,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:07.081Z"
+  "coletadoEm": "2026-12-22T22:31:15.110Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4649,7 +4675,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:08.812Z"
+  "coletadoEm": "2026-12-22T22:31:16.738Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4676,7 +4702,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:10.835Z"
+  "coletadoEm": "2026-12-22T22:31:18.414Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4703,7 +4729,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:12.723Z"
+  "coletadoEm": "2026-12-22T22:31:20.065Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4730,7 +4756,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:14.830Z"
+  "coletadoEm": "2026-12-22T22:31:21.698Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4757,7 +4783,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:16.525Z"
+  "coletadoEm": "2026-12-22T22:31:23.362Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4784,7 +4810,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:18.272Z"
+  "coletadoEm": "2026-12-22T22:31:24.995Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4801,7 +4827,7 @@
    "Racing",
    "Volantes e Pedais"
   ],
-  "preco": 1091.73,
+  "preco": 1289.85,
   "de": null,
   "url": "https://www.kabum.com.br/produto/616635/volante-genius-speedmaster-x2-para-pc-ps3-ps4-xbox-x-series",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/616635/large/Volante-Genius-Speedmaster-X2-Para-PC-Ps3-Ps4-XBOX-X-Series_1767811114.jpg",
@@ -4811,7 +4837,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:20.060Z"
+  "coletadoEm": "2026-12-22T22:31:26.632Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4828,7 +4854,7 @@
    "Racing",
    "Volantes e Pedais"
   ],
-  "preco": 736.14,
+  "preco": 869.73,
   "de": null,
   "url": "https://www.kabum.com.br/produto/616700/volante-genius-speedmaster-p-pc-ps3-ps4",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/616700/large/Volante-Genius-Speedmaster-P-PC-ps3-ps4_1762450425.jpg",
@@ -4838,7 +4864,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:21.713Z"
+  "coletadoEm": "2026-12-22T22:31:28.252Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4865,7 +4891,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:23.502Z"
+  "coletadoEm": "2026-12-22T22:31:29.900Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4892,7 +4918,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:25.404Z"
+  "coletadoEm": "2026-12-22T22:31:31.531Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4919,7 +4945,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:27.114Z"
+  "coletadoEm": "2026-12-22T22:31:33.151Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4946,7 +4972,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:28.875Z"
+  "coletadoEm": "2026-12-22T22:31:34.798Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -4973,7 +4999,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:30.521Z"
+  "coletadoEm": "2026-12-22T22:31:36.459Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5000,7 +5026,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:32.186Z"
+  "coletadoEm": "2026-12-22T22:31:38.092Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5027,7 +5053,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:34.290Z"
+  "coletadoEm": "2026-12-22T22:31:39.714Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5054,7 +5080,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:35.962Z"
+  "coletadoEm": "2026-12-22T22:31:41.417Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5081,7 +5107,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:37.773Z"
+  "coletadoEm": "2026-12-22T22:31:43.067Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5108,7 +5134,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:39.388Z"
+  "coletadoEm": "2026-12-22T22:31:44.685Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5135,7 +5161,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:41.104Z"
+  "coletadoEm": "2026-12-22T22:31:46.304Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5162,7 +5188,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:42.777Z"
+  "coletadoEm": "2026-12-22T22:31:47.910Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5189,7 +5215,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:44.357Z"
+  "coletadoEm": "2026-12-22T22:31:49.539Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5216,7 +5242,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:46.019Z"
+  "coletadoEm": "2026-12-22T22:31:51.164Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5240,7 +5266,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:47.664Z"
+  "coletadoEm": "2026-12-22T22:31:52.970Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5264,7 +5290,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:49.312Z"
+  "coletadoEm": "2026-12-22T22:31:54.749Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5280,7 +5306,7 @@
    "Cozinha Criativa",
    "Máquina de Gelo"
   ],
-  "preco": 7023.57,
+  "preco": 6321.21,
   "de": null,
   "url": "https://www.kabum.com.br/produto/183212/maquina-de-gelo-benmax-super-ice-50kg-7res-inox-220v-bmgx50-07",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/183212/large/M-quina-De-Gelo-Benmax-Super-Ice-50kg-7res-Inox-220v-Bmgx50-07_1795639710.jpg",
@@ -5290,7 +5316,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:50.980Z"
+  "coletadoEm": "2026-12-22T22:31:56.429Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5316,7 +5342,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:52.743Z"
+  "coletadoEm": "2026-12-22T22:31:58.087Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5342,7 +5368,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:54.407Z"
+  "coletadoEm": "2026-12-22T22:31:59.724Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5358,7 +5384,7 @@
    "Cozinha Criativa",
    "Máquina de Gelo"
   ],
-  "preco": 900.9,
+  "preco": 850.47,
   "de": null,
   "url": "https://www.kabum.com.br/produto/294690/maquina-de-gelo-15kg-super-ice-benmax-bmgx15-01-110v",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/294690/large/M-quina-De-Gelo-15Kg-Super-Ice-Benmax-Bmgx15-01-110V_1797922414.jpg",
@@ -5368,7 +5394,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:56.096Z"
+  "coletadoEm": "2026-12-22T22:32:01.356Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5394,7 +5420,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:57.724Z"
+  "coletadoEm": "2026-12-22T22:32:03.018Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5420,7 +5446,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:01:59.361Z"
+  "coletadoEm": "2026-12-22T22:32:04.656Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5446,7 +5472,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:00.973Z"
+  "coletadoEm": "2026-12-22T22:32:06.357Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5472,7 +5498,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:02.638Z"
+  "coletadoEm": "2026-12-22T22:32:08.216Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5498,7 +5524,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:04.310Z"
+  "coletadoEm": "2026-12-22T22:32:09.933Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5524,7 +5550,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:05.962Z"
+  "coletadoEm": "2026-12-22T22:32:11.666Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5550,7 +5576,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:07.632Z"
+  "coletadoEm": "2026-12-22T22:32:13.573Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5576,7 +5602,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:09.292Z"
+  "coletadoEm": "2026-12-22T22:32:15.229Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5602,7 +5628,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:10.905Z"
+  "coletadoEm": "2026-12-22T22:32:16.963Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5628,7 +5654,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:12.598Z"
+  "coletadoEm": "2026-12-22T22:32:18.586Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5654,7 +5680,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:14.268Z"
+  "coletadoEm": "2026-12-22T22:32:20.271Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5680,7 +5706,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:16.081Z"
+  "coletadoEm": "2026-12-22T22:32:21.973Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5706,7 +5732,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:18.028Z"
+  "coletadoEm": "2026-12-22T22:32:23.598Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5732,7 +5758,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:19.973Z"
+  "coletadoEm": "2026-12-22T22:32:25.347Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5758,7 +5784,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:21.896Z"
+  "coletadoEm": "2026-12-22T22:32:26.962Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5783,7 +5809,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:27.167Z"
+  "coletadoEm": "2026-12-22T22:32:31.836Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5808,7 +5834,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:28.853Z"
+  "coletadoEm": "2026-12-22T22:32:33.464Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5829,11 +5855,11 @@
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/454074/large/Cafeteira-Nespresso-Vertuo-Pop-Preta-Para-Caf-Espresso-Manual-GCV2BR_1755145186.jpg",
   "vendedor": {
    "oficial": false,
-   "nome": "FAST SHOP",
+   "nome": "Magalu",
    "reputacao": null
   },
-  "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:30.496Z"
+  "disponivel": false,
+  "coletadoEm": "2026-12-22T22:32:35.146Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5858,7 +5884,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:32.163Z"
+  "coletadoEm": "2026-12-22T22:32:36.819Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5873,17 +5899,17 @@
    "Eletroportáteis",
    "Cafeteiras"
   ],
-  "preco": 592.91,
+  "preco": 377.59,
   "de": null,
   "url": "https://www.kabum.com.br/produto/476761/cafeteira-espresso-lov-tres-3-coracoes-preta-automatica-220",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/476761/large/Cafeteira-Espresso-Lov-Tres-3-Cora-es-Preta-Autom-tica-220_1795610911.jpg",
   "vendedor": {
    "oficial": false,
-   "nome": "LOJAS COLOMBO",
+   "nome": "Magalu",
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:33.845Z"
+  "coletadoEm": "2026-12-22T22:32:38.496Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5908,7 +5934,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:35.575Z"
+  "coletadoEm": "2026-12-22T22:32:40.214Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5933,7 +5959,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:37.299Z"
+  "coletadoEm": "2026-12-22T22:32:41.857Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5959,7 +5985,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:38.950Z"
+  "coletadoEm": "2026-12-22T22:32:43.502Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -5985,7 +6011,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:40.660Z"
+  "coletadoEm": "2026-12-22T22:32:45.151Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6011,7 +6037,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:42.491Z"
+  "coletadoEm": "2026-12-22T22:32:46.858Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6037,7 +6063,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:44.320Z"
+  "coletadoEm": "2026-12-22T22:32:48.584Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6063,7 +6089,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:46.029Z"
+  "coletadoEm": "2026-12-22T22:32:50.204Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6089,7 +6115,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:47.975Z"
+  "coletadoEm": "2026-12-22T22:32:51.838Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6115,7 +6141,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:49.669Z"
+  "coletadoEm": "2026-12-22T22:32:53.486Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6141,7 +6167,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:51.376Z"
+  "coletadoEm": "2026-12-22T22:32:55.135Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6167,7 +6193,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:53.253Z"
+  "coletadoEm": "2026-12-22T22:32:56.862Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6193,7 +6219,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:55.054Z"
+  "coletadoEm": "2026-12-22T22:32:58.572Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6217,7 +6243,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:56.677Z"
+  "coletadoEm": "2026-12-22T22:33:00.264Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6241,7 +6267,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:58.329Z"
+  "coletadoEm": "2026-12-22T22:33:02.029Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6266,7 +6292,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:02:59.969Z"
+  "coletadoEm": "2026-12-22T22:33:03.695Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6291,7 +6317,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:01.597Z"
+  "coletadoEm": "2026-12-22T22:33:05.430Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6316,7 +6342,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:03.274Z"
+  "coletadoEm": "2026-12-22T22:33:07.118Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6341,7 +6367,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:05.004Z"
+  "coletadoEm": "2026-12-22T22:33:08.852Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6367,7 +6393,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:06.638Z"
+  "coletadoEm": "2026-12-22T22:33:10.475Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6393,7 +6419,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:08.374Z"
+  "coletadoEm": "2026-12-22T22:33:12.113Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6419,7 +6445,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:09.972Z"
+  "coletadoEm": "2026-12-22T22:33:13.764Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6445,7 +6471,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:11.830Z"
+  "coletadoEm": "2026-12-22T22:33:15.403Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6471,7 +6497,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:13.603Z"
+  "coletadoEm": "2026-12-22T22:33:17.114Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6497,7 +6523,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:15.204Z"
+  "coletadoEm": "2026-12-22T22:33:18.746Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6523,7 +6549,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:16.841Z"
+  "coletadoEm": "2026-12-22T22:33:20.366Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6549,7 +6575,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:18.454Z"
+  "coletadoEm": "2026-12-22T22:33:21.989Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6575,7 +6601,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:20.202Z"
+  "coletadoEm": "2026-12-22T22:33:23.649Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6601,7 +6627,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:22.102Z"
+  "coletadoEm": "2026-12-22T22:33:25.279Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6627,7 +6653,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:23.861Z"
+  "coletadoEm": "2026-12-22T22:33:26.914Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6653,7 +6679,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:25.818Z"
+  "coletadoEm": "2026-12-22T22:33:28.561Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6679,7 +6705,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:27.549Z"
+  "coletadoEm": "2026-12-22T22:33:30.322Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6705,7 +6731,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:29.200Z"
+  "coletadoEm": "2026-12-22T22:33:31.940Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6731,7 +6757,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:30.999Z"
+  "coletadoEm": "2026-12-22T22:33:33.585Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6757,7 +6783,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:32.656Z"
+  "coletadoEm": "2026-12-22T22:33:35.191Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6783,7 +6809,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:34.298Z"
+  "coletadoEm": "2026-12-22T22:33:36.830Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6809,7 +6835,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:35.926Z"
+  "coletadoEm": "2026-12-22T22:33:38.462Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6835,7 +6861,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:37.817Z"
+  "coletadoEm": "2026-12-22T22:33:40.093Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6861,7 +6887,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:39.801Z"
+  "coletadoEm": "2026-12-22T22:33:41.777Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6887,7 +6913,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:41.437Z"
+  "coletadoEm": "2026-12-22T22:33:43.416Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6913,7 +6939,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:43.128Z"
+  "coletadoEm": "2026-12-22T22:33:45.065Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6939,7 +6965,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:45.014Z"
+  "coletadoEm": "2026-12-22T22:33:46.706Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6965,7 +6991,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:46.650Z"
+  "coletadoEm": "2026-12-22T22:33:48.370Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -6991,7 +7017,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:48.427Z"
+  "coletadoEm": "2026-12-22T22:33:50.011Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7017,7 +7043,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:50.213Z"
+  "coletadoEm": "2026-12-22T22:33:51.677Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7043,7 +7069,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:51.837Z"
+  "coletadoEm": "2026-12-22T22:33:53.370Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7069,7 +7095,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:53.524Z"
+  "coletadoEm": "2026-12-22T22:33:54.991Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7095,7 +7121,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:55.200Z"
+  "coletadoEm": "2026-12-22T22:33:56.691Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7121,7 +7147,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:56.945Z"
+  "coletadoEm": "2026-12-22T22:33:58.333Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7147,7 +7173,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:03:58.575Z"
+  "coletadoEm": "2026-12-22T22:34:00.066Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7173,7 +7199,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:00.266Z"
+  "coletadoEm": "2026-12-22T22:34:02.011Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7199,7 +7225,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:01.878Z"
+  "coletadoEm": "2026-12-22T22:34:03.678Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7225,7 +7251,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:03.519Z"
+  "coletadoEm": "2026-12-22T22:34:05.384Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7249,7 +7275,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:05.155Z"
+  "coletadoEm": "2026-12-22T22:34:07.019Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7275,7 +7301,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:06.750Z"
+  "coletadoEm": "2026-12-22T22:34:08.631Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7301,7 +7327,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:08.446Z"
+  "coletadoEm": "2026-12-22T22:34:10.290Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7327,7 +7353,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:10.134Z"
+  "coletadoEm": "2026-12-22T22:34:11.935Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7353,7 +7379,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:11.869Z"
+  "coletadoEm": "2026-12-22T22:34:13.587Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7379,7 +7405,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:13.478Z"
+  "coletadoEm": "2026-12-22T22:34:15.223Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7395,7 +7421,7 @@
    "Scooter Elétrica",
    "Até 1000W"
   ],
-  "preco": 4560,
+  "preco": 4190.9,
   "de": null,
   "url": "https://www.kabum.com.br/produto/1092081/bicicleta-scooter-eletrica-basket-wx-03-wehawk-800w-bat-48v-20ah-litio",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1092081/large/Bicicleta-El-trica-Basket-Wx-03-Wehawk-800w-Bat-L-tio-48v-20ah_1796127814.jpg",
@@ -7405,7 +7431,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:15.303Z"
+  "coletadoEm": "2026-12-22T22:34:16.855Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7421,7 +7447,7 @@
    "Scooter Elétrica",
    "Até 1000W"
   ],
-  "preco": 11096.3,
+  "preco": 11738.9,
   "de": null,
   "url": "https://www.kabum.com.br/produto/1095512/scooter-eletrica-speed-800w-freio-a-disco-ecoflash",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1095512/large/Scooter-El-trica-Speed-800w-Freio-A-Disco-Ecoflash_1795799314.jpg",
@@ -7431,7 +7457,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:17.350Z"
+  "coletadoEm": "2026-12-22T22:34:18.579Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7457,7 +7483,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:19.252Z"
+  "coletadoEm": "2026-12-22T22:34:20.206Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7473,7 +7499,7 @@
    "Scooter Elétrica",
    "Até 1000W"
   ],
-  "preco": 5229.9,
+  "preco": 4190.9,
   "de": null,
   "url": "https://www.kabum.com.br/produto/1096506/bicicleta-eletrica-basket-wx-03-wehawk-800w-bat-litio-48v-20ah",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1096506/large/Bicicleta-El-trica-Basket-Wx-03-Wehawk-800w-Bat-L-tio-48v-20ah_1796128116.jpg",
@@ -7483,7 +7509,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:20.904Z"
+  "coletadoEm": "2026-12-22T22:34:21.841Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7499,7 +7525,7 @@
    "Scooter Elétrica",
    "Até 1000W"
   ],
-  "preco": 5229.9,
+  "preco": 4190.9,
   "de": null,
   "url": "https://www.kabum.com.br/produto/1096507/bicicleta-eletrica-basket-wx-03-wehawk-800w-bat-litio-48v-20ah",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1096507/large/Bicicleta-El-trica-Basket-Wx-03-Wehawk-800w-Bat-L-tio-48v-20ah_1796128115.jpg",
@@ -7509,7 +7535,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:22.665Z"
+  "coletadoEm": "2026-12-22T22:34:23.502Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7525,7 +7551,7 @@
    "Scooter Elétrica",
    "Até 1000W"
   ],
-  "preco": 4600,
+  "preco": 4190.9,
   "de": null,
   "url": "https://www.kabum.com.br/produto/1097273/bicicleta-eletrica-basket-wx-03-wehawk-800w-bat-litio-48v-20ah-branco",
   "img": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/1097273/large/Bicicleta-El-trica-Basket-Wx-03-Wehawk-800w-Bat-L-tio-48v-20ah-Branco_1796749727.jpg",
@@ -7535,7 +7561,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:24.351Z"
+  "coletadoEm": "2026-12-22T22:34:25.199Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7561,7 +7587,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:25.988Z"
+  "coletadoEm": "2026-12-22T22:34:26.835Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7587,7 +7613,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:27.644Z"
+  "coletadoEm": "2026-12-22T22:34:28.462Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7613,7 +7639,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:29.274Z"
+  "coletadoEm": "2026-12-22T22:34:31.546Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7639,7 +7665,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:31.048Z"
+  "coletadoEm": "2026-12-22T22:34:33.241Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7665,7 +7691,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:32.776Z"
+  "coletadoEm": "2026-12-22T22:34:34.858Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7691,7 +7717,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:34.482Z"
+  "coletadoEm": "2026-12-22T22:34:36.492Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7717,7 +7743,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:36.133Z"
+  "coletadoEm": "2026-12-22T22:34:38.141Z"
  },
  {
   "fonte": "sitemap-kabum",
@@ -7743,6 +7769,6 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2026-12-22T13:04:37.784Z"
+  "coletadoEm": "2026-12-22T22:34:39.788Z"
  }
 ]
