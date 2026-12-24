@@ -492,31 +492,6 @@
  {
   "fonte": "sitemap-decathlon",
   "loja": "Decathlon",
-  "titulo": "Bola de Basquete Spalding Varsity TF-150 FIBA",
-  "ean": null,
-  "marca": "Spalding",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Equipamentos",
-  "caminhoLoja": [
-   "Equipamentos",
-   "Bolas de Futebol e Society"
-  ],
-  "preco": 152.92,
-  "de": null,
-  "url": "https://www.decathlon.com.br/bola-de-basquete-spalding-varsity-tf-150-fiba-2145460889/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/176482929/17582226747844.jpg?v=639131758988130000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-24T12:46:10.820Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
   "titulo": "Camiseta Hurley Mini Icon SM27 Masculina Branco",
   "ean": "7900235455190",
   "marca": "Hurley",
@@ -2764,32 +2739,6 @@
   },
   "disponivel": true,
   "coletadoEm": "2026-12-24T12:50:42.600Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "M0chila Joma Cruzeiro Diamond II",
-  "ean": "9997184445097",
-  "marca": "JOMA",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Acessórios",
-  "caminhoLoja": [
-   "Acessórios",
-   "Apoio",
-   "Coletes e Mochilas de Hidratação"
-  ],
-  "preco": 389.9,
-  "de": 1437.44,
-  "url": "https://www.decathlon.com.br/m0chila-joma-cruzeiro-diamond-ii-2146075063/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183547788/17963255851656.jpg?v=639330068036500000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-24T12:50:45.534Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7003,32 +6952,6 @@
  {
   "fonte": "sitemap-decathlon",
   "loja": "Decathlon",
-  "titulo": "Camisa Masculina Umbro Gridlines",
-  "ean": "7909527589490",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisas"
-  ],
-  "preco": 66.49,
-  "de": 99.99,
-  "url": "https://www.decathlon.com.br/camisa-masculina-umbro-gridlines-2145462086/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/143124989/16962749456711.jpg?v=638539936976270000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-24T12:59:09.531Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
   "titulo": "Boné Hurley Aba Curva One&Only WT26 Bege",
   "ean": "7900235348645",
   "marca": "Hurley",
@@ -7751,5 +7674,6949 @@
   },
   "disponivel": true,
   "coletadoEm": "2026-12-24T13:00:41.224Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Poker M/L Térmica Skin Basic 4 Unissex 04415-PT",
+  "ean": "7894187639985",
+  "marca": "POKER",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 99.9,
+  "de": 119.9,
+  "url": "https://www.decathlon.com.br/camiseta-poker-m-l-termica-skin-basic-4-unissex-04415-pt-2145637609/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/142812698/17178351112206.jpg?v=638539047659130000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:11:36.108Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Jaqueta Salomon Outline Insulated HD Preta Feminina",
+  "ean": null,
+  "marca": "SALOMON",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Jaquetas"
+  ],
+  "preco": 1110,
+  "de": null,
+  "url": "https://www.decathlon.com.br/jaqueta-salomon-outline-insulated-hd-preta-feminina-2145638138/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/142855158/17177044428420.jpg?v=638539150827500000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:11:38.925Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom de Treino Feminino Rival Fleece Hoodie",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 194.99,
+  "de": 299.99,
+  "url": "https://www.decathlon.com.br/moletom-de-treino-feminino-rival-fleece-hoodie-2145638140/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/142865239/17174924461924.jpg?v=638539200463070000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:11:41.782Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calção Esportivo de Futebol Modelo Pop",
+  "ean": null,
+  "marca": "TRB",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 18.9,
+  "de": 24.28,
+  "url": "https://www.decathlon.com.br/calcao-esportivo-de-futebol-modelo-pop-2145638141/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/142865265/17183232689702.jpg?v=638539200931770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:11:44.993Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Rede Tênis de Mesa Ping Pong Retrátil Vollo",
+  "ean": "7898511357163",
+  "marca": "Vollo",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 104.92,
+  "de": 113.32,
+  "url": "https://www.decathlon.com.br/rede-tenis-de-mesa-ping-pong-retratil-vollo-2145638224/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/143151324/17177904017566.jpg?v=638539958810000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:11:47.470Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calção Masculino Umbro Legacy",
+  "ean": "7909943332953",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 47.49,
+  "de": 69.99,
+  "url": "https://www.decathlon.com.br/calcao-masculino-umbro-legacy-2145638253/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/143344761/17176132854991.jpg?v=638540658596470000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:11:50.632Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Rede de Vôlei 2 Faixas Sintéticas - Master",
+  "ean": null,
+  "marca": "Master",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Redes"
+  ],
+  "preco": 121.72,
+  "de": null,
+  "url": "https://www.decathlon.com.br/rede-de-volei-2-faixas-sinteticas---master-2145638394/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/143348812/17177866651784.jpg?v=638540660333300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:11:53.381Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Rede de Futebol Campo Master Rede Fio 4mm Seda",
+  "ean": "7898007931976",
+  "marca": "Master Rede",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Redes"
+  ],
+  "preco": 634.12,
+  "de": null,
+  "url": "https://www.decathlon.com.br/rede-de-futebol-campo-master-rede-fio-4mm-seda-2145638384/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/143348225/17177866680311.jpg?v=638540660263630000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:11:56.673Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Rede Futebol Society Tradicional 5M Fio 4MM Master Rede",
+  "ean": "7898007932133",
+  "marca": "Master Rede",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Redes"
+  ],
+  "preco": 541.72,
+  "de": null,
+  "url": "https://www.decathlon.com.br/rede-futebol-society-tradicional-5m-fio-4mm-master-rede-2145638397/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/143348918/17177866652736.jpg?v=638540660344370000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:11:59.637Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom Olympikus",
+  "ean": "7894756901468",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 109.99,
+  "de": 219.99,
+  "url": "https://www.decathlon.com.br/moletom-olympikus-2145638710/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/143410344/17178127249874.jpg?v=638540802821470000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:02.938Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom Element Canguru Vertical 280G Plus Size Preto",
+  "ean": "7909846382901",
+  "marca": "Element",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 330.3,
+  "de": 459,
+  "url": "https://www.decathlon.com.br/moletom-element-canguru-vertical-280g-plus-size-preto-2145639120/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/143447414/17164660110616.jpg?v=638540876430400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:05.671Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Boné Unisex Umbro Treino Clubes 2024 Sport",
+  "ean": "7909943423965",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Boné, chapeu e viseira"
+  ],
+  "preco": 94.99,
+  "de": 99.99,
+  "url": "https://www.decathlon.com.br/bone-unisex-umbro-treino-clubes-2024-sport-2145639292/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/143611457/17176130714581.jpg?v=638541522457070000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:08.836Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Kit Super Band Elásticos Extensor Power Médio + Extra Forte",
+  "ean": "0602168936131",
+  "marca": "Yangfit",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Elásticos"
+  ],
+  "preco": 188.43,
+  "de": null,
+  "url": "https://www.decathlon.com.br/kit-super-band-elasticos-extensor-power-medio---extra-forte-2145639312/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169959924/17581321981684.jpg?v=638937306190670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:11.670Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Shorts Feminino Umbro Futevolei Double Color",
+  "ean": "7893419291410",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 56.99,
+  "de": 119.99,
+  "url": "https://www.decathlon.com.br/shorts-feminino-umbro-futevolei-double-color-2145639497/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170873311/17176123941302.jpg?v=638962459135130000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:14.421Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola Iniciação de Borracha Magussy Tamanho 14",
+  "ean": "7898579510180",
+  "marca": "Magussy",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bolas de Futebol e Society"
+  ],
+  "preco": 50.32,
+  "de": 52.84,
+  "url": "https://www.decathlon.com.br/bola-iniciacao-de-borracha-magussy-tamanho-14-2145639523/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/143913256/17177866655416.jpg?v=638542459824070000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:17.025Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola Medicine Magussy Borracha 4Kg Azul",
+  "ean": null,
+  "marca": "Magussy",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bolas de Futebol e Society"
+  ],
+  "preco": 125.92,
+  "de": 134.32,
+  "url": "https://www.decathlon.com.br/bola-medicine-magussy-borracha-4kg-azul-2145639527/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/143913303/17177904041366.jpg?v=638542459831000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:19.997Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Rede De Tênis Competição Com 04 Faixas Fio 4mm RT-L4-4 - Master Redes",
+  "ean": "7898007934052",
+  "marca": "Master Rede",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 1113.76,
+  "de": null,
+  "url": "https://www.decathlon.com.br/rede-de-tenis-competicao-com-04-faixas-fio-4mm-rt-l4-4---master-redes-2145639530/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/143913386/17177866732025.jpg?v=638542459843430000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:23.547Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Shoulder Bag Billabong Looper WT24 Preto",
+  "ean": "7909846411946",
+  "marca": "Billabong",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Mochilas"
+  ],
+  "preco": 207,
+  "de": 288,
+  "url": "https://www.decathlon.com.br/shoulder-bag-billabong-looper-wt24-preto-2145639723/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/143947708/17114565518497.jpg?v=638542532867670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:26.840Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Óculos Natação Poker Symi Júnior Ultra",
+  "ean": "7894187476764",
+  "marca": "POKER",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Óculos de Sol"
+  ],
+  "preco": 47.4,
+  "de": 56.9,
+  "url": "https://www.decathlon.com.br/oculos-natacao-poker-symi-junior-ultra-2145639729/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/143956764/17180277940227.jpg?v=638542534028300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:29.542Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Luva Goleiro Umbro Formation Jr",
+  "ean": "7909943366682",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Luvas"
+  ],
+  "preco": 119.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/luva-goleiro-umbro-formation-jr-2145639733/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/143956831/17178345872767.jpg?v=638542534052930000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:32.778Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola De Campo Penalty Brasil 70 Pro Xxiii",
+  "ean": "7909342615794",
+  "marca": "Penalty",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bolas de Futebol e Society"
+  ],
+  "preco": 200.59,
+  "de": 212.49,
+  "url": "https://www.decathlon.com.br/bola-de-campo-penalty-brasil-70-pro-xxiii-2145639755/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/173757377/17582153574684.jpg?v=639046190334770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:37.173Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Recortes Olympikus Feminina",
+  "ean": "7894929772550",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 99.99,
+  "de": 139.99,
+  "url": "https://www.decathlon.com.br/camiseta-recortes-olympikus-feminina-2145639764/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170042584/17581440628866.jpg?v=638937408783900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:40.529Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Rede de Vôlei 1 Faixa Sintética - Master",
+  "ean": null,
+  "marca": "Master",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Redes"
+  ],
+  "preco": 92.32,
+  "de": 100.72,
+  "url": "https://www.decathlon.com.br/rede-de-volei-1-faixa-sintetica---master-2145639983/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/144452896/17177866634175.jpg?v=638544189404370000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:46.377Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Rede Futebol De Salão Tradicional Fio 2,5MM Master Rede",
+  "ean": "7898007932034",
+  "marca": "Master Rede",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Redes"
+  ],
+  "preco": 151.12,
+  "de": 159.52,
+  "url": "https://www.decathlon.com.br/rede-futebol-de-salao-tradicional-fio-25mm-master-rede-2145639982/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/144452890/17177866637427.jpg?v=638544189402500000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:49.131Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bermuda Masculina Olympikus Treino 7M OIMWT24320",
+  "ean": "7893659635968",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 103.9,
+  "de": 144.9,
+  "url": "https://www.decathlon.com.br/bermuda-masculina-olympikus-treino-7m-oimwt24320-2145640676/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/145354092/17169264849751.jpg?v=638546924798000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:52.354Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Reebok LX2200 Masculino Vinho",
+  "ean": null,
+  "marca": "Reebok",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 377.1,
+  "de": 524,
+  "url": "https://www.decathlon.com.br/tenis-reebok-lx2200-masculino-vinho-2145641108/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/144681054/17151779322530.jpg?v=638544917192000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:56.117Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Hurley O&O Solid WT24 Masculina Mescla Preto",
+  "ean": "7909738834150",
+  "marca": "Hurley",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 103.5,
+  "de": 144,
+  "url": "https://www.decathlon.com.br/camiseta-hurley-o-o-solid-wt24-masculina-mescla-preto-2145640893/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/144680267/17182853924933.jpg?v=638544916834830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:12:59.262Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom Volcom Canguru Signature WT24 Masculino Preto",
+  "ean": "7909738817467",
+  "marca": "Volcom",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 235.8,
+  "de": 327,
+  "url": "https://www.decathlon.com.br/moletom-volcom-canguru-signature-wt24-masculino-preto-2145641008/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/144680652/17176790794512.jpg?v=638544916981130000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:02.511Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Lost Angry Smurf WT24 Masculina Preto",
+  "ean": "7908607775495",
+  "marca": "Lost",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 169.2,
+  "de": 236,
+  "url": "https://www.decathlon.com.br/camiseta-lost-angry-smurf-wt24-masculina-preto-2145640934/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/144680391/17174376886629.jpg?v=638544916873400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:06.542Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Quiksilver Transfer Square WT24 Masculina Preto",
+  "ean": "7909846420801",
+  "marca": "Quiksilver",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 99,
+  "de": 137,
+  "url": "https://www.decathlon.com.br/camiseta-quiksilver-transfer-square-wt24-masculina-preto-2145641109/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/145288777/17098179598183.jpg?v=638546709713470000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:09.483Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Hurley Bedrock SM24 Masculina Mescla Preto",
+  "ean": "7909738768660",
+  "marca": "Hurley",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 131.4,
+  "de": 183,
+  "url": "https://www.decathlon.com.br/camiseta-hurley-bedrock-sm24-masculina-mescla-preto-2145641032/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/144879617/17068012553468.jpg?v=638545493368200000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:12.753Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Kit com 5 Medalhas 50mm - Piazza",
+  "ean": null,
+  "marca": "Piazza",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Troféus e Medalhas"
+  ],
+  "preco": 29.32,
+  "de": 33.52,
+  "url": "https://www.decathlon.com.br/kit-com-5-medalhas-50mm---piazza-2145641147/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/144682409/17177941424879.jpg?v=638544923160470000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:15.550Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Joelheira N1 Sport Pro com haste Lateral e Gel - 01 Unidade Cinza e Azul",
+  "ean": null,
+  "marca": "N1sport",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Joelheiras"
+  ],
+  "preco": 297.42,
+  "de": 349.9,
+  "url": "https://www.decathlon.com.br/joelheira-n1-sport-pro-com-haste-lateral-e-gel-cinza-e-azul-2145641591/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/144717637/17186477458304.jpg?v=638544997869800000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:18.716Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Campo de Futebol de Botão 1,27x0,84m com Maleta com 2 times completos - KLOPF 10294030",
+  "ean": "7895225225450",
+  "marca": "KLOPF",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Mesas de jogos"
+  ],
+  "preco": 519,
+  "de": 562,
+  "url": "https://www.decathlon.com.br/campo-de-futebol-de-botao-2-times-e-maleta-klopf-10294030-2145641588/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/160852414/17256306488777.jpg?v=639087505206300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:21.712Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola De Campo Penalty Brasil 70 Pro Xxiii",
+  "ean": "7909342615794",
+  "marca": "Penalty",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bolas de Futebol e Society"
+  ],
+  "preco": 188.92,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bola-de-campo-penalty-brasil-70-pro-xxiii-2145641606/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/144746782/17184002826805.jpg?v=638545121680900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:25.186Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Clic",
+  "ean": "7893659903685",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 259.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-clic-2145641796/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/171436474/17183091286969.jpg?v=638981201971630000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:28.443Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Mormaii Urban College Masculino",
+  "ean": "7909434769558",
+  "marca": "MORMAII",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 128.9,
+  "de": 179.9,
+  "url": "https://www.decathlon.com.br/tenis-mormaii-urban-college-masculino-2145642232/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/144982881/17177079890891.jpg?v=638545724167700000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:32.733Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Futsal Umbro Pro 5 Bump Club Masculina",
+  "ean": "7909946297044",
+  "marca": "&Joy",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 335.9,
+  "de": 469.9,
+  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-pro-5-bump-club-masculina-2145642265/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/172332033/17648410554768.jpg?v=639004380333970000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:36.043Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Sunga Boxer Puma Masculina - Marinho",
+  "ean": "7891290837093",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Íntimas",
+   "Sungas"
+  ],
+  "preco": 104.4,
+  "de": 113.9,
+  "url": "https://www.decathlon.com.br/sunga-boxer-puma-masculina---marinho-2145558736/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/114275899/16683542393264.jpg?v=638445562005530000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:41.918Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Fila Funny Infantil",
+  "ean": "7909527484566",
+  "marca": "Fila",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 156.66,
+  "de": 189.9,
+  "url": "https://www.decathlon.com.br/tenis-fila-funny-infantil-2145558769/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/114306552/16683192822738.jpg?v=638445676971300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:45.098Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Fila Racer Carbon Tri Feminino",
+  "ean": "7909527953550",
+  "marca": "Fila",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 469.9,
+  "de": 999.9,
+  "url": "https://www.decathlon.com.br/tenis-fila-racer-carbon-tri-feminino-2145558794/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/114310388/16809045402471.jpg?v=638445685247300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:48.455Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Dray Marvel Homem-Aranha Infantil",
+  "ean": "7908528175305",
+  "marca": "Dray",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 113.9,
+  "de": 151.9,
+  "url": "https://www.decathlon.com.br/tenis-dray-marvel-homem-aranha-infantil-2145558844/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/114310761/16841302918744.jpg?v=638445687349430000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:51.996Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Dray Marvel Homem-Aranha Juvenil",
+  "ean": "7890714308362",
+  "marca": "Dray",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 75.9,
+  "de": 123.4,
+  "url": "https://www.decathlon.com.br/tenis-dray-marvel-homem-aranha-juvenil-2145558845/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/114333330/16708328095669.jpg?v=638445697409030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:55.056Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Dray Marvel Homem-Aranha Infantil",
+  "ean": "7890714417514",
+  "marca": "Dray",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 123.4,
+  "de": 142.4,
+  "url": "https://www.decathlon.com.br/tenis-dray-marvel-homem-aranha-infantil-2145558846/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/114310792/16783107024375.jpg?v=638445687790500000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:13:58.559Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola Futevôlei Penalty Altinha XXI - Amarelo e Preto",
+  "ean": "7909342534682",
+  "marca": "Penalty",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bolas de Futebol e Society"
+  ],
+  "preco": 294.4,
+  "de": 313.4,
+  "url": "https://www.decathlon.com.br/bola-futevolei-penalty-altinha-xxi---amarelo-e-preto-2145558941/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116316236/16769195424580.jpg?v=638452520038830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:14:04.036Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola de Basquete Spalding Lay-Up",
+  "ean": null,
+  "marca": "Spalding",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bolas de Futebol e Society"
+  ],
+  "preco": 142.4,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bola-de-basquete-spalding-lay-up-2145558986/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116317147/16770600698085.jpg?v=638452524731400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:14:16.223Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola de Tênis de Mesa Fort 2 Estrelas - Pack com 06 Bolas Laranja",
+  "ean": "7898697521938",
+  "marca": "FORT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bolas de Futebol e Society"
+  ],
+  "preco": 25.42,
+  "de": 39.9,
+  "url": "https://www.decathlon.com.br/bola-de-tenis-de-mesa-fort-2-estrelas---pack-com-06-bolas-laranja-2145559065/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116601016/17090667318401.jpg?v=638453334907170000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:14:21.935Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola Campo Penalty Brasil 70 Pro XXIII",
+  "ean": "7909342615794",
+  "marca": "Penalty",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bolas de Futebol e Society"
+  ],
+  "preco": 227.9,
+  "de": 265.9,
+  "url": "https://www.decathlon.com.br/bola-campo-penalty-brasil-70-pro-xxiii-2145559980/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116613896/17081671145884.jpg?v=638453394036470000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:14:24.979Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Meião Penalty Fut Matís Infantil",
+  "ean": "7909342628787",
+  "marca": "Penalty",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Meias",
+   "Meiões"
+  ],
+  "preco": 19.86,
+  "de": 23.66,
+  "url": "https://www.decathlon.com.br/meiao-penalty-fut-matis-infantil-2145560009/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116614491/17086808620025.jpg?v=638453394582030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:14:28.632Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Regata Hurley Icon SM24 Masculina Laranja",
+  "ean": "7909738772056",
+  "marca": "Hurley",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Regatas"
+  ],
+  "preco": 108,
+  "de": 150,
+  "url": "https://www.decathlon.com.br/regata-hurley-icon-sm24-masculina-laranja-2145560401/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/119178659/17068041780040.jpg?v=638460816594000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:14:33.853Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Hurley Aloha Box SM24 Masculina Preto",
+  "ean": "7909738768141",
+  "marca": "Hurley",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 122.4,
+  "de": 170,
+  "url": "https://www.decathlon.com.br/camiseta-hurley-aloha-box-sm24-masculina-preto-2145560282/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116635449/16966181884125.jpg?v=638453398268270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:14:36.675Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Rip Curl Vintage Search SM24 Masculina Dark Grey",
+  "ean": "7908680906878",
+  "marca": "Rip Curl",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 136.8,
+  "de": 190,
+  "url": "https://www.decathlon.com.br/camiseta-rip-curl-vintage-search-sm24-masculina-dark-grey-2145560398/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116636357/17068023660699.jpg?v=638453398547900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:14:39.605Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bermuda Hurley Dragon 18\" WT23 Masculina Preto",
+  "ean": "7909738636075",
+  "marca": "Hurley",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 207,
+  "de": 288,
+  "url": "https://www.decathlon.com.br/bermuda-hurley-dragon-18--wt23-masculina-preto-2145560344/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116642438/17067998311694.jpg?v=638453401048270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:14:42.910Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Regata Lost New Sheep SM24 Masculina Branco",
+  "ean": "7908607714074",
+  "marca": "Lost",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Regatas"
+  ],
+  "preco": 117.9,
+  "de": 163,
+  "url": "https://www.decathlon.com.br/regata-lost-new-sheep-sm24-masculina-branco-2145560549/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/117449996/17068043050730.jpg?v=638455341642830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:14:46.802Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Regata DC Shoes Circle Star SM24 Masculina Preto",
+  "ean": "7909846302312",
+  "marca": "DC Shoes",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Regatas"
+  ],
+  "preco": 103.5,
+  "de": 144,
+  "url": "https://www.decathlon.com.br/regata-dc-shoes-circle-star-sm24-masculina-preto-2145560594/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/117419029/17068038762961.jpg?v=638455269723570000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:14:50.164Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Regata Hurley Chrome SM24 Masculina Preto",
+  "ean": "7909738773077",
+  "marca": "Hurley",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Regatas"
+  ],
+  "preco": 112.5,
+  "de": 157,
+  "url": "https://www.decathlon.com.br/regata-hurley-chrome-sm24-masculina-preto-2145560675/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/117479703/17068040511388.jpg?v=638455414296900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:14:53.200Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Quiksilver Embroidery Colors WT24 Masculina Verde",
+  "ean": "7909846417931",
+  "marca": "Quiksilver",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 112.5,
+  "de": 157,
+  "url": "https://www.decathlon.com.br/camiseta-quiksilver-embroidery-colors-wt24-masculina-verde-2145560435/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116636650/17086977046630.jpg?v=638453398659000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:14:56.761Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Volcom Osmosis SM24 Masculina Amarelo",
+  "ean": "7909738730889",
+  "marca": "Volcom",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 112.5,
+  "de": 157,
+  "url": "https://www.decathlon.com.br/camiseta-volcom-osmosis-sm24-masculina-amarelo-2145560481/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/117156197/17068026353442.jpg?v=638454767661700000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:14:59.944Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta RVCA TC Heads SM24 Masculina Branco",
+  "ean": "7909846349553",
+  "marca": "RVCA",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 122.4,
+  "de": 170,
+  "url": "https://www.decathlon.com.br/camiseta-rvca-tc-heads-sm24-masculina-branco-2145560445/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116636758/17068023766349.jpg?v=638453398681130000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:03.256Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Billabong Crayon Wave II SM24 Masculina Branco",
+  "ean": "7909846333545",
+  "marca": "Billabong",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 112.5,
+  "de": 157,
+  "url": "https://www.decathlon.com.br/camiseta-billabong-crayon-wave-ii-sm24-masculina-branco-2145560563/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116638074/17068007682599.jpg?v=638453399042100000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:05.986Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta RVCA Leave Behind SM24 Masculina Mostarda",
+  "ean": "7909846349126",
+  "marca": "RVCA",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 112.5,
+  "de": 157,
+  "url": "https://www.decathlon.com.br/camiseta-rvca-leave-behind-sm24-masculina-mostarda-2145560741/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/117419193/16966173719491.jpg?v=638455269753700000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:09.104Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Regata Hurley Bedrock SM24 Masculina Preto",
+  "ean": "7909738772490",
+  "marca": "Hurley",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Regatas"
+  ],
+  "preco": 112.5,
+  "de": 157,
+  "url": "https://www.decathlon.com.br/regata-hurley-bedrock-sm24-masculina-preto-2145560671/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/117425704/17068039887521.jpg?v=638455270406600000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:12.555Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bermuda Quiksilver Chino After Surf SM24 Verde Militar",
+  "ean": "7909846327513",
+  "marca": "Quiksilver",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 235.8,
+  "de": 327,
+  "url": "https://www.decathlon.com.br/bermuda-quiksilver-chino-after-surf-sm24-verde-militar-2145560763/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/117428760/17037360767404.jpg?v=638455271098770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:14.354Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Aparelho Remador Gallant Elite (GRs02HHdA-Cz)",
+  "ean": "7898648178594",
+  "marca": "Gallant",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Aparelhos de tonificação"
+  ],
+  "preco": 830,
+  "de": null,
+  "url": "https://www.decathlon.com.br/aparelho-remador-gallant-elite--grs02hhda-cz--2145560862/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116645725/17055036358950.jpg?v=638453403125170000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:17.405Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola de Tênis Dunlop Stage 1 Verde Pack com 03 Tubos",
+  "ean": null,
+  "marca": "Dunlop",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bolas de Futebol e Society"
+  ],
+  "preco": 222.11,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bola-de-tenis-dunlop-stage-1-verde-pack-com-03-tubos-2145560912/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116652979/17074179340644.jpg?v=638453442910330000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:20.421Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis de Corrida Unissex Under Armour HOVR Phantom 3 SE",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 1159.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/tenis-de-corrida-unissex-under-armour-hovr-phantom-3-se-2145561302/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116680883/17084714738063.jpg?v=638453478656270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:23.648Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Blusa de Treino Masculina Under Armour Run Everwhere",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 519.99,
+  "de": 579.99,
+  "url": "https://www.decathlon.com.br/blusa-de-treino-masculina-under-armour-run-everwhere-2145561313/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116677209/17092143038184.jpg?v=638453476546730000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:26.840Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Blusa Masculina Under Armour Rival Fleece Hoodie Big Logo",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 179.99,
+  "de": 349.99,
+  "url": "https://www.decathlon.com.br/blusa-masculina-under-armour-rival-fleece-hoodie-big-logo-2145561306/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170028153/17581417529054.jpg?v=638937385710370000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:30.264Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis de Corrida Feminino Under Armour Charged Quicker",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 389.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/tenis-de-feminino-treino-under-armour-charged-quicker-2145561411/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116685568/17084756439561.jpg?v=638453487923600000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:33.455Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calça Masculina Under Armour Unstoppable",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Calças e Leggings"
+  ],
+  "preco": 289.99,
+  "de": 599.99,
+  "url": "https://www.decathlon.com.br/calca-masculina-under-armour-unstoppable-2145561406/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116678549/17093098578105.jpg?v=638453477051300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:36.782Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis de Basquete Masculino Under Armour Curry 2 Low FloTro",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 1279.99,
+  "de": 1599.99,
+  "url": "https://www.decathlon.com.br/tenis-de-basquete-masculino-under-armour-curry-2-low-flotro-2145561409/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116678643/17066756471327.jpg?v=638453477116130000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:40.193Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Manga Longa Masculina Under Armour Train Anywhere",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 309.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/camiseta-manga-longa-masculina-under-armour-train-anywhere-2145561405/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170027051/17581415370124.jpg?v=638937383531330000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:43.379Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Faixa Fila Tennis Team Marinho",
+  "ean": "7909527878105",
+  "marca": "Fila",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Bandanas"
+  ],
+  "preco": 47.12,
+  "de": 59.9,
+  "url": "https://www.decathlon.com.br/faixa-fila-tennis-team-marinho-2145561424/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/116688974/16681036163077.jpg?v=638453524429430000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:46.668Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Masculina Umbro Twr Striker",
+  "ean": "7895470905015",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 66.4,
+  "de": 79.99,
+  "url": "https://www.decathlon.com.br/camisa-masculina-umbro-twr-striker-2145460818/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65045749/16962756475638.jpg?v=638320892404270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:49.966Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Masculina Umbro Color Pipe",
+  "ean": "7909527863071",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 75.99,
+  "de": 109.99,
+  "url": "https://www.decathlon.com.br/camisa-masculina-umbro-color-pipe-2145460822/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65045857/16962746230482.jpg?v=638320894239200000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:53.308Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bermuda Masculina Umbro Futevolei Camuflage",
+  "ean": "7909526253187",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 113.99,
+  "de": 179.99,
+  "url": "https://www.decathlon.com.br/bermuda-masculina-umbro-futevolei-camuflage-2145460824/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65045922/16962738232109.jpg?v=638320894531900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:56.154Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Ml Goleiro Masculina Umbro Gaudium",
+  "ean": "7909526912992",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 85.49,
+  "de": 139.99,
+  "url": "https://www.decathlon.com.br/camisa-ml-goleiro-masculina-umbro-gaudium-2145460820/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65045833/16962756729970.jpg?v=638320894176500000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:15:59.457Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Masculina Umbro Futevolei Graphic C.",
+  "ean": "7909526249654",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 66.49,
+  "de": 129.99,
+  "url": "https://www.decathlon.com.br/camisa-masculina-umbro-futevolei-graphic-c--2145460832/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65046053/16962748721347.jpg?v=638320895269500000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:02.339Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bermuda Masculina Umbro Futevolei Deg.",
+  "ean": "7909526286949",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 113.99,
+  "de": 159.99,
+  "url": "https://www.decathlon.com.br/bermuda-masculina-umbro-futevolei-deg--2145460833/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65046060/16962738641345.jpg?v=638320895280000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:05.497Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calção Masculino Umbro Pro 5",
+  "ean": "7909526912718",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 47.49,
+  "de": 99.99,
+  "url": "https://www.decathlon.com.br/calcao-masculino-umbro-pro-5-2145460826/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65046007/16962722217334.jpg?v=638320895055730000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:08.787Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Ml Masculina Umbro Futevolei Graphic C.",
+  "ean": "7909526113702",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 75.99,
+  "de": 149.99,
+  "url": "https://www.decathlon.com.br/camisa-ml-masculina-umbro-futevolei-graphic-c--2145460841/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65046348/16962757814478.jpg?v=638320897039930000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:11.662Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Masculina Umbro Tradicional Tape",
+  "ean": "7909943183128",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 94.99,
+  "de": 99.99,
+  "url": "https://www.decathlon.com.br/camisa-masculina-umbro-tradicional-tape-2145460842/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/167537308/16962755934191.jpg?v=638814679173700000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:14.820Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Ml Juvenil Umbro Basic Uv",
+  "ean": "7909526931054",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 66.49,
+  "de": 99.99,
+  "url": "https://www.decathlon.com.br/camisa-ml-juvenil-umbro-basic-uv-2145460846/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65046607/16962757595190.jpg?v=638320899009430000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:18.039Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Masculina Umbro Térmica Diamond Shadow",
+  "ean": "7909527979604",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 71.16,
+  "de": 119.99,
+  "url": "https://www.decathlon.com.br/camisa-masculina-umbro-termica-diamond-shadow-2145460850/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65046995/16962754471547.jpg?v=638320902296300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:21.081Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola de Basquete Spalding Varsity TF-150 FIBA",
+  "ean": null,
+  "marca": "Spalding",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bolas de Futebol e Society"
+  ],
+  "preco": 152.92,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bola-de-basquete-spalding-varsity-tf-150-fiba-2145460889/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/176482929/17582226747844.jpg?v=639131758988130000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:24.007Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Corda Kirschbaum Pro Line Evolution 17L 1.25mm Rolo com 200 Metros Azul",
+  "ean": "4035603301045",
+  "marca": "Kirschbaum",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Cordas"
+  ],
+  "preco": 849.92,
+  "de": 999.9,
+  "url": "https://www.decathlon.com.br/corda-kirschbaum-pro-line-evolution-17l-1-25mm-rolo-com-200-metros-azul-2145460925/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65173271/16953220528148.jpg?v=638321275946670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:27.204Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Corda Polyfibre Evolution 17l 1.25mm Set Individual Vermelha",
+  "ean": "4260208111533",
+  "marca": "Polyfibre",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Cordas"
+  ],
+  "preco": 56.57,
+  "de": 79.9,
+  "url": "https://www.decathlon.com.br/corda-polyfibre-evolution-17l-1-25mm-set-individual-vermelha-2145460924/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65173268/16951458714124.jpg?v=638321275946030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:30.114Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calção Masculino Umbro Set C/ Bolso",
+  "ean": "7909526911612",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 75.99,
+  "de": 109.99,
+  "url": "https://www.decathlon.com.br/calcao-masculino-umbro-set-c--bolso-2145460954/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65258820/16962722549040.jpg?v=638321726373230000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:33.274Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calção Masculino Umbro Twr Degradê",
+  "ean": "7895470742795",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 56.99,
+  "de": 99.99,
+  "url": "https://www.decathlon.com.br/calcao-masculino-umbro-twr-degrade-2145460973/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65452853/16962722777071.jpg?v=638323795185730000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:36.428Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calção Feminino Umbro Twr Double New",
+  "ean": "7909526002273",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 66.49,
+  "de": 109.99,
+  "url": "https://www.decathlon.com.br/calcao-feminino-umbro-twr-double-new-2145460979/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65288904/16962716880840.jpg?v=638321923802530000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:39.859Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Masculina Umbro Twr Striker",
+  "ean": "7909526043450",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 47.49,
+  "de": 69.99,
+  "url": "https://www.decathlon.com.br/camisa-masculina-umbro-twr-striker-2145460984/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65289005/16962753629520.jpg?v=638321923954970000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:43.274Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calção Masculino Umbro Tape Club C/ Bolso",
+  "ean": "7909527628304",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 75.99,
+  "de": 129.99,
+  "url": "https://www.decathlon.com.br/calcao-masculino-umbro-tape-club-c--bolso-2145461129/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65289793/16962722389114.jpg?v=638321924415000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:46.855Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calção Masculino Umbro Maximum Diamond C/ Bolso",
+  "ean": "7909526866097",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 94.99,
+  "de": 99.99,
+  "url": "https://www.decathlon.com.br/calcao-masculino-umbro-maximum-diamond-c--bolso-2145461141/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65373747/16962722044242.jpg?v=638322594422830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:50.463Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Ml Masculina Umbro Basic Uv",
+  "ean": "7909526800596",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 75.99,
+  "de": 119.99,
+  "url": "https://www.decathlon.com.br/camisa-ml-masculina-umbro-basic-uv-2145461313/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65290585/16962757674612.jpg?v=638321924526200000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:53.295Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Masculina Umbro Flasher",
+  "ean": "7909527718166",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 94.99,
+  "de": 99.99,
+  "url": "https://www.decathlon.com.br/camisa-masculina-umbro-flasher-2145461599/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65292178/16962748272235.jpg?v=638321924917300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:56.420Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bermuda Masculina Umbro College Motion",
+  "ean": "7909527700109",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 113.99,
+  "de": 169.99,
+  "url": "https://www.decathlon.com.br/bermuda-masculina-umbro-college-motion-2145461474/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65291335/16962737316474.jpg?v=638321924647130000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:16:59.241Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calção Feminino Umbro Club",
+  "ean": "7909527679108",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 66.49,
+  "de": 89.99,
+  "url": "https://www.decathlon.com.br/calcao-feminino-umbro-club-2145461434/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65291156/16962715710965.jpg?v=638321924613870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:02.661Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calção Feminino Umbro Club",
+  "ean": "7909527679207",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 56.99,
+  "de": 89.99,
+  "url": "https://www.decathlon.com.br/calcao-feminino-umbro-club-2145461363/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65290820/16962715821037.jpg?v=638321924557770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:05.824Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bermuda Masculina Umbro Térmica Twr Diamond New",
+  "ean": "7895470791816",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 47.49,
+  "de": 69.99,
+  "url": "https://www.decathlon.com.br/bermuda-masculina-umbro-termica-twr-diamond-new-2145461616/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65292996/16962711700585.jpg?v=638321925641000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:09.030Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calção Masculino Umbro Legend Tape",
+  "ean": "7909527702110",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 94.99,
+  "de": 99.99,
+  "url": "https://www.decathlon.com.br/calcao-masculino-umbro-legend-tape-2145461617/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65293389/16962744221287.jpg?v=638321926530370000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:11.924Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calça Masculina Umbro Gol Flex",
+  "ean": "7894193365380",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Calças e Leggings"
+  ],
+  "preco": 113.99,
+  "de": 149.99,
+  "url": "https://www.decathlon.com.br/calca-masculina-umbro-gol-flex-2145460974/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65289151/16962714159031.jpg?v=638321924224630000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:15.378Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Masculina Umbro Diamond Fragments",
+  "ean": "7909526631411",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 75.99,
+  "de": 129.99,
+  "url": "https://www.decathlon.com.br/camisa-masculina-umbro-diamond-fragments-2145461615/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65451732/16962746908804.jpg?v=638323724353870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:18.357Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Feminina Umbro Traditional Tape",
+  "ean": "7909526866202",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 104.49,
+  "de": 109.99,
+  "url": "https://www.decathlon.com.br/camisa-feminina-umbro-traditional-tape-2145461693/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65373332/16962727339701.jpg?v=638322591486300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:21.915Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bermuda Feminina Umbro Essential",
+  "ean": "7909527980815",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 75.99,
+  "de": 129.99,
+  "url": "https://www.decathlon.com.br/bermuda-feminina-umbro-essential-2145461695/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65373583/16962736503221.jpg?v=638322593371770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:25.110Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calça Masculina Umbro Térmica Diamond Essential",
+  "ean": "7909527979420",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Calças e Leggings"
+  ],
+  "preco": 85.49,
+  "de": 129.99,
+  "url": "https://www.decathlon.com.br/calca-masculina-umbro-termica-diamond-essential-2145461696/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65373602/16962743112997.jpg?v=638322593462800000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:28.515Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Feminina Umbro Traditional Tape",
+  "ean": "7909526866318",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 47.49,
+  "de": 109.99,
+  "url": "https://www.decathlon.com.br/camisa-feminina-umbro-traditional-tape-2145461694/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65373554/16962727621425.jpg?v=638322593247570000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:31.820Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Corda Polyfibre Black Venom 16L 1.30mm Preta - Set Individual",
+  "ean": "4260208110857",
+  "marca": "Polyfibre",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Cordas"
+  ],
+  "preco": 76.42,
+  "de": 89.9,
+  "url": "https://www.decathlon.com.br/corda-polyfibre-black-venom-16l-1-30mm-preta---set-individual-2145461708/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65416424/16951458263516.jpg?v=638323075574900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:34.811Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Corda Kirschbaum Helix 17L 1.25mm Set Individual Branca",
+  "ean": "4035603300567",
+  "marca": "Kirschbaum",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Cordas"
+  ],
+  "preco": 101.92,
+  "de": 119.9,
+  "url": "https://www.decathlon.com.br/corda-kirschbaum-helix-17l-1-25mm-set-individual-branca-2145461709/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65416427/16953219460291.jpg?v=638323075576600000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:37.944Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Feminina Umbro Traditional Tape",
+  "ean": "7909526866240",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 56.99,
+  "de": 109.99,
+  "url": "https://www.decathlon.com.br/camisa-feminina-umbro-traditional-tape-2145461852/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65449739/16962727433906.jpg?v=638323722937670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:42.449Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calção Feminino Umbro Club",
+  "ean": "7909527679078",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 85.49,
+  "de": 89.99,
+  "url": "https://www.decathlon.com.br/calcao-feminino-umbro-club-2145461910/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65449997/16962715639374.jpg?v=638323723002370000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:46.029Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Masculina Umbro Gridlines",
+  "ean": "7909527589490",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 66.49,
+  "de": 99.99,
+  "url": "https://www.decathlon.com.br/camisa-masculina-umbro-gridlines-2145462086/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/143124989/16962749456711.jpg?v=638539936976270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:49.145Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Mc Goleiro Masculina Umbro Gaudium",
+  "ean": "7909526912268",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 75.9,
+  "de": 79.99,
+  "url": "https://www.decathlon.com.br/camisa-mc-goleiro-masculina-umbro-gaudium-2145461957/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65450165/16962755405957.jpg?v=638323723064600000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:52.094Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Blusão Unisex Umbro D.Essential(C/Felpa)",
+  "ean": "7909527451414",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 199.49,
+  "de": 219.99,
+  "url": "https://www.decathlon.com.br/blusao-unisex-umbro-d-essential-c-felpa--2145462073/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/65450653/16962740769723.jpg?v=638323723191500000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:55.065Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola Medicine Ball Lcm 1Kg",
+  "ean": null,
+  "marca": "LCM",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Medicine Ball e Wallball"
+  ],
+  "preco": 76.42,
+  "de": 107.09,
+  "url": "https://www.decathlon.com.br/bola-medicine-ball-lcm-1kg-2145319687/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170193845/17582130716814.jpg?v=638942548017070000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:17:58.228Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bicicleta Mtb Sense One 2023 Freio Hidráulico 3x7v Shimano",
+  "ean": "7908624400769",
+  "marca": "Sense",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bicicletas"
+  ],
+  "preco": 1869,
+  "de": 2590,
+  "url": "https://www.decathlon.com.br/bicicleta-mtb-sense-one-2023-freio-hidraulico-3x7v-shimano-2145320031/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38340912/16853612573113.jpg?v=638230644811700000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:01.055Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Skechers Comfy Flex 2.0 Infantil",
+  "ean": null,
+  "marca": "SKECHERS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 193.9,
+  "de": 249.9,
+  "url": "https://www.decathlon.com.br/tenis-skechers-comfy-flex-2-0-infantil-2145320042/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38338794/16871805848441.jpg?v=638230641795800000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:05.356Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bermuda de Treino Masculina Mizuno Tennis Master 7 M Azul",
+  "ean": "7894756359665",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 149.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bermuda-de-treino-masculina-tennis-master-2145320104/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170060677/17581472931137.jpg?v=638937441008600000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:08.411Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Mormaii Urban Club Masculino",
+  "ean": "7909434537874",
+  "marca": "MORMAII",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 129.08,
+  "de": 179.9,
+  "url": "https://www.decathlon.com.br/tenis-mormaii-urban-club-masculino-2145320140/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38419834/16874654349787.jpg?v=638231164449400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:12.255Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bicicleta Spinning Roda Inércia 13Kg WCT Fitness",
+  "ean": "7899882098617",
+  "marca": "WCT FITNESS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bicicleta Spinning"
+  ],
+  "preco": 2200.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bicicleta-spinning-13kg-wct-fitness-sb04-2145320145/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38419331/16838331365308.jpg?v=638231163087100000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:13.828Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis de FutsalTopper Street - Preto",
+  "ean": null,
+  "marca": "TOPPER",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 299.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/tenis-de-futsaltopper-street---preto-2145320158/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/40220276/16874022223700.jpg?v=638239854720370000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:16.847Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Puxador Corda para Tríceps Bíceps Academia WCT Fitness",
+  "ean": "7895097963399",
+  "marca": "WCT FITNESS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Diversos"
+  ],
+  "preco": 285.23,
+  "de": 329.9,
+  "url": "https://www.decathlon.com.br/puxador-triangulo-fechado-1103-2145320423/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38436771/16838313576392.jpg?v=638231221915670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:20.642Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Caixa Térmica 49L Lakeside Coleman",
+  "ean": "7891691399312",
+  "marca": "Coleman",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Utensílios de Camping"
+  ],
+  "preco": 799.9,
+  "de": 999,
+  "url": "https://www.decathlon.com.br/caixa-termica-52qt-49l-lakeside-coleman-2145321107/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/173045155/17581321398957.jpg?v=639023751838630000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:23.855Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Kit 2 Barras de Halteres com 4 Presilhas WCT Fitness",
+  "ean": "7895098609562",
+  "marca": "WCT FITNESS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Halteres"
+  ],
+  "preco": 187.11,
+  "de": 225.9,
+  "url": "https://www.decathlon.com.br/par-de-halteres-barra-halter-com-presilhas----wct-fitness---2145321116/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38496062/16838321791685.jpg?v=638231379767670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:26.996Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Roda Abdominal Azul com Retorno WCT Fitness",
+  "ean": "7895097966949",
+  "marca": "WCT FITNESS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Abdominais e Flexões"
+  ],
+  "preco": 79.21,
+  "de": 119.9,
+  "url": "https://www.decathlon.com.br/roda-quadrupla-de-abdominal-com-retorno-2145321119/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38496346/16838313860415.jpg?v=638231380451600000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:30.239Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Aparelho Simulador de Remo Magnetico Seco Indoor Gallant (grs03hmga-pt)",
+  "ean": "7898648177672",
+  "marca": "Gallant",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Remos"
+  ],
+  "preco": 2117,
+  "de": null,
+  "url": "https://www.decathlon.com.br/aparelho-simulador-de-remo-magnetico-seco-indoor-gallant--grs03hmga-pt--2145321280/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38503358/16865820263027.jpg?v=638231412162770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:33.569Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Kit Treino Funcional Hand Grip Corda de Pular WCT Fitness",
+  "ean": "7895098609982",
+  "marca": "WCT FITNESS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Diversos"
+  ],
+  "preco": 239.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/kit-de-pilates-5004-2145321281/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/181417022/17919958790595.jpg?v=639275927233330000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:36.415Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Roda de abdominal e lombar WCT Fitness",
+  "ean": "7899908081630",
+  "marca": "WCT FITNESS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Abdominais e Flexões"
+  ],
+  "preco": 64.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/roda-de-abdominal-e-lombar-wct-fitness-2145321319/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38532417/16838327248792.jpg?v=638231493391600000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:39.413Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Plataforma Vibratória com Controle e USB WCT Fitness",
+  "ean": "7895097963207",
+  "marca": "WCT FITNESS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Aparelhos de tonificação"
+  ],
+  "preco": 2265.99,
+  "de": 2999.9,
+  "url": "https://www.decathlon.com.br/plataforma-vibratoria-220v-wct-fitness-55555009220-2145321306/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38531926/16838322998539.jpg?v=638231493333330000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:43.431Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola Basquete Spalding React TF 250 All Surface",
+  "ean": null,
+  "marca": "Spalding",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bolas de Futebol e Society"
+  ],
+  "preco": 293.16,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bola-basquete-spalding-react-tf-250-all-surface-2145321686/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/175603346/17582228929969.jpg?v=639096322379300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:45.227Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola Medicine Ball Lcm 2Kg",
+  "ean": null,
+  "marca": "LCM",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Medicine Ball e Wallball"
+  ],
+  "preco": 110.49,
+  "de": 124.09,
+  "url": "https://www.decathlon.com.br/bola-medicine-ball-lcm-2kg-2145321683/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170117675/17582130791527.jpg?v=638939085784900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:48.429Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola Medicine Ball Lcm 5Kg",
+  "ean": null,
+  "marca": "LCM",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Medicine Ball e Wallball"
+  ],
+  "preco": 186.92,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bola-medicine-ball-lcm-5kg-2145321684/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/172932843/17582130504923.jpg?v=639021000245370000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:51.681Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bermuda de Treino Masculina Mizuno Tennis Master 7 P Azul",
+  "ean": "7894756359658",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 149.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bermuda-de-treino-masculina-tennis-master-2145322152/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170060706/17581472975374.jpg?v=638937441067830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:54.724Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola de Tênis Head Championship Caixa com 24 Tubos",
+  "ean": "1007248975137",
+  "marca": "Head",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bolas de Futebol e Society"
+  ],
+  "preco": 1444.33,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bola-de-tenis-head-championship-caixa-com-24-tubos-2145322204/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38916377/16869487201981.jpg?v=638233771878670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:18:57.974Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Corda Head Velocity 17l 1.25mm Preta - Set individual",
+  "ean": "0233564890125",
+  "marca": "Head",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Cordas"
+  ],
+  "preco": 99.9,
+  "de": 129.9,
+  "url": "https://www.decathlon.com.br/corda-head-velocity-17l-1-25mm-preta---set-individual-2145322336/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38917307/16866035492011.jpg?v=638233774514300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:00.833Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Máscara Wilson para Pintura do W nas Cordas",
+  "ean": null,
+  "marca": "WILSON",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Máscaras e Snorkels"
+  ],
+  "preco": 33.92,
+  "de": 39.9,
+  "url": "https://www.decathlon.com.br/mascara-wilson-para-pintura-do-w-nas-cordas-2145322379/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38917485/16868551375691.jpg?v=638233774572870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:03.674Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Puma Carina LUX Feminino",
+  "ean": "4063696131805",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 427.4,
+  "de": null,
+  "url": "https://www.decathlon.com.br/tenis-puma-carina-lux-feminino-2145322813/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38921351/16865504241882.jpg?v=638233785205830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:07.014Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Banco de Supino Multifuncional Regulável WCT Fitness",
+  "ean": "7899905661255",
+  "marca": "WCT FITNESS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bancos e Racks de Musculação"
+  ],
+  "preco": 1243.66,
+  "de": 1349.9,
+  "url": "https://www.decathlon.com.br/banco-de-supino-regulavel-wct-fitness-2145322860/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38923805/16838327200005.jpg?v=638233792509130000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:13.078Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Raquete Tênis de Mesa Borracha com Pinos Poker Effect",
+  "ean": "7894187090229",
+  "marca": "POKER",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Raquetes"
+  ],
+  "preco": 29.15,
+  "de": 31.84,
+  "url": "https://www.decathlon.com.br/raquete-tenis-de-mesa-borracha-com-pinos-poker-effect-2145323367/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38926452/16867678461173.jpg?v=638233795884370000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:16.441Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Kit Pilates Completo com Bola Suíça, Tapete WCT Fitness",
+  "ean": "7895097962538",
+  "marca": "WCT FITNESS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Fitas e faixas"
+  ],
+  "preco": 229.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/kit-yoga-roxo--faixa-elastica-thera-band-tapete-bola-suica-e-corda-de-apoio-wct-fitness-500103---2145323558/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38942175/16838322673646.jpg?v=638233863746770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:19.858Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Running Olympikus Feminino Triunfo Evasense Tecnologia",
+  "ean": "7894929302450",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 172.9,
+  "de": 214.9,
+  "url": "https://www.decathlon.com.br/tenis-running-olympikus-feminino-triunfo-evasense-tecnologia-2145323571/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/176156202/17762737299607.jpg?v=639120753087970000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:23.036Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Short Duplo Lupo Feminino Running Malha Corrida Conforto",
+  "ean": "7909392612385",
+  "marca": "LUPO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 149.9,
+  "de": 187.9,
+  "url": "https://www.decathlon.com.br/short-duplo-lupo-feminino-running-malha-corrida-conforto-2145323574/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38953709/16681701404003.jpg?v=638233878542100000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:26.418Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bermuda Compreensão Penalty Masculina Matis Cós Elástico",
+  "ean": "7909342530431",
+  "marca": "Penalty",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 43.9,
+  "de": 78.9,
+  "url": "https://www.decathlon.com.br/bermuda-compreensao-penalty-masculina-matis-cos-elastico-2145323575/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38953895/16638686365181.jpg?v=638233879307100000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:29.558Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bermuda Meia Coxa Lupo Feminina Fitness Academia Conforto",
+  "ean": "7909392627341",
+  "marca": "LUPO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 109.9,
+  "de": 137.9,
+  "url": "https://www.decathlon.com.br/bermuda-meia-coxa-lupo-feminina-fitness-academia-conforto-2145323582/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38953793/16702474999295.jpg?v=638233878666500000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:32.754Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Peteca Pequita Soft",
+  "ean": "7898099440000",
+  "marca": "PEQUITA",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Petecas"
+  ],
+  "preco": 52.5,
+  "de": 60.06,
+  "url": "https://www.decathlon.com.br/peteca-pequita-soft-2145323689/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/38991650/16673298090880.jpg?v=638234059991570000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:35.447Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "[sav] Capa do Motor Superior Esteira de Treino Run100 Domyos Preto",
+  "ean": "3583787754139",
+  "marca": "DOMYOS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Manutenção",
+   "Manutenção e Reparos"
+  ],
+  "preco": 129.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/sav-capa-do-motor-superior-esteira-de-treino-run100-preto-preta-8580806-domyos/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/171159309/packshot-codigo-modelo-8580806.jpg?v=638971668238830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:38.736Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "[sav] Plataforma para Esteira de Treino T900a Domyos Preta",
+  "ean": "3583788122111",
+  "marca": "DOMYOS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Manutenção",
+   "Manutenção e Reparos"
+  ],
+  "preco": 379.99,
+  "de": 399.99,
+  "url": "https://www.decathlon.com.br/sav-plataforma-para-esteira-de-treino-t900a-preta-8505707-domyos/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/171159104/packshot-codigo-modelo-8505707.jpg?v=638971662230600000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:44.645Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "[sav] Rolo Trasiro para Esteira de Treino T540a Domyos Preto",
+  "ean": "3583788150152",
+  "marca": "DOMYOS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Manutenção",
+   "Manutenção e Reparos"
+  ],
+  "preco": 149.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/sav-rolo-trasiro-para-esteira-de-treino-t540a-preto-preta-8503361-domyos/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/49013593/t540a-rear-roller-no-size1.jpg?v=638276430175600000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:47.587Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "[sav] Passadeira de Esteira de Treino T900a/t900b Domyos Preta",
+  "ean": "3583788116646",
+  "marca": "DOMYOS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Manutenção",
+   "Manutenção e Reparos"
+  ],
+  "preco": 199.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/sav-passadeira-de-esteira-de-treino-t900at900b-preta-8505702-domyos/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/171159091/packshot-codigo-modelo-8505702.jpg?v=638971661910070000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:50.610Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "[sav] Rolo Trasiro para Esteira de Treino T900a Domyos Preto",
+  "ean": "3583788120940",
+  "marca": "DOMYOS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Manutenção",
+   "Manutenção e Reparos"
+  ],
+  "preco": 129.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/sav-rolo-trasiro-para-esteira-de-treino-t900a-preto-preta-8505705-domyos/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/171159100/packshot-codigo-modelo-8505705.jpg?v=638971662131470000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:53.850Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "[sav] Braço Móvel Esquerdo para Elíptico 520 de Treino Domyos Preto",
+  "ean": "3608419097009",
+  "marca": "DOMYOS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Manutenção",
+   "Manutenção e Reparos"
+  ],
+  "preco": 199.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/sav-braco-movel-esquerdo-para-eliptico-520-de-treino-preto-preta-8550437-domyos/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/171159190/packshot-codigo-modelo-8550437.jpg?v=638971664903770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:19:59.473Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Garrafa Térmica Ashland Chill AUTOSPOUT® Azul Contigo | 709ml",
+  "ean": "7891691396922",
+  "marca": "Contigo",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Coqueteleira e Squeeze"
+  ],
+  "preco": 129.9,
+  "de": 199.9,
+  "url": "https://www.decathlon.com.br/garrafa-termica-autospout-ashland-chill-2-0-710ml-inox-azul-contigo-2145218636/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169961164/17581323183049.jpg?v=638937306685630000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:20:02.552Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Caixa Térmica 142L Marine Coleman",
+  "ean": "7891691397516",
+  "marca": "Coleman",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Mochilas"
+  ],
+  "preco": 1899,
+  "de": 2099,
+  "url": "https://www.decathlon.com.br/caixa-termica-150qt-141l-marine-xtreme-coleman-2145218640/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170898572/17581248134337.jpg?v=638963107139900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:20:05.692Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Copo Térmico Luxe AUTOSEAL® Inox Contigo | 473ml",
+  "ean": "7891691010873",
+  "marca": "Contigo",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Coqueteleira e Squeeze"
+  ],
+  "preco": 159.9,
+  "de": 199.9,
+  "url": "https://www.decathlon.com.br/garrafa-termica-luxe-autoseal--473ml-inox-contigo-2145218643/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169956287/17581331319167.jpg?v=638937304718930000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:20:11.643Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Meia de Compressão 3/4 Lupo Masculina Fitness 15006",
+  "ean": "7891186280385",
+  "marca": "LUPO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Meias",
+   "Meias"
+  ],
+  "preco": 74.9,
+  "de": 83.9,
+  "url": "https://www.decathlon.com.br/meia-de-compressao-3-4-lupo-masculina-fitness-15006-2145218661/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/31505178/16747403515431.jpg?v=638180405118630000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:20:17.476Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Garrafa Térmica Inox Singulare 500ml Invicta",
+  "ean": "7891691397684",
+  "marca": "Invicta",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Coqueteleira e Squeeze"
+  ],
+  "preco": 89.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/garrafa-termica-inox-singulare-500ml-invicta-2145218932/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170894617/17581322796825.jpg?v=638962976530270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:20:25.251Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Glutamine Natural 150g Integralmedica",
+  "ean": "7896311763504",
+  "marca": "Integralmédica",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Aminoácidos",
+   "Glutamina"
+  ],
+  "preco": 34.59,
+  "de": 46.9,
+  "url": "https://www.decathlon.com.br/glutamine-natural-150g-integralmedica-2145218937/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170039907/17581437746782.jpg?v=638937405778770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:20:33.462Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Creatina 60 caps Integralmedica",
+  "ean": "7896311709083",
+  "marca": "Integralmédica",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Aminoácidos",
+   "Creatina"
+  ],
+  "preco": 28.1,
+  "de": 32,
+  "url": "https://www.decathlon.com.br/creatina-60-caps-integralmedica-2145218938/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/31516691/16824318024285.jpg?v=638180581032100000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:20:35.954Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Whey 100% Pure 1,8kg Pouch Integralmedica",
+  "ean": "7896311761746",
+  "marca": "Integralmédica",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Proteínas",
+   "Whey Protein"
+  ],
+  "preco": 375.84,
+  "de": 549.9,
+  "url": "https://www.decathlon.com.br/whey-100--pure-18kg-pouch-integralmedica-2145218940/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169954610/17581310874017.jpg?v=638937304197670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:20:38.861Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Top Alto Giro Feminino Fluxy Costa Vazada Conforto",
+  "ean": "7890171339886",
+  "marca": "Alto Giro",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Tops e Croppeds"
+  ],
+  "preco": 136.9,
+  "de": 169.9,
+  "url": "https://www.decathlon.com.br/top-alto-giro-feminino-fluxy-costa-vazada-conforto-2145218949/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/31517246/16675690626675.jpg?v=638180588249070000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:20:48.192Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Meião Juvenil Penalty Masculino Matis Algodão Cano Alto",
+  "ean": "7909342278517",
+  "marca": "Penalty",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Meias",
+   "Meias"
+  ],
+  "preco": 34.9,
+  "de": 38.9,
+  "url": "https://www.decathlon.com.br/meiao-juvenil-penalty-masculino-matis-algodao-cano-alto-2145218950/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/31517274/16773214516319.jpg?v=638180588259730000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:20:51.513Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Top Alto Giro Feminino Fluxy Costa Vazada Conforto",
+  "ean": "7890171348932",
+  "marca": "Alto Giro",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Tops e Croppeds"
+  ],
+  "preco": 145.9,
+  "de": 179.9,
+  "url": "https://www.decathlon.com.br/top-alto-giro-feminino-fluxy-costa-vazada-conforto-2145218953/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/31521474/16675690493866.jpg?v=638180660229970000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:20:54.963Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Garrafa Acrílica Alto Giro Feminina Inspiration Bico Dosador",
+  "ean": "7890171119334",
+  "marca": "Alto Giro",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Coqueteleira e Squeeze"
+  ],
+  "preco": 74.9,
+  "de": 84.9,
+  "url": "https://www.decathlon.com.br/garrafa-acrilica-alto-giro-feminina-inspiration-bico-dosador-2145218963/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/31517395/16772709331716.jpg?v=638180588293830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:20:58.141Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Short Feminino Under Armour Curto Justo Treino Academia",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 145.9,
+  "de": 179.9,
+  "url": "https://www.decathlon.com.br/short-feminino-under-armour-curto-justo-treino-academia-2145218998/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/31517570/16747618442024.jpg?v=638180588342200000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:21:01.593Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Kit 3 Pares de Meia Lupo Sport Algodão Cano Médio Lisa",
+  "ean": "7909392606773",
+  "marca": "LUPO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Meias"
+  ],
+  "preco": 44.9,
+  "de": 49.9,
+  "url": "https://www.decathlon.com.br/kit-3-pares-de-meia-lupo-sport-algodao-cano-medio-lisa-2145219009/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/180174740/17876854279187.jpg?v=639251311232770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:21:04.815Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Creatina 1kg Integralmedica",
+  "ean": "7896311766901",
+  "marca": "Integralmédica",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Aminoácidos",
+   "Creatina"
+  ],
+  "preco": 160.8,
+  "de": 209,
+  "url": "https://www.decathlon.com.br/creatina-1kg-integralmedica-2145219138/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169963726/17581329941991.jpg?v=638937308732400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:21:07.449Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Boné Penalty Beach Tennis Proteção UV Unissex",
+  "ean": "7909342564061",
+  "marca": "Penalty",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Boné, chapeu e viseira"
+  ],
+  "preco": 56.9,
+  "de": 66.4,
+  "url": "https://www.decathlon.com.br/bone-penalty-beach-tennis-protecao-uv-unissex-2145219185/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/31528676/16682506304985.jpg?v=638180854461230000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:21:10.785Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Garrafa Térmica GLT Pressão 1L Branco Invicta",
+  "ean": "7891691273117",
+  "marca": "Invicta",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Coqueteleira e Squeeze"
+  ],
+  "preco": 59.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/garrafa-termica-glt-pressao-1l-branco-invicta-2145219510/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169964889/17581329943030.jpg?v=638937309266030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:21:14.014Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Garrafa Térmica Air Pot 1,8L Slim Pressão Cappuccino Invicta",
+  "ean": "7891691008108",
+  "marca": "Invicta",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Coqueteleira e Squeeze"
+  ],
+  "preco": 84.9,
+  "de": 99.9,
+  "url": "https://www.decathlon.com.br/garrafa-termica-air-pot-18l-slim-pressao-cappuccino-invicta-2145219606/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169963433/17581329507216.jpg?v=638937308592070000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:21:17.038Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Garrafa Térmica Firenze 1L Rosa Dust Invicta",
+  "ean": "7891691015076",
+  "marca": "Invicta",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Coqueteleira e Squeeze"
+  ],
+  "preco": 39.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/garrafa-termica-firenze-1l-rosa-dust-invicta-2145219597/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/169961605/17581325144814.jpg?v=638937307385930000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:21:20.136Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Meião Penalty Storm Futebol Marinho Masculino Adulto",
+  "ean": "7909342475480",
+  "marca": "Penalty",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Meias",
+   "Meiões"
+  ],
+  "preco": 29.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/meiao-penalty-storm-futebol-marinho-masculino-adulto-2146075044/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183533380/17951201731381.jpg?v=639329205541800000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:21:57.995Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bermuda Nike Challenger Preta Masculino Adulto Leve",
+  "ean": null,
+  "marca": "NIKE",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 249.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bermuda-nike-challenger-preta-masculino-adulto-leve-2146075057/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183533424/17951224031974.jpg?v=639329205620000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:00.551Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Puma Electron Street Masculino",
+  "ean": "4059506226656",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 220.9,
+  "de": 325,
+  "url": "https://www.decathlon.com.br/tenis-puma-electron-street-masculino-2146075058/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183535415/17967566606422.jpg?v=639329313908130000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:04.073Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Jaqueta Feminina Impermeável 500 All Mountain Quechua Verde",
+  "ean": "3608394233157",
+  "marca": "QUECHUA",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Jaquetas"
+  ],
+  "preco": 949.99,
+  "de": 999.99,
+  "url": "https://www.decathlon.com.br/jaqueta-feminina-impermeavel-500-all-mountain-verde-8949954-quechua/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183542098/jaqueta-feminina-impermeavel-500-all-mountain-quechua-verde-pp1.jpg?v=639329699008430000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:05.872Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Jaqueta Feminina Impermeável 500 All Mountain Quechua Azul Claro",
+  "ean": "3608394233157",
+  "marca": "QUECHUA",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Jaquetas"
+  ],
+  "preco": 949.99,
+  "de": 999.99,
+  "url": "https://www.decathlon.com.br/jaqueta-feminina-impermeavel-500-all-mountain-azul-claro-8993968-quechua/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183594180/jaqueta-feminina-impermeavel-500-all-mountain-quechua-azul-claro.jpg?v=639331940029900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:08.652Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Conjunto de Raquetes de Beach Tennis BTR Open Kuikma Verde",
+  "ean": "3608393208668",
+  "marca": "KUIKMA",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Raquetes"
+  ],
+  "preco": 664.99,
+  "de": 699.99,
+  "url": "https://www.decathlon.com.br/conjunto-de-raquetes-de-beach-tennis-btr-open-verde-8957198-kuikma/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183535596/conjunto-de-raquetes-de-beach-tennis-btr-open-kuikma-verde.jpg?v=639329324747030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:11.819Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Regata Feminina de Corrida Run 500 Kiprun Lilás",
+  "ean": "3608432076838",
+  "marca": "KIPRUN",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Regatas"
+  ],
+  "preco": 79.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/regata-feminina-de-corrida-run-500-lilas-9049999-kiprun/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183535670/regata-feminina-de-corrida-run-500-kiprun-lilas.jpg?v=639329325602930000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:13.618Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chinelo Masculino Slide Street Rider Preto",
+  "ean": "7900377484010",
+  "marca": "RIDER",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chinelos"
+  ],
+  "preco": 49.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chinelo-masculino-slide-street-preto-9091319-rider/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183535722/sandalias-street-rider-com-tiras-deslizantes-preto.jpg?v=639329326334300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:15.423Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Jaqueta Feminina Impermeável 500 All Mountain Quechua Rosa",
+  "ean": "3608394233157",
+  "marca": "QUECHUA",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Jaquetas"
+  ],
+  "preco": 949.99,
+  "de": 999.99,
+  "url": "https://www.decathlon.com.br/jaqueta-feminina-impermeavel-500-all-mountain-rosa-8934235-quechua/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183535813/jaqueta-feminina-impermeavel-500-all-mountain-quechua-rosa.jpg?v=639329327759870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:17.225Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Masculina de Surf Shadows HD Preta",
+  "ean": "7900313060674",
+  "marca": "HD",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 59.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/camiseta-masculina-de-surf-shadows-preta-9102207-hd/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183535855/camiseta-masculina-de-surf-shadows-hd-preta.jpg?v=639329328380430000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:18.865Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Blusa Moletom Feminina com Capuz Quechua Cinza Mesclado",
+  "ean": "3608392686689",
+  "marca": "QUECHUA",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 249.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/blusa-moletom-feminina-com-capuz-cinza-mesclado-8934436-quechua/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183535898/moletom-feminina-com-capuz-quechua-bege.jpg?v=639329329258370000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:20.656Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Capa para Prancha de Surf 9 Olaian Listras Vermelha",
+  "ean": "3583789266081",
+  "marca": "OLAIAN",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Capas e Mantas"
+  ],
+  "preco": 99.99,
+  "de": 129.99,
+  "url": "https://www.decathlon.com.br/capa-de-surf-9-8508770-olaian/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/2320423/-capa-toalha-9--olaian-no-size1.jpg?v=639329591529300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:23.769Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Adulto de Corrida Corre Supra LV Olympikus Branco",
+  "ean": "7894756465984",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 899.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/tenis-adulto-de-corrida-corre-supra-lv-branco-9069347-olympikus/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183539061/tenis-adulto-de-corrida-corre-supra-lv-olympikus-branco-40-br1.jpg?v=639329497631670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:26.844Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Fila Court 90 Masculino",
+  "ean": "7909946473295",
+  "marca": "Fila",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 208.9,
+  "de": 300,
+  "url": "https://www.decathlon.com.br/tenis-fila-court-90-masculino-2146075060/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183543432/17967587234500.jpg?v=639329806403070000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:29.899Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Kit 2 Pares de Meias Adultas de Trilha Hike 900 Air Quechua Preta",
+  "ean": "3608392533129",
+  "marca": "QUECHUA",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Meias",
+   "Meias"
+  ],
+  "preco": 199.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/kit-2-pares-de-meias-adultas-de-trilha-hike-900-air-pretas-8930653-quechua/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183535740/kit-2-pares-de-meias-adultas-de-trilha-hike-900-air-quechua-pretas.jpg?v=639329326619230000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:33.121Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "M0chila Joma Cruzeiro Diamond II",
+  "ean": "9997184445097",
+  "marca": "JOMA",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Coletes e Mochilas de Hidratação"
+  ],
+  "preco": 389.9,
+  "de": 1437.44,
+  "url": "https://www.decathlon.com.br/m0chila-joma-cruzeiro-diamond-ii-2146075063/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183547788/17963255851656.jpg?v=639330068036500000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:36.181Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola de Iniciação Magussy Tam 12 Verde",
+  "ean": null,
+  "marca": "Magussy",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bolas de Futebol e Society"
+  ],
+  "preco": 28.48,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bola-de-iniciacao-magussy-tam-12-verde-2146075062/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183547786/17968807037091.jpg?v=639330068035270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:38.907Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Caneleira Futebol Lotto Solista",
+  "ean": "7908981012520",
+  "marca": "Lotto",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Caneleiras"
+  ],
+  "preco": 6.25,
+  "de": null,
+  "url": "https://www.decathlon.com.br/caneleira-futebol-lotto-solista-2146075068/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183547789/17967678595890.jpg?v=639330068036500000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:40.698Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola Society Penalty Se7e Ultra Fusion XXVI",
+  "ean": "7909342787972",
+  "marca": "Penalty",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bolas de Futebol e Society"
+  ],
+  "preco": 220.84,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bola-society-penalty-se7e-ultra-fusion-xxvi-2146075067/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183547806/17967078469277.jpg?v=639330068049900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:43.368Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Boné Puma Scuderia Ferrari Baseball",
+  "ean": "4069162047557",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Boné, chapeu e viseira"
+  ],
+  "preco": 223.16,
+  "de": 237.4,
+  "url": "https://www.decathlon.com.br/bone-puma-scuderia-ferrari-baseball-2146075070/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183548117/17928071050342.jpg?v=639330068561970000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:46.157Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bolsa Puma Essentials Medium Prism",
+  "ean": "4070032862033",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Bolsas"
+  ],
+  "preco": 229.9,
+  "de": 249.9,
+  "url": "https://www.decathlon.com.br/bolsa-puma-essentials-medium-prism-2146075071/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183548123/17962474479052.jpg?v=639330068572200000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:49.385Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Mochila Puma Phase II",
+  "ean": "4069156960169",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Mochilas"
+  ],
+  "preco": 159.9,
+  "de": 199.9,
+  "url": "https://www.decathlon.com.br/mochila-puma-phase-ii-2146075072/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183548128/17962598478865.jpg?v=639330068581830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:52.252Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Boné Puma Everyday Running Baseball",
+  "ean": "4070033210307",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Boné, chapeu e viseira"
+  ],
+  "preco": 149.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bone-puma-everyday-running-baseball-2146075090/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183548194/17920036879252.jpg?v=639330068611170000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:53.831Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Mochila Puma Buzz",
+  "ean": "4070032553993",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Mochilas"
+  ],
+  "preco": 313.4,
+  "de": null,
+  "url": "https://www.decathlon.com.br/mochila-puma-buzz-2146075077/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183548165/17927991278072.jpg?v=639330068594330000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:55.623Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Estojo Escolar Simples do Flamengo Xeryus 21926",
+  "ean": "7899768883276",
+  "marca": "XERYUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Caixas e Estojos"
+  ],
+  "preco": 59.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/estojo-escolar-simples-do-flamengo-xeryus-21926-2146075091/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183548388/17966916577001.jpg?v=639330068998270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:22:57.202Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola De Futebol Society Umbro Score Branco E Preto",
+  "ean": "7895470515214",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bolas de Futebol e Society"
+  ],
+  "preco": 99.95,
+  "de": 199.9,
+  "url": "https://www.decathlon.com.br/bola-de-futebol-society-umbro-score-branco-e-preto-2146075094/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183548419/17951186379823.jpg?v=639330069274100000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:00.439Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bola Penalty Campo 8 X Futebol Amarelo Cinza Termotec",
+  "ean": "7909342475893",
+  "marca": "Penalty",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Bolas de Futebol e Society"
+  ],
+  "preco": 137.94,
+  "de": 229.9,
+  "url": "https://www.decathlon.com.br/bola-penalty-campo-8-x-futebol-amarelo-cinza-termotec-2146075092/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183548409/17951194987301.jpg?v=639330069246730000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:02.902Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bermuda Nike Dri-FIT Preta Tecido Knit Para Treino",
+  "ean": null,
+  "marca": "NIKE",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 89.94,
+  "de": 149.9,
+  "url": "https://www.decathlon.com.br/bermuda-nike-dri-fit-preta-tecido-knit-para-treino-2146075093/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183548410/17951194784485.jpg?v=639330069261870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:04.694Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Infantil de Basquete Justone NBA Branca",
+  "ean": "7909088811030",
+  "marca": "NBA",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 99.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/camiseta-infantil-de-basquete-justone-branca-9098506-nba/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183594704/camiseta-infantil-de-basquete-justone-branca-nba-61.jpg?v=639331956656130000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:06.491Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Infantil de Futsal Max Control Penalty Preta",
+  "ean": "7909342865625",
+  "marca": "PENALTY",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 284.99,
+  "de": 299.99,
+  "url": "https://www.decathlon.com.br/chuteira-infantil-de-futsal-max-control-preta-9102178-penalty/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183595492/chuteira-infantil-de-futsal-max-control-preta-penalty-31-br1.jpg?v=639332012013670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:09.404Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Masculina de Futsal Max 500 Pro Penalty Azul",
+  "ean": "7909342864345",
+  "marca": "PENALTY",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 522.49,
+  "de": 549.99,
+  "url": "https://www.decathlon.com.br/chuteira-masculina-de-futsal-max-500-pro-azul-9102175-penalty/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183595796/chuteira-masculina-de-futsal-max-500-pro-penalty-azul.jpg?v=639332014885730000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:11.940Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Masculina de Futsal Max Control Pro Penalty Branca e Rosa",
+  "ean": "7909342849120",
+  "marca": "PENALTY",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 522.49,
+  "de": 549.99,
+  "url": "https://www.decathlon.com.br/chuteira-masculina-de-futsal-max-control-pro-branca-e-rosa-9102176-penalty/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183550704/chuteira-masculina-de-futsal-max-control-pro-penalty-branca-e-rosa.jpg?v=639330188693630000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:13.728Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chinelo Masculino Montreal Cartago Marrom",
+  "ean": "7900204769013",
+  "marca": "CARTAGO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chinelos"
+  ],
+  "preco": 54.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chinelo-masculino-montreal-marrom-9091320-cartago/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183550723/chinelo-masculino-montreal-cartago-marrom.jpg?v=639330188794430000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:15.530Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Brinquedo Surfista Medininha Multicolorido Sortido",
+  "ean": "7898977868050",
+  "marca": "Medininha",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Jogos de Imersão"
+  ],
+  "preco": 119.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/brinquedo-surfista-sortido-9086389-medininha/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183550733/figurinha-mini-surfista-medininha-sortida.jpg?v=639330188922930000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:17.111Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Óculos Escuros Oakley Unissex Portal Jacket Prizm Ruby",
+  "ean": "7895653355415",
+  "marca": "Oakley",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Óculos de Sol"
+  ],
+  "preco": 889.88,
+  "de": 989.9,
+  "url": "https://www.decathlon.com.br/oculos-escuros-oakley-unissex-portal-jacket-prizm-ruby-2146075095/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183551885/17950344817530.jpg?v=639330241602300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:18.906Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Skechers Max Cushioning Zirrus Feminino",
+  "ean": "0199703455733",
+  "marca": "SKECHERS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 449.9,
+  "de": 549.9,
+  "url": "https://www.decathlon.com.br/tenis-skechers-max-cushioning-zirrus-feminino-2146075096/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183552001/17974280811603.jpg?v=639330248986500000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:20.485Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Skechers Max Cushioning Zirrus Feminino",
+  "ean": "0199703455740",
+  "marca": "SKECHERS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 449.9,
+  "de": 549.9,
+  "url": "https://www.decathlon.com.br/tenis-skechers-max-cushioning-zirrus-feminino-2146075097/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183552079/17974281414376.jpg?v=639330250454400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:23.403Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bolsa Puma Pop Medium Prism",
+  "ean": "4070032992280",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Bolsas"
+  ],
+  "preco": 189.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bolsa-puma-pop-medium-prism-2146075098/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183554944/17927990412563.jpg?v=639330388852070000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:25.193Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Shoulder Bag Rip Curl No Idea Pouch SM27 Midnight",
+  "ean": "7901122152284",
+  "marca": "Rip Curl",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Shoulder Bag"
+  ],
+  "preco": 179.1,
+  "de": 249,
+  "url": "https://www.decathlon.com.br/shoulder-bag-rip-curl-no-idea-pouch-sm27-midnight-2146075099/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183557428/17968680397383.jpg?v=639330500403000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:26.770Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Olympikus T-shirt Runner Térmica Preta Feminino",
+  "ean": "7894929398989",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 129.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/camiseta-olympikus-t-shirt-runner-termica-preta-feminino-2146075127/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183558051/17973584188444.jpg?v=639330526382830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:28.349Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Skechers Max Cushioning Endeavour Feminino - 129493",
+  "ean": "0199703598003",
+  "marca": "SKECHERS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 417.9,
+  "de": 459.9,
+  "url": "https://www.decathlon.com.br/tenis-skechers-max-cushioning-endeavour-feminino---129493-2146068379/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183213329/17963230540818.jpg?v=639320103876970000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:31.308Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Skechers Go Walk Flex Feminino - 124827BR",
+  "ean": "0199252106896",
+  "marca": "SKECHERS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 290.9,
+  "de": 319.9,
+  "url": "https://www.decathlon.com.br/tenis-skechers-go-walk-flex-feminino---124827br-2146068419/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183275757/17963844297261.jpg?v=639321863991670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:34.289Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Skechers Bounder Quantarun Infantil",
+  "ean": "0199703554535",
+  "marca": "SKECHERS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 186.9,
+  "de": 205.9,
+  "url": "https://www.decathlon.com.br/tenis-skechers-bounder-quantarun-infantil-2146068422/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183214564/17964070557720.jpg?v=639320105070770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:37.284Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Skechers Go Run Consistent 2.0 Masculino",
+  "ean": "0197976525436",
+  "marca": "SKECHERS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 314.9,
+  "de": 346.9,
+  "url": "https://www.decathlon.com.br/tenis-skechers-go-run-consistent-2-0-masculino-2146068424/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183214299/17964065075779.jpg?v=639320104579170000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:40.395Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Skechers Arch Fit 2.0 Masculino",
+  "ean": "0199252104212",
+  "marca": "SKECHERS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 354.9,
+  "de": 390.9,
+  "url": "https://www.decathlon.com.br/tenis-skechers-arch-fit-2-0-masculino-2146068425/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183214335/17963890773392.jpg?v=639320104627870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:43.960Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Lance",
+  "ean": "7894756142328",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 226.9,
+  "de": 249.9,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-lance-2146068426/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183214385/17962163031560.jpg?v=639320104709270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:47.620Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Mochila Xeryus Vasco da Gama 19\" B03 Preto",
+  "ean": "7899768884334",
+  "marca": "XERYUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Mochilas"
+  ],
+  "preco": 282.6,
+  "de": 393,
+  "url": "https://www.decathlon.com.br/mochila-xeryus-vasco-da-gama-19--b03-preto-2146068430/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183214798/17963856934472.jpg?v=639320106424700000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:49.432Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Mochila Quiksilver Quik 19\" B11 Preto",
+  "ean": "7899768884594",
+  "marca": "Quiksilver",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Mochilas"
+  ],
+  "preco": 244.8,
+  "de": 341,
+  "url": "https://www.decathlon.com.br/mochila-quiksilver-quik-19--b11-preto-2146068428/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183214786/17963856811845.jpg?v=639320106420970000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:52.959Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Hoka Mach 7 Feminino Oat Milk/Alabaster",
+  "ean": null,
+  "marca": "Hoka",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 1133.09,
+  "de": 1574,
+  "url": "https://www.decathlon.com.br/tenis-hoka-mach-7-feminino-oat-milk-alabaster-2146068463/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183214916/17963858990109.jpg?v=639320106621100000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:55.787Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Hoka Mach 7 Masculino Neon Yuzu/Hoka Critrus",
+  "ean": null,
+  "marca": "Hoka",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 1133.09,
+  "de": 1574,
+  "url": "https://www.decathlon.com.br/tenis-hoka-mach-7-masculino-neon-yuzu-hoka-critrus-2146068462/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183214912/17963858009040.jpg?v=639320106548330000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:23:59.846Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Hoka Mach 7 Masculino Black/Black",
+  "ean": null,
+  "marca": "Hoka",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 1133.09,
+  "de": 1574,
+  "url": "https://www.decathlon.com.br/tenis-hoka-mach-7-masculino-black-black-2146068461/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183214905/17963857127134.jpg?v=639320106528400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:03.571Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Mochila Mormaii Para Notebook MOR-3140 20L SM27 Preto",
+  "ean": "7908915407040",
+  "marca": "MORMAII",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Mochilas"
+  ],
+  "preco": 164.7,
+  "de": 229,
+  "url": "https://www.decathlon.com.br/mochila-mormaii-para-notebook-mor-3140-20l-sm27-preto-2146068453/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183214875/17963102024070.jpg?v=639320106464400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:06.628Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Mochila Mormaii Para Notebook MOR-3108 37L SM27 Marrom",
+  "ean": "7908915406722",
+  "marca": "MORMAII",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Mochilas"
+  ],
+  "preco": 202.5,
+  "de": 282,
+  "url": "https://www.decathlon.com.br/mochila-mormaii-para-notebook-mor-3108-37l-sm27-marrom-2146068459/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183214896/17963101545832.jpg?v=639320106506300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:09.645Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bolsa de Viagem Mormaii MOR-3122 28L Preto",
+  "ean": "7908915406869",
+  "marca": "MORMAII",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Bolsas"
+  ],
+  "preco": 164.7,
+  "de": 229,
+  "url": "https://www.decathlon.com.br/bolsa-de-viagem-mormaii-mor-3122-28l-preto-2146068455/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183214874/17964036459214.jpg?v=639320106464400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:12.775Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Esportivo Caminhada Masculino",
+  "ean": "7894929816391",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 186.8,
+  "de": 349.9,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-esportivo-caminhada-masculino-2146068464/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183214972/17963931830349.jpg?v=639320106920870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:16.055Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Segunda Pele The North Face Feminina Warm Crew",
+  "ean": "7908022343170",
+  "marca": "The north face",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 459.88,
+  "de": 549.9,
+  "url": "https://www.decathlon.com.br/camiseta-segunda-pele-the-north-face-feminina-warm-crew-2146068467/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183215055/17963137405146.jpg?v=639320108041870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:19.485Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Jaqueta The North Face Masculina Canyonlands Hybrid",
+  "ean": null,
+  "marca": "The north face",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Jaquetas"
+  ],
+  "preco": 1859.88,
+  "de": 2089.9,
+  "url": "https://www.decathlon.com.br/jaqueta-the-north-face-masculina-canyonlands-hybrid-2146068472/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183215102/17963133602669.jpg?v=639320108066270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:23.125Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta The North Face Unissex Evolution Half Dome",
+  "ean": "7908022363932",
+  "marca": "The north face",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 299.88,
+  "de": 369.9,
+  "url": "https://www.decathlon.com.br/camiseta-the-north-face-unissex-evolution-half-dome-2146068473/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183215074/17963118081547.jpg?v=639320108052900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:27.233Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chapéu The North Face Unissex Horizon Convertible Brimmer",
+  "ean": null,
+  "marca": "The north face",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Boné, chapeu e viseira"
+  ],
+  "preco": 489.88,
+  "de": 549.9,
+  "url": "https://www.decathlon.com.br/chapeu-the-north-face-unissex-horizon-convertible-brimmer-2146068491/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183215182/17963103478662.jpg?v=639320108110030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:30.614Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Jaqueta The North Face Feminina Antora Rain Impermeável",
+  "ean": null,
+  "marca": "The north face",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Jaquetas"
+  ],
+  "preco": 1299.88,
+  "de": 1429.9,
+  "url": "https://www.decathlon.com.br/jaqueta-the-north-face-feminina-antora-rain-impermeavel-2146068477/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183215137/17963129173986.jpg?v=639320108093430000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:33.697Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Mochila The North Face Unissex Base Camp Fuse Box",
+  "ean": null,
+  "marca": "The north face",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Mochilas"
+  ],
+  "preco": 1299.88,
+  "de": 1429.9,
+  "url": "https://www.decathlon.com.br/mochila-the-north-face-unissex-base-camp-fuse-box-2146068517/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183215318/17963131976821.jpg?v=639320108220400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:37.026Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Gorro The North Face Unissex Salty Lined Beanie",
+  "ean": null,
+  "marca": "The north face",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Gorros"
+  ],
+  "preco": 299.88,
+  "de": 329.9,
+  "url": "https://www.decathlon.com.br/gorro-the-north-face-unissex-salty-lined-beanie-2146068557/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183215631/17963105105692.jpg?v=639320108522400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:40.243Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calça The North Face Masculina Segunda Pele Light Tight",
+  "ean": "7908022360863",
+  "marca": "The north face",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Calças e Leggings"
+  ],
+  "preco": 399.88,
+  "de": 439.88,
+  "url": "https://www.decathlon.com.br/calca-the-north-face-masculina-segunda-pele-light-tight-2146068556/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183215625/17963122486405.jpg?v=639320108498300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:43.594Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Jaqueta The North Face Feminina Cyclone Wind",
+  "ean": null,
+  "marca": "The north face",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Jaquetas"
+  ],
+  "preco": 989.88,
+  "de": 1099.9,
+  "url": "https://www.decathlon.com.br/jaqueta-the-north-face-feminina-cyclone-wind-2146068552/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183215585/17963128949079.jpg?v=639320108458400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:47.372Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calça The North Face Masculina Antora Rain Impermeável Regular",
+  "ean": null,
+  "marca": "The north face",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Calças e Leggings"
+  ],
+  "preco": 999.88,
+  "de": 1099.9,
+  "url": "https://www.decathlon.com.br/calca-the-north-face-masculina-antora-rain-impermeavel-regular-2146068546/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183215559/17963132726186.jpg?v=639320108407670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:50.823Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Nadadeira para Natação Calçadeira Dual Swim Fin - NAVY BLUE",
+  "ean": "7908336500191",
+  "marca": "Speedo",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Nadadeiras"
+  ],
+  "preco": 379.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/nadadeira-para-natacao-calcadeira-dual-swim-fin---navy-blue-2146068559/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183215796/17962758468997.jpg?v=639320108860400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:53.692Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Jaqueta The North Face Masculina Cyclone Wind",
+  "ean": null,
+  "marca": "The north face",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Jaquetas"
+  ],
+  "preco": 989.88,
+  "de": 1099.9,
+  "url": "https://www.decathlon.com.br/jaqueta-the-north-face-masculina-cyclone-wind-2146068560/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183215867/17963118765548.jpg?v=639320109019330000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:56.494Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Mochila Escolar 16\" do Santos Xeryus 22132",
+  "ean": "7899768884440",
+  "marca": "XERYUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Mochilas"
+  ],
+  "preco": 169,
+  "de": null,
+  "url": "https://www.decathlon.com.br/mochila-escolar-16--do-santos-xeryus-22132-2146068561/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183215946/17963316527231.jpg?v=639320109363670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:24:59.499Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Mochila Escolar 16 Barcelona Xeryus 21752",
+  "ean": "7899768882231",
+  "marca": "XERYUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Mochilas"
+  ],
+  "preco": 179,
+  "de": null,
+  "url": "https://www.decathlon.com.br/mochila-escolar-16-barcelona-xeryus-21752-2146068564/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183215959/17964036565633.jpg?v=639320109404470000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:02.717Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Mochila do Botafogo 18\" B01 Xeryus 22060",
+  "ean": "7899768884099",
+  "marca": "XERYUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Mochilas"
+  ],
+  "preco": 199,
+  "de": null,
+  "url": "https://www.decathlon.com.br/mochila-do-botafogo-18--b01-xeryus-22060-2146068562/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183215952/17963424375052.jpg?v=639320109376600000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:05.983Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Whey 100% Integralmedica 30g Sache 1 Unidade",
+  "ean": "7896311779017",
+  "marca": "Integralmédica",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Proteínas",
+   "Whey Protein"
+  ],
+  "preco": 12.29,
+  "de": 17.99,
+  "url": "https://www.decathlon.com.br/whey-100--integralmedica-30g-sache-1-unidade-2146068568/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183216137/17962344422374.jpg?v=639320110740970000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:07.566Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Bumper Mat Rino Force: Bloco de Borracha para Queda de Peso (Par)",
+  "ean": "7893877340606",
+  "marca": "Rino Force",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Tatames"
+  ],
+  "preco": 449,
+  "de": null,
+  "url": "https://www.decathlon.com.br/bumper-mat-rino-force--bloco-de-borracha-para-queda-de-peso--par--2146068571/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183216273/17962796231998.jpg?v=639320111343270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:10.497Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tatame Enrolável Rino Force 40 mm 3 x 3 m (Par de Rolos)",
+  "ean": "7893877359967",
+  "marca": "Rino Force",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Tatames"
+  ],
+  "preco": 3490,
+  "de": null,
+  "url": "https://www.decathlon.com.br/tatame-enrolavel-rino-force-40-mm-3-x-3-m--par-de-rolos--2146068570/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183216262/17962800808480.jpg?v=639320111334200000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:13.661Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Corre Vento 3",
+  "ean": "7894756550574",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 399.99,
+  "de": 499.99,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-vento-3-2146068575/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183216499/17962842364600.jpg?v=639320111693300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:17.444Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Corre S",
+  "ean": "7894756571197",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 599.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-s-2146068577/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183216540/17963707733198.jpg?v=639320111803300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:20.958Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Pacote  Meia Cano Super Curto Mizuno - com 3 pares",
+  "ean": "7893659815391",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Meias",
+   "Meias"
+  ],
+  "preco": 29.99,
+  "de": 49.99,
+  "url": "https://www.decathlon.com.br/pacote--meia-cano-super-curto-mizuno---com-3-pares-2146068594/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183216862/17962835857817.jpg?v=639320112015070000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:24.367Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Corre 4",
+  "ean": "7892841234811",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 399.99,
+  "de": 599.99,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-4-2146068593/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183216850/17963702484256.jpg?v=639320112008800000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:27.711Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira de Campo Mizuno Regent Club MD",
+  "ean": "7894756729635",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 329.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-de-campo-mizuno-regent-club-md-2146068599/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183216906/17962837031691.jpg?v=639320112044770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:30.684Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Mizuno Wave Prophecy 16",
+  "ean": "7894756549752",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 1999.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/tenis-mizuno-wave-prophecy-16-2146068663/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183217695/17962842936103.jpg?v=639320112451030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:33.851Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Asics Gel-Rocket 12 Feminino",
+  "ean": "4570158861359",
+  "marca": "ASICS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 417.9,
+  "de": 617.4,
+  "url": "https://www.decathlon.com.br/tenis-asics-gel-rocket-12-feminino-2146068893/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183220056/17963965889955.jpg?v=639320112786700000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:36.951Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Barra de Proteína 40g Bold Chocomalte",
+  "ean": "7898755181661",
+  "marca": "BOLD",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Proteínas",
+   "Barras de Proteína"
+  ],
+  "preco": 10.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/barra-de-proteina-40g-chocomalte-9093160-bold/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182775647/barra-de-proteina-40g-bold-chocomalte.jpg?v=639304302117000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:40.400Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Sunga Tradicional Speedo Recorte Lateral Masculina - Preta",
+  "ean": "7908769503875",
+  "marca": "Speedo",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Íntimas",
+   "Sungas"
+  ],
+  "preco": 129.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/sunga-tradicional-speedo-recorte-lateral-masculina---preta-2146061877/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182775842/17944955417294.jpg?v=639304315244570000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:43.927Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Regata Polo Slyce Championship 2.0 Feminina - Verde",
+  "ean": null,
+  "marca": "Slyce",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Regatas"
+  ],
+  "preco": 299,
+  "de": null,
+  "url": "https://www.decathlon.com.br/regata-polo-slyce-championship-2-0-feminina---verde-2146061878/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182775900/17944889603590.jpg?v=639304317159800000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:45.718Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Ac Milan Puma Pré Jogo Infantil - Preta/Vermelha",
+  "ean": "4099685633289",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas de Time"
+  ],
+  "preco": 194.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/camisa-ac-milan-puma-pre-jogo-infantil---preta-vermelha-2146061879/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182775980/17945003732717.jpg?v=639304320358430000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:49.459Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Masculino Challenger 6",
+  "ean": "7894929444006",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 299.88,
+  "de": 379.9,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-masculino-challenger-6-2146061913/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182778534/17942547173404.jpg?v=639304392209900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:52.719Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta de Treino Under Armour Motion Fitted SS",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 164.99,
+  "de": 229.99,
+  "url": "https://www.decathlon.com.br/camiseta-de-treino-under-armour-motion-fitted-ss-2146061991/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182788394/17940436405015.jpg?v=639304794525330000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:56.087Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Short Sportstyle Under Armour Rival Fleece",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 229.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/short-sportstyle-under-armour-rival-fleece-2146061992/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182788400/17940433210755.jpg?v=639304794540870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:25:59.571Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Short de Treino Under Armour Vanish Woven 2.0",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 229.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/short-de-treino-under-armour-vanish-woven-2-0-2146062004/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182788571/17940424364381.jpg?v=639304794653030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:26:03.045Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Compressão de Treino Under Armour ColdGear Mock",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 219.99,
+  "de": 299.99,
+  "url": "https://www.decathlon.com.br/camiseta-compressao-de-treino-under-armour-coldgear-mock-2146062009/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182788651/17940435594240.jpg?v=639304794690400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:26:04.622Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Sportstyle Under Armour Campus Core SS",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 69.99,
+  "de": 129.99,
+  "url": "https://www.decathlon.com.br/camiseta-sportstyle-under-armour-campus-core-ss-2146062049/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182789190/17940385791530.jpg?v=639304794923000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:26:07.942Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Sportstyle Under Armour Heavyweight",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 249.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/camiseta-sportstyle-under-armour-heavyweight-2146062061/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182789367/17940404708927.jpg?v=639304795049500000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:26:11.396Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Sportstyle Under Armour 60/40S",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 279.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/camiseta-sportstyle-under-armour-60-40s-2146062054/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182789252/17940435245651.jpg?v=639304794955230000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:26:13.187Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Sportstyle Under Armour Heavyweight",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 249.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/camiseta-sportstyle-under-armour-heavyweight-2146062056/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182789468/17940404155202.jpg?v=639304795138570000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:26:16.440Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Shorts de Treino Under Armour Tech Play Up",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 104.99,
+  "de": 169.99,
+  "url": "https://www.decathlon.com.br/shorts-de-treino-under-armour-tech-play-up-2146062057/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182789287/17940416378559.jpg?v=639304794986830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:26:21.081Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Agasalho Sportstyle Under Armour Knit Track",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 449.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/agasalho-sportstyle-under-armour-knit-track-2146062059/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182789328/17940397178200.jpg?v=639304795027330000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:26:24.701Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta de Treino Under Armour HeatGear Novelt",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 249.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/camiseta-de-treino-under-armour-heatgear-novelt-2146062063/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182789389/17940399087927.jpg?v=639304795070370000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:26:27.986Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Barra de Proteína Crunch 30g Kobber Brownie",
+  "ean": "7891772164129",
+  "marca": "Kobber",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Proteínas",
+   "Barras de Proteína"
+  ],
+  "preco": 6.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/barra-de-proteina-crunch-30g-brownie-9092248-kobber/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/181802902/barra-de-proteina-crunch-30g-kobber-brownie.jpg?v=639281802511230000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:26:30.748Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Luva Infantil de Goleiro de Futebol Training Basic Poker Azul",
+  "ean": "7894187685180",
+  "marca": "Poker",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Luvas"
+  ],
+  "preco": 79.99,
+  "de": 89.99,
+  "url": "https://www.decathlon.com.br/luva-infantil-de-goleiro-de-futebol-training-basic-azul-9098696-poker/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182985214/luva-infantil-de-goleiro-de-futebol-training-basic-poker-azul.jpg?v=639311498904970000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:26:34.077Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Agasalho Mizuno Basic II Feminino - Rosa/Bordô",
+  "ean": "7894756177405",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 279.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/agasalho-mizuno-basic-ii-feminino---rosa-bordo-2146062064/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182797879/17944961451417.jpg?v=639305199403030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:26:37.943Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Cadeira Espreguiçadeira de Praia Bel Azul Marinho",
+  "ean": "7896777970812",
+  "marca": "Bel",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Cadeiras"
+  ],
+  "preco": 379.99,
+  "de": 399.99,
+  "url": "https://www.decathlon.com.br/cadeira-espreguicadeira-de-praia-azul-marinho-9083169-bel/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/182799059/cadeira-espreguicadeira-de-praia-bel-azul-marinho.jpg?v=639305254935830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-24T22:26:39.736Z"
  }
 ]

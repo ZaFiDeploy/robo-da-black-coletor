@@ -574,5 +574,29 @@
    "disponivel": true,
    "coletadoEm": "2026-12-24T13:12:13.417Z"
   }
+ },
+ {
+  "url": "https://www.rihappy.com.br/boneco-funko-pop----buddy-disney-moana-2---moana-e-simea-1003314973/p",
+  "loja": "Ri Happy",
+  "titulo": "Boneco Funko Pop! &amp; Buddy Disney Moana 2 - Moana e Simea",
+  "preco": 99.99,
+  "de": 199.99,
+  "ean": "7900126116551",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Boneco Colecionável Funko Pop Moana e Simea Candide Moana 2 10 Anos Multicolorido",
+   "ean": "7900126116551",
+   "marca": "Candide",
+   "modelo": "238963400",
+   "preco": 174.99,
+   "de": 257.99,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/funko-pop--moana-e-simea-8299967/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37018947/image-07128ce988c64e56b3a784e951e6deda.jpg?v=638997082212730000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-24T22:32:04.798Z"
+  }
  }
 ]
