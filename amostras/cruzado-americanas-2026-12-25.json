@@ -550,5 +550,53 @@
    "disponivel": true,
    "coletadoEm": "2026-12-25T12:57:33.070Z"
   }
+ },
+ {
+  "url": "https://www.rihappy.com.br/balde-primeiros-blocos-fisher-price-20cm-10-blocos/p",
+  "loja": "Ri Happy",
+  "titulo": "Balde Primeiros Blocos - Fisher-Price - 20cm - 10 Blocos",
+  "preco": 45.99,
+  "de": 79.99,
+  "ean": "0887961482898",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Brinquedo de Encaixar Educativo Fisher-Price Balde Primeiros Blocos 11 Peças",
+   "ean": "0887961482898",
+   "marca": "Fisher Price",
+   "modelo": "235186300",
+   "preco": 57.99,
+   "de": 119.9,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/brinquedo-de-encaixar-balde-primeiros-blocos-8329134/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37144261/image-999b98b6d8504e0bbc77dcf79c1c01aa.jpg?v=639011429785130000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-25T22:37:31.175Z"
+  }
+ },
+ {
+  "url": "https://www.rihappy.com.br/jogo-de-acao-torta-na-cara-hasbro/p",
+  "loja": "Ri Happy",
+  "titulo": "Jogo de Ação - Torta na Cara - Hasbro",
+  "preco": 74.99,
+  "de": 129.99,
+  "ean": "5010996262721",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Jogo de Ação Infantil Pie Face Hasbro para 5 Anos ou Mais",
+   "ean": "5010996262721",
+   "marca": "Hasbro",
+   "modelo": "238161900",
+   "preco": 109.99,
+   "de": 129,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/jogo-pie-face-hasbro-8327985/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37135194/image-161715829a7d42c8a2f0052f34755a44.jpg?v=639011370070530000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-25T22:37:37.975Z"
+  }
  }
 ]
