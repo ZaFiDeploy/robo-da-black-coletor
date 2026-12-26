@@ -550,5 +550,77 @@
    "disponivel": true,
    "coletadoEm": "2026-12-26T12:18:25.541Z"
   }
+ },
+ {
+  "url": "https://www.rihappy.com.br/boneco-disney-pixar-toy-story-buzz-lightyear-vintage-mattel/p",
+  "loja": "Ri Happy",
+  "titulo": "Boneco - Disney - Pixar - Toy Story - Buzz Lightyear - Vintage - Mattel",
+  "preco": 199.99,
+  "de": 349.99,
+  "ean": "0194735368310",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Boneco Grande Buzz Vintage Toy Story Disney Pixar Mattel",
+   "ean": "0194735368310",
+   "marca": "Mattel",
+   "modelo": "241254300",
+   "preco": 249.99,
+   "de": 299.99,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/boneco-grande-buzz-vintage-toy-story-disney-pixar-mattel-8408391/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37721600/image-ebf219f621fa4fe4a397a53acfda2561.jpg?v=639241230811530000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-26T21:30:22.809Z"
+  }
+ },
+ {
+  "url": "https://www.rihappy.com.br/balde-primeiros-blocos-fisher-price-20cm-10-blocos/p",
+  "loja": "Ri Happy",
+  "titulo": "Balde Primeiros Blocos - Fisher-Price - 20cm - 10 Blocos",
+  "preco": 45.99,
+  "de": 79.99,
+  "ean": "0887961482898",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Brinquedo de Encaixar Educativo Fisher-Price Balde Primeiros Blocos 11 Peças",
+   "ean": "0887961482898",
+   "marca": "Fisher Price",
+   "modelo": "235186300",
+   "preco": 57.99,
+   "de": 119.9,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/brinquedo-de-encaixar-balde-primeiros-blocos-8329134/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37144261/image-999b98b6d8504e0bbc77dcf79c1c01aa.jpg?v=639011429785130000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-26T21:30:38.401Z"
+  }
+ },
+ {
+  "url": "https://www.rihappy.com.br/jogo-de-acao-torta-na-cara-hasbro/p",
+  "loja": "Ri Happy",
+  "titulo": "Jogo de Ação - Torta na Cara - Hasbro",
+  "preco": 74.99,
+  "de": 129.99,
+  "ean": "5010996262721",
+  "por": "ean",
+  "candidatos": 1,
+  "outra": {
+   "loja": "Americanas",
+   "titulo": "Jogo de Ação Infantil Pie Face Hasbro para 5 Anos ou Mais",
+   "ean": "5010996262721",
+   "marca": "Hasbro",
+   "modelo": "238161900",
+   "preco": 109.99,
+   "de": 129,
+   "vendedor": "Magazine Luiza",
+   "url": "https://www.americanas.com.br/jogo-pie-face-hasbro-8327985/p",
+   "img": "https://americanas.vteximg.com.br/arquivos/ids/37135194/image-161715829a7d42c8a2f0052f34755a44.jpg?v=639011370070530000",
+   "disponivel": true,
+   "coletadoEm": "2026-12-26T21:30:45.529Z"
+  }
  }
 ]
