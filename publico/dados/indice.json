@@ -1,8 +1,8 @@
 {
- "geradoEm": "2026-12-25T22:37:59.290Z",
- "checadoEm": "25/12, 19:37",
- "total": 19902,
- "monitorados": 41867,
+ "geradoEm": "2026-12-26T12:20:21.345Z",
+ "checadoEm": "26/12, 09:20",
+ "total": 20021,
+ "monitorados": 42116,
  "lojasMonitoradas": [
   "Americanas",
   "Renner",
@@ -15,13 +15,13 @@
   "Mercado Livre",
   "Polishop"
  ],
- "checadas": 822,
+ "checadas": 826,
  "porClasse": {
-  "imperdivel": 85,
-  "otimo": 100,
-  "bom": 149,
-  "nao_checado": 19080,
-  "falso": 488
+  "imperdivel": 84,
+  "otimo": 101,
+  "bom": 147,
+  "nao_checado": 19195,
+  "falso": 494
  },
  "lojas": [
   "Americanas",
@@ -37,8 +37,8 @@
  ],
  "relampago": [
   1695374806,
-  425398381,
   2029316490,
+  385597198,
   153633300,
   1519726709
  ],
@@ -59,8 +59,8 @@
   "MLB1430": {
    "nome": "Calçados, Roupas e Bolsas",
    "arquivo": "ofertas-MLB1430.json",
-   "n": 9963,
-   "checadas": 268,
+   "n": 10027,
+   "checadas": 271,
    "lojas": [
     "Renner",
     "Decathlon",
@@ -73,7 +73,7 @@
   "outros": {
    "nome": "Outros",
    "arquivo": "ofertas-outros.json",
-   "n": 4148,
+   "n": 4185,
    "checadas": 73,
    "lojas": [
     "KaBuM!",
@@ -84,11 +84,24 @@
     "Polishop"
    ]
   },
+  "MLB1648": {
+   "nome": "Informática",
+   "arquivo": "ofertas-MLB1648.json",
+   "n": 1283,
+   "checadas": 101,
+   "lojas": [
+    "KaBuM!",
+    "Mercado Livre",
+    "Americanas",
+    "Ri Happy",
+    "Renner"
+   ]
+  },
   "MLB1071": {
    "nome": "Pet Shop",
    "arquivo": "ofertas-MLB1071.json",
-   "n": 250,
-   "checadas": 82,
+   "n": 253,
+   "checadas": 81,
    "lojas": [
     "Cobasi",
     "Ri Happy",
@@ -115,23 +128,10 @@
     "Renner"
    ]
   },
-  "MLB1648": {
-   "nome": "Informática",
-   "arquivo": "ofertas-MLB1648.json",
-   "n": 1283,
-   "checadas": 99,
-   "lojas": [
-    "KaBuM!",
-    "Mercado Livre",
-    "Americanas",
-    "Ri Happy",
-    "Renner"
-   ]
-  },
   "MLB3937": {
    "nome": "Joias e Relógios",
    "arquivo": "ofertas-MLB3937.json",
-   "n": 990,
+   "n": 998,
    "checadas": 2,
    "lojas": [
     "Mercado Livre",
@@ -184,12 +184,12 @@
   "MLB1246": {
    "nome": "Beleza e Cuidado Pessoal",
    "arquivo": "ofertas-MLB1246.json",
-   "n": 673,
+   "n": 679,
    "checadas": 17,
    "lojas": [
     "Mercado Livre",
-    "Americanas",
     "Polishop",
+    "Americanas",
     "Renner",
     "Decathlon"
    ]
@@ -258,7 +258,7 @@
   "MLB1500": {
    "nome": "Construção",
    "arquivo": "ofertas-MLB1500.json",
-   "n": 152,
+   "n": 153,
    "checadas": 8,
    "lojas": [
     "KaBuM!",
