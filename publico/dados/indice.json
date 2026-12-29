@@ -1,8 +1,8 @@
 {
- "geradoEm": "2026-12-28T15:13:17.524Z",
- "checadoEm": "28/12, 12:13",
- "total": 20796,
- "monitorados": 43834,
+ "geradoEm": "2026-12-29T01:43:21.328Z",
+ "checadoEm": "28/12, 22:43",
+ "total": 21077,
+ "monitorados": 44302,
  "lojasMonitoradas": [
   "Americanas",
   "Renner",
@@ -10,18 +10,18 @@
   "Decathlon",
   "Ri Happy",
   "Carrefour",
-  "Tok&Stok",
   "Mercado Livre",
   "Cobasi",
+  "Tok&Stok",
   "Polishop"
  ],
- "checadas": 857,
+ "checadas": 861,
  "porClasse": {
   "imperdivel": 88,
-  "otimo": 107,
-  "bom": 107,
-  "nao_checado": 19939,
-  "falso": 555
+  "otimo": 105,
+  "bom": 109,
+  "nao_checado": 20216,
+  "falso": 559
  },
  "lojas": [
   "Americanas",
@@ -30,15 +30,15 @@
   "Decathlon",
   "Ri Happy",
   "Carrefour",
-  "Tok&Stok",
   "Mercado Livre",
   "Cobasi",
+  "Tok&Stok",
   "Polishop"
  ],
  "relampago": [
   1022861190,
-  2029316490,
   385597198,
+  1699774966,
   1170597668,
   1519726709
  ],
@@ -59,8 +59,8 @@
   "MLB1430": {
    "nome": "Calçados, Roupas e Bolsas",
    "arquivo": "ofertas-MLB1430.json",
-   "n": 10397,
-   "checadas": 295,
+   "n": 10609,
+   "checadas": 302,
    "lojas": [
     "Renner",
     "Decathlon",
@@ -73,7 +73,7 @@
   "outros": {
    "nome": "Outros",
    "arquivo": "ofertas-outros.json",
-   "n": 4361,
+   "n": 4399,
    "checadas": 73,
    "lojas": [
     "KaBuM!",
@@ -84,39 +84,10 @@
     "Polishop"
    ]
   },
-  "MLB1648": {
-   "nome": "Informática",
-   "arquivo": "ofertas-MLB1648.json",
-   "n": 1286,
-   "checadas": 105,
-   "lojas": [
-    "KaBuM!",
-    "Mercado Livre",
-    "Americanas",
-    "Ri Happy",
-    "Renner"
-   ]
-  },
-  "MLB1574": {
-   "nome": "Casa, Móveis e Decoração",
-   "arquivo": "ofertas-MLB1574.json",
-   "n": 703,
-   "checadas": 105,
-   "lojas": [
-    "Tok&Stok",
-    "Americanas",
-    "Cobasi",
-    "Mercado Livre",
-    "Polishop",
-    "Ri Happy",
-    "Decathlon",
-    "Renner"
-   ]
-  },
   "MLB3937": {
    "nome": "Joias e Relógios",
    "arquivo": "ofertas-MLB3937.json",
-   "n": 1033,
+   "n": 1043,
    "checadas": 2,
    "lojas": [
     "Mercado Livre",
@@ -127,8 +98,8 @@
   "MLB5726": {
    "nome": "Eletrodomésticos",
    "arquivo": "ofertas-MLB5726.json",
-   "n": 149,
-   "checadas": 38,
+   "n": 148,
+   "checadas": 37,
    "lojas": [
     "Mercado Livre",
     "KaBuM!",
@@ -142,7 +113,7 @@
   "MLB1403": {
    "nome": "Alimentos e Bebidas",
    "arquivo": "ofertas-MLB1403.json",
-   "n": 100,
+   "n": 101,
    "checadas": 3,
    "lojas": [
     "Mercado Livre",
@@ -156,7 +127,7 @@
   "MLB1071": {
    "nome": "Pet Shop",
    "arquivo": "ofertas-MLB1071.json",
-   "n": 255,
+   "n": 258,
    "checadas": 80,
    "lojas": [
     "Cobasi",
@@ -166,6 +137,35 @@
     "Renner",
     "Mercado Livre",
     "Polishop"
+   ]
+  },
+  "MLB1648": {
+   "nome": "Informática",
+   "arquivo": "ofertas-MLB1648.json",
+   "n": 1284,
+   "checadas": 103,
+   "lojas": [
+    "KaBuM!",
+    "Mercado Livre",
+    "Americanas",
+    "Ri Happy",
+    "Renner"
+   ]
+  },
+  "MLB1574": {
+   "nome": "Casa, Móveis e Decoração",
+   "arquivo": "ofertas-MLB1574.json",
+   "n": 708,
+   "checadas": 105,
+   "lojas": [
+    "Americanas",
+    "Tok&Stok",
+    "Cobasi",
+    "Mercado Livre",
+    "Polishop",
+    "Ri Happy",
+    "Decathlon",
+    "Renner"
    ]
   },
   "MLB264586": {
@@ -184,7 +184,7 @@
   "MLB1246": {
    "nome": "Beleza e Cuidado Pessoal",
    "arquivo": "ofertas-MLB1246.json",
-   "n": 694,
+   "n": 697,
    "checadas": 16,
    "lojas": [
     "Mercado Livre",
@@ -197,7 +197,7 @@
   "MLB1384": {
    "nome": "Bebês",
    "arquivo": "ofertas-MLB1384.json",
-   "n": 143,
+   "n": 146,
    "checadas": 6,
    "lojas": [
     "Ri Happy",
@@ -221,7 +221,7 @@
   "MLB1276": {
    "nome": "Esportes e Fitness",
    "arquivo": "ofertas-MLB1276.json",
-   "n": 249,
+   "n": 256,
    "checadas": 10,
    "lojas": [
     "Americanas",
@@ -259,7 +259,7 @@
   "MLB1500": {
    "nome": "Construção",
    "arquivo": "ofertas-MLB1500.json",
-   "n": 158,
+   "n": 160,
    "checadas": 8,
    "lojas": [
     "KaBuM!",
