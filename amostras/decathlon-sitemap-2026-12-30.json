@@ -2,728 +2,6 @@
  {
   "fonte": "sitemap-decathlon",
   "loja": "Decathlon",
-  "titulo": "Camisa Masculina Umbro Legacy",
-  "ean": "7909943332809",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisas"
-  ],
-  "preco": 66.49,
-  "de": 69.99,
-  "url": "https://www.decathlon.com.br/camisa-masculina-umbro-legacy-2145651431/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150161661/17204649965583.jpg?v=638562183866570000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:06:16.323Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Antivibrador de Raquetes Flag Damp Babolat",
-  "ean": "3324921320298",
-  "marca": "BABOLAT",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Acessórios",
-  "caminhoLoja": [
-   "Acessórios",
-   "Apoio",
-   "Diversos"
-  ],
-  "preco": 79.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/antivibrador-de-raquetes-flag-damp-branca-8682901-babolat/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/156577343/-antivibrador-flag-damp-babolat-no-size1.jpg?v=638581967517300000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:06:19.654Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camisa Juvenil Umbro Térmica Light",
-  "ean": "7909943187997",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisas"
-  ],
-  "preco": 113.99,
-  "de": 119.99,
-  "url": "https://www.decathlon.com.br/camisa-juvenil-umbro-termica-light-2145651484/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150215131/17204649346056.jpg?v=638562304076130000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:06:22.377Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Umbro Essential",
-  "ean": "7909943333332",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 227.99,
-  "de": 299.99,
-  "url": "https://www.decathlon.com.br/tenis-umbro-essential-2145651491/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150245766/17204655502746.jpg?v=638562379040570000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:06:25.235Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camisa Juvenil Umbro Legacy",
-  "ean": "7909943394937",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisas"
-  ],
-  "preco": 47.49,
-  "de": 69.99,
-  "url": "https://www.decathlon.com.br/camisa-juvenil-umbro-legacy-2145651516/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150931346/17204648222791.jpg?v=638564162568400000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:06:28.038Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camisa Juvenil Umbro Legacy",
-  "ean": "7909943394845",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisas"
-  ],
-  "preco": 56.99,
-  "de": 59.99,
-  "url": "https://www.decathlon.com.br/camisa-juvenil-umbro-legacy-2145651515/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150276838/17204648341290.jpg?v=638562465883300000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:06:30.827Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Calção Masculino Umbro Striker Premium",
-  "ean": "7893419335053",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Inferiores",
-   "Bermudas e Shorts"
-  ],
-  "preco": 66.49,
-  "de": 79.99,
-  "url": "https://www.decathlon.com.br/calcao-masculino-umbro-striker-premium-2145651560/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150473337/17204644577460.jpg?v=638563049204830000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:06:32.952Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Campo Umbro Warskin Jr",
-  "ean": "7909943589036",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 85.49,
-  "de": 119.99,
-  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-warskin-jr-2145651673/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150724455/17204590112679.jpg?v=638563645304630000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:06:35.664Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camisa Ml Juvenil Umbro Basic Uv",
-  "ean": "7909943167395",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisas"
-  ],
-  "preco": 56.99,
-  "de": 99.99,
-  "url": "https://www.decathlon.com.br/camisa-ml-juvenil-umbro-basic-uv-2145651754/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150780148/17204650647236.jpg?v=638563843198700000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:06:39.468Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camisa Juvenil Umbro Twr Pipe",
-  "ean": "7895470801102",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisas"
-  ],
-  "preco": 56.99,
-  "de": 89.99,
-  "url": "https://www.decathlon.com.br/camisa-juvenil-umbro-twr-pipe-2145651751/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150780323/17204649003323.jpg?v=638563843319530000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:06:42.266Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camisa Ml Juvenil Umbro Basic Uv",
-  "ean": "7909943167241",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisas"
-  ],
-  "preco": 56.99,
-  "de": 99.99,
-  "url": "https://www.decathlon.com.br/camisa-ml-juvenil-umbro-basic-uv-2145651768/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150780544/17204655349502.jpg?v=638563843486900000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:06:45.185Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camisa Ml Juvenil Umbro Basic Uv",
-  "ean": "7909943167128",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisas"
-  ],
-  "preco": 94.99,
-  "de": 99.99,
-  "url": "https://www.decathlon.com.br/camisa-ml-juvenil-umbro-basic-uv-2145651766/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150780354/17204650754908.jpg?v=638563843349770000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:06:47.920Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camisa MCD Polo MCD WT24 Masculina Preto",
-  "ean": "7908607791877",
-  "marca": "MCD",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisas"
-  ],
-  "preco": 235.8,
-  "de": 327,
-  "url": "https://www.decathlon.com.br/camisa-mcd-polo-mcd-wt24-masculina-preto-2145652081/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150811703/17196013365895.jpg?v=638563893297670000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:06:51.051Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta Lost Its Only Magic WT24 Masculina Preto",
-  "ean": "7900121013381",
-  "marca": "Lost",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 122.4,
-  "de": 170,
-  "url": "https://www.decathlon.com.br/camiseta-lost-its-only-magic-wt24-masculina-preto-2145652202/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150807620/17201065630362.jpg?v=638563882646870000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:06:53.889Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Tommy Hilfiger Tevo 16C Masculino Black",
-  "ean": "7793579223880",
-  "marca": "Tommy Hilfiger",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 566.1,
-  "de": 787,
-  "url": "https://www.decathlon.com.br/tenis-tommy-hilfiger-tevo-16c-masculino-black-2145652236/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150809435/17201167437237.jpg?v=638563883531300000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:06:56.110Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Moletom RVCA Canguru VA Essential HD 305 WT24 Preto",
-  "ean": "7909846394850",
-  "marca": "RVCA",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Agasalhos e Fleeces"
-  ],
-  "preco": 263.7,
-  "de": 367,
-  "url": "https://www.decathlon.com.br/moletom-rvca-canguru-va-essential-hd-305-wt24-preto-2145652542/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150808978/17146774253465.jpg?v=638563882980770000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:06:59.941Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Moletom MCD Careca Varsity WT24 Masculino Preto",
-  "ean": "7908607777253",
-  "marca": "MCD",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Agasalhos e Fleeces"
-  ],
-  "preco": 282.6,
-  "de": 393,
-  "url": "https://www.decathlon.com.br/moletom-mcd-careca-varsity-wt24-masculino-preto-2145652550/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/151465661/17201062590144.jpg?v=638565718110270000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:07:02.593Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Moletom Element Canguru Blazin Chest 280G WT24 Azul Claro",
-  "ean": "7909846381348",
-  "marca": "Element",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Agasalhos e Fleeces"
-  ],
-  "preco": 282.6,
-  "de": 393,
-  "url": "https://www.decathlon.com.br/moletom-element-canguru-blazin-chest-280g-wt24-azul-claro-2145652221/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150807704/17201074821645.jpg?v=638563882664600000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:07:05.544Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Futsal Puma Ultra Play IT Bdp Unissex",
-  "ean": "4067978239968",
-  "marca": "Puma",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 212.04,
-  "de": 349.9,
-  "url": "https://www.decathlon.com.br/chuteira-futsal-puma-ultra-play-it-bdp-unissex-2145652645/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150811994/17170088503514.jpg?v=638563893871470000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:07:08.524Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Meia Soquete Lupo 1 Par Dia a Dia Running 15555",
-  "ean": "7909392867815",
-  "marca": "LUPO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Meias",
-   "Meias"
-  ],
-  "preco": 34.9,
-  "de": 38.9,
-  "url": "https://www.decathlon.com.br/meia-soquete-lupo-1-par-dia-a-dia-running-15555-2145652713/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150814551/17207103605680.jpg?v=638563901143430000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:07:11.543Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Top Feminino Reto Sem Bojo Olympikus Runner 2.0 Oiwwt 24164",
-  "ean": "7893659821477",
-  "marca": "OLYMPIKUS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Tops e Croppeds"
-  ],
-  "preco": 103.9,
-  "de": 144.9,
-  "url": "https://www.decathlon.com.br/top-feminino-reto-sem-bojo-olympikus-runner-2-0-oiwwt-24164-2145652709/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/152329066/17207105751064.jpg?v=638568234048770000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:07:14.839Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Meia Running Olympikus Cano Médio Corre 3 Obwa 231917",
-  "ean": "7893659581852",
-  "marca": "OLYMPIKUS",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Meias",
-   "Meias"
-  ],
-  "preco": 51.9,
-  "de": 72.9,
-  "url": "https://www.decathlon.com.br/meia-running-olympikus-cano-medio-corre-3-obwa-231917-2145652703/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/151135518/17207102828247.jpg?v=638564783854700000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:07:19.370Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Meia Soquete 1 Par Olympikus Preto/Azul Running 1555",
-  "ean": "7909392867860",
-  "marca": "LUPO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Meias"
-  ],
-  "preco": 34.9,
-  "de": 38.9,
-  "url": "https://www.decathlon.com.br/meia-soquete-1-par-olympikus-preto-azul-running-1555-2145652706/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150814386/17207103192733.jpg?v=638563900626000000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:07:21.900Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Esteira Ergométrica Elétrica Gallant Trainer 1.9hp 10km/h 100kg 127v (GEE10)",
-  "ean": "7898648179317",
-  "marca": "Gallant",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Equipamentos",
-  "caminhoLoja": [
-   "Equipamentos",
-   "Esteira"
-  ],
-  "preco": 1659,
-  "de": null,
-  "url": "https://www.decathlon.com.br/esteira-ergometrica-eletrica-gallant-trainer-1-9hp-10km-h-100kg-127v--gee10--2145653067/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/180412052/17895317698881.jpg?v=639259290759200000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:07:24.836Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Esteira Ergométrica Elétrica Gallant Trainer 1.9hp 10km/h 100kg 220v (GEE10)",
-  "ean": "7898648179324",
-  "marca": "Gallant",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Equipamentos",
-  "caminhoLoja": [
-   "Equipamentos",
-   "Esteira"
-  ],
-  "preco": 1659,
-  "de": null,
-  "url": "https://www.decathlon.com.br/esteira-ergometrica-eletrica-gallant-trainer-1-9hp-10km-h-100kg-220v--gee10--2145653069/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/180375363/17895230525343.jpg?v=639258079573030000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:07:27.771Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Esteira Ergométrica Elétrica Gallant Elite 2.9hp 16km/h 130kg 220v (GEE13)",
-  "ean": "7898648179287",
-  "marca": "Gallant",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Equipamentos",
-  "caminhoLoja": [
-   "Equipamentos",
-   "Esteira"
-  ],
-  "preco": 4220,
-  "de": null,
-  "url": "https://www.decathlon.com.br/esteira-ergometrica-eletrica-gallant-elite-2-9hp-16km-h-130kg-220v--gee13--2145653070/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/180370969/17895152838389.jpg?v=639257973669900000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:07:30.491Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Esteira Ergométrica Elétrica Gallant Elite 2.9hp 16km/h 130kg 127v (GEE13)",
-  "ean": "7898648179270",
-  "marca": "Gallant",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Equipamentos",
-  "caminhoLoja": [
-   "Equipamentos",
-   "Esteira"
-  ],
-  "preco": 3999,
-  "de": null,
-  "url": "https://www.decathlon.com.br/esteira-ergometrica-eletrica-gallant-elite-2-9hp-16km-h-130kg-127v--gee13--2145653066/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/180763048/17913636836315.jpg?v=639269613294000000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:07:33.670Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Esteira Ergométrica Eletrica Gallant Elite 2.5hp 14km/h 120kg 127v (GEE12)",
-  "ean": "7898648179294",
-  "marca": "Gallant",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Equipamentos",
-  "caminhoLoja": [
-   "Equipamentos",
-   "Esteira"
-  ],
-  "preco": 3004,
-  "de": null,
-  "url": "https://www.decathlon.com.br/esteira-ergometrica-eletrica-gallant-elite-2-5hp-14km-h-120kg-127v--gee12--2145653065/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/180763065/17913652110623.jpg?v=639269620783830000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2026-12-30T13:07:36.436Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
   "titulo": "Esteira Ergométrica Elétrica Gallant Elite 2.5hp 14km/h 120kg 220v (GEE12)",
   "ean": "7898648179300",
   "marca": "Gallant",
@@ -7570,5 +6848,805 @@
   },
   "disponivel": true,
   "coletadoEm": "2026-12-30T13:21:14.171Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Corre Supra",
+  "ean": "7894756637756",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 989.99,
+  "de": 1199.99,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-supra-2145651353/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150158255/17204763549309.jpg?v=638562165675300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:48:48.220Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Corre Supra",
+  "ean": "7894756621861",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 989.99,
+  "de": 1199.99,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-supra-2145651349/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150158205/17205160630859.jpg?v=638562165650070000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:48:50.794Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Olympikus Corre Supra",
+  "ean": "7894756005470",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 989.99,
+  "de": 1199.99,
+  "url": "https://www.decathlon.com.br/tenis-olympikus-corre-supra-2145651348/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150160030/17204727704412.jpg?v=638562175305030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:48:53.240Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Masculina Umbro Legacy",
+  "ean": "7909943332809",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 66.49,
+  "de": 69.99,
+  "url": "https://www.decathlon.com.br/camisa-masculina-umbro-legacy-2145651431/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150161661/17204649965583.jpg?v=638562183866570000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:48:56.330Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Antivibrador de Raquetes Flag Damp Babolat",
+  "ean": "3324921320298",
+  "marca": "BABOLAT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Diversos"
+  ],
+  "preco": 79.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/antivibrador-de-raquetes-flag-damp-branca-8682901-babolat/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/156577343/-antivibrador-flag-damp-babolat-no-size1.jpg?v=638581967517300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:48:59.147Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Juvenil Umbro Térmica Light",
+  "ean": "7909943187997",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 113.99,
+  "de": 119.99,
+  "url": "https://www.decathlon.com.br/camisa-juvenil-umbro-termica-light-2145651484/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150215131/17204649346056.jpg?v=638562304076130000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:02.170Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Umbro Essential",
+  "ean": "7909943333332",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 227.99,
+  "de": 299.99,
+  "url": "https://www.decathlon.com.br/tenis-umbro-essential-2145651491/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150245766/17204655502746.jpg?v=638562379040570000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:05.654Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Juvenil Umbro Legacy",
+  "ean": "7909943394937",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 47.49,
+  "de": 69.99,
+  "url": "https://www.decathlon.com.br/camisa-juvenil-umbro-legacy-2145651516/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150931346/17204648222791.jpg?v=638564162568400000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:08.757Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Juvenil Umbro Legacy",
+  "ean": "7909943394845",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 56.99,
+  "de": 59.99,
+  "url": "https://www.decathlon.com.br/camisa-juvenil-umbro-legacy-2145651515/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150276838/17204648341290.jpg?v=638562465883300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:11.788Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Calção Masculino Umbro Striker Premium",
+  "ean": "7893419335053",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 66.49,
+  "de": 79.99,
+  "url": "https://www.decathlon.com.br/calcao-masculino-umbro-striker-premium-2145651560/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150473337/17204644577460.jpg?v=638563049204830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:14.701Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Campo Umbro Warskin Jr",
+  "ean": "7909943589036",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 85.49,
+  "de": 119.99,
+  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-warskin-jr-2145651673/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150724455/17204590112679.jpg?v=638563645304630000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:17.814Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Ml Juvenil Umbro Basic Uv",
+  "ean": "7909943167395",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 56.99,
+  "de": 99.99,
+  "url": "https://www.decathlon.com.br/camisa-ml-juvenil-umbro-basic-uv-2145651754/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150780148/17204650647236.jpg?v=638563843198700000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:20.324Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Juvenil Umbro Twr Pipe",
+  "ean": "7895470801102",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 56.99,
+  "de": 89.99,
+  "url": "https://www.decathlon.com.br/camisa-juvenil-umbro-twr-pipe-2145651751/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150780323/17204649003323.jpg?v=638563843319530000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:23.305Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Ml Juvenil Umbro Basic Uv",
+  "ean": "7909943167241",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 56.99,
+  "de": 99.99,
+  "url": "https://www.decathlon.com.br/camisa-ml-juvenil-umbro-basic-uv-2145651768/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150780544/17204655349502.jpg?v=638563843486900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:26.614Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa Ml Juvenil Umbro Basic Uv",
+  "ean": "7909943167128",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 94.99,
+  "de": 99.99,
+  "url": "https://www.decathlon.com.br/camisa-ml-juvenil-umbro-basic-uv-2145651766/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150780354/17204650754908.jpg?v=638563843349770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:29.150Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camisa MCD Polo MCD WT24 Masculina Preto",
+  "ean": "7908607791877",
+  "marca": "MCD",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 235.8,
+  "de": 327,
+  "url": "https://www.decathlon.com.br/camisa-mcd-polo-mcd-wt24-masculina-preto-2145652081/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150811703/17196013365895.jpg?v=638563893297670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:32.167Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Lost Its Only Magic WT24 Masculina Preto",
+  "ean": "7900121013381",
+  "marca": "Lost",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 122.4,
+  "de": 170,
+  "url": "https://www.decathlon.com.br/camiseta-lost-its-only-magic-wt24-masculina-preto-2145652202/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150807620/17201065630362.jpg?v=638563882646870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:34.927Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Tommy Hilfiger Tevo 16C Masculino Black",
+  "ean": "7793579223880",
+  "marca": "Tommy Hilfiger",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 566.1,
+  "de": 787,
+  "url": "https://www.decathlon.com.br/tenis-tommy-hilfiger-tevo-16c-masculino-black-2145652236/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150809435/17201167437237.jpg?v=638563883531300000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:37.823Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom RVCA Canguru VA Essential HD 305 WT24 Preto",
+  "ean": "7909846394850",
+  "marca": "RVCA",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 263.7,
+  "de": 367,
+  "url": "https://www.decathlon.com.br/moletom-rvca-canguru-va-essential-hd-305-wt24-preto-2145652542/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150808978/17146774253465.jpg?v=638563882980770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:40.375Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom MCD Careca Varsity WT24 Masculino Preto",
+  "ean": "7908607777253",
+  "marca": "MCD",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 282.6,
+  "de": 393,
+  "url": "https://www.decathlon.com.br/moletom-mcd-careca-varsity-wt24-masculino-preto-2145652550/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/151465661/17201062590144.jpg?v=638565718110270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:44.257Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom Element Canguru Blazin Chest 280G WT24 Azul Claro",
+  "ean": "7909846381348",
+  "marca": "Element",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 282.6,
+  "de": 393,
+  "url": "https://www.decathlon.com.br/moletom-element-canguru-blazin-chest-280g-wt24-azul-claro-2145652221/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150807704/17201074821645.jpg?v=638563882664600000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:46.814Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Futsal Puma Ultra Play IT Bdp Unissex",
+  "ean": "4067978239968",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 228.9,
+  "de": 349.9,
+  "url": "https://www.decathlon.com.br/chuteira-futsal-puma-ultra-play-it-bdp-unissex-2145652645/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150811994/17170088503514.jpg?v=638563893871470000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:49.088Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Meia Soquete Lupo 1 Par Dia a Dia Running 15555",
+  "ean": "7909392867815",
+  "marca": "LUPO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Meias",
+   "Meias"
+  ],
+  "preco": 34.9,
+  "de": 38.9,
+  "url": "https://www.decathlon.com.br/meia-soquete-lupo-1-par-dia-a-dia-running-15555-2145652713/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150814551/17207103605680.jpg?v=638563901143430000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:51.699Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Top Feminino Reto Sem Bojo Olympikus Runner 2.0 Oiwwt 24164",
+  "ean": "7893659821477",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Tops e Croppeds"
+  ],
+  "preco": 103.9,
+  "de": 144.9,
+  "url": "https://www.decathlon.com.br/top-feminino-reto-sem-bojo-olympikus-runner-2-0-oiwwt-24164-2145652709/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/152329066/17207105751064.jpg?v=638568234048770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:54.608Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Meia Running Olympikus Cano Médio Corre 3 Obwa 231917",
+  "ean": "7893659581852",
+  "marca": "OLYMPIKUS",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Meias",
+   "Meias"
+  ],
+  "preco": 51.9,
+  "de": 72.9,
+  "url": "https://www.decathlon.com.br/meia-running-olympikus-cano-medio-corre-3-obwa-231917-2145652703/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/151135518/17207102828247.jpg?v=638564783854700000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:49:57.463Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Meia Soquete 1 Par Olympikus Preto/Azul Running 1555",
+  "ean": "7909392867860",
+  "marca": "LUPO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Meias"
+  ],
+  "preco": 34.9,
+  "de": 38.9,
+  "url": "https://www.decathlon.com.br/meia-soquete-1-par-olympikus-preto-azul-running-1555-2145652706/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/150814386/17207103192733.jpg?v=638563900626000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:50:00.360Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Esteira Ergométrica Elétrica Gallant Trainer 1.9hp 10km/h 100kg 127v (GEE10)",
+  "ean": "7898648179317",
+  "marca": "Gallant",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Esteira"
+  ],
+  "preco": 1659,
+  "de": null,
+  "url": "https://www.decathlon.com.br/esteira-ergometrica-eletrica-gallant-trainer-1-9hp-10km-h-100kg-127v--gee10--2145653067/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/180412052/17895317698881.jpg?v=639259290759200000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:50:02.652Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Esteira Ergométrica Elétrica Gallant Trainer 1.9hp 10km/h 100kg 220v (GEE10)",
+  "ean": "7898648179324",
+  "marca": "Gallant",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Esteira"
+  ],
+  "preco": 1659,
+  "de": null,
+  "url": "https://www.decathlon.com.br/esteira-ergometrica-eletrica-gallant-trainer-1-9hp-10km-h-100kg-220v--gee10--2145653069/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/180375363/17895230525343.jpg?v=639258079573030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:50:05.785Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Esteira Ergométrica Elétrica Gallant Elite 2.9hp 16km/h 130kg 220v (GEE13)",
+  "ean": "7898648179287",
+  "marca": "Gallant",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Esteira"
+  ],
+  "preco": 4220,
+  "de": null,
+  "url": "https://www.decathlon.com.br/esteira-ergometrica-eletrica-gallant-elite-2-9hp-16km-h-130kg-220v--gee13--2145653070/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/180370969/17895152838389.jpg?v=639257973669900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:50:09.057Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Esteira Ergométrica Elétrica Gallant Elite 2.9hp 16km/h 130kg 127v (GEE13)",
+  "ean": "7898648179270",
+  "marca": "Gallant",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Esteira"
+  ],
+  "preco": 3999,
+  "de": null,
+  "url": "https://www.decathlon.com.br/esteira-ergometrica-eletrica-gallant-elite-2-9hp-16km-h-130kg-127v--gee13--2145653066/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/180763048/17913636836315.jpg?v=639269613294000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:50:13.137Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Esteira Ergométrica Eletrica Gallant Elite 2.5hp 14km/h 120kg 127v (GEE12)",
+  "ean": "7898648179294",
+  "marca": "Gallant",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Equipamentos",
+  "caminhoLoja": [
+   "Equipamentos",
+   "Esteira"
+  ],
+  "preco": 3004,
+  "de": null,
+  "url": "https://www.decathlon.com.br/esteira-ergometrica-eletrica-gallant-elite-2-5hp-14km-h-120kg-127v--gee12--2145653065/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/180763065/17913652110623.jpg?v=639269620783830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2026-12-30T23:50:16.026Z"
  }
 ]
