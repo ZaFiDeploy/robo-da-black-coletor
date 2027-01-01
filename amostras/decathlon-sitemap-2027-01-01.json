@@ -2,1462 +2,6 @@
  {
   "fonte": "sitemap-decathlon",
   "loja": "Decathlon",
-  "titulo": "Camiseta Hurley Manga Longa Euro 22 WT24 Mescla Cinza",
-  "ean": "7909738882106",
-  "marca": "Hurley",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 141.3,
-  "de": 196,
-  "url": "https://www.decathlon.com.br/camiseta-hurley-manga-longa-euro-22-wt24-mescla-cinza-2145645098/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146340111/17182847971860.jpg?v=638550933166770000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:55:16.591Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Moletom RVCA Canguru Ruotolo Stack 280G WT24 Masculino Preto",
-  "ean": "7909846395383",
-  "marca": "RVCA",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Agasalhos e Fleeces"
-  ],
-  "preco": 330.3,
-  "de": 459,
-  "url": "https://www.decathlon.com.br/moletom-rvca-canguru-ruotolo-stack-280g-wt24-masculino-preto-2145645097/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146340101/17187985681014.jpg?v=638550933084770000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:55:20.043Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Sapatilha Quicksand para Beach Tennis Preta",
-  "ean": "6917111110358",
-  "marca": "QUICKSAND",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Sapatilhas"
-  ],
-  "preco": 56.57,
-  "de": 149.9,
-  "url": "https://www.decathlon.com.br/sapatilha-quicksand-para-beach-tennis-preta-2145645242/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146394279/17189030498289.jpg?v=638551064148000000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:55:23.100Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Sapatilha Quicksand para Beach Tennis Preta e Limão",
-  "ean": "6917111110433",
-  "marca": "QUICKSAND",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Sapatilhas"
-  ],
-  "preco": 55.44,
-  "de": 66.56,
-  "url": "https://www.decathlon.com.br/sapatilha-quicksand-para-beach-tennis-preta-e-limao-2145645243/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146394285/17189030328191.jpg?v=638551064149230000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:55:26.364Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Meia Umbro Cano Curto",
-  "ean": null,
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Meias",
-   "Meias"
-  ],
-  "preco": 29.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/meia-umbro-cano-curto-2145645265/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146779480/17189137474413.jpg?v=638552044472000000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:55:29.057Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Futsal Umbro Action",
-  "ean": "7909943592944",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 139.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-action-2145645288/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146410728/17190043008186.jpg?v=638551086280730000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:55:32.816Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Campo Umbro Cannon Jr",
-  "ean": "7909943590094",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 139.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-cannon-jr-2145645275/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146395112/17190049469604.jpg?v=638551066842000000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:55:35.786Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Campo Umbro Cannon",
-  "ean": "7909943586615",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 149.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-cannon-2145645383/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146441942/17190043513913.jpg?v=638551157033870000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:55:39.053Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Society Umbro Ultimate",
-  "ean": "7909943597970",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 229.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-society-umbro-ultimate-2145645507/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146397527/17190064314088.jpg?v=638551067501100000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:55:42.270Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Campo Umbro Action",
-  "ean": "7909943593507",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 139.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-action-2145645413/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146400133/17190055424875.jpg?v=638551070632800000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:55:45.491Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Futsal Umbro Cannon",
-  "ean": "7909943592500",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 149.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-cannon-2145645530/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146397756/17190049192297.jpg?v=638551067597370000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:55:48.707Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Campo Umbro Ultimate",
-  "ean": "7909943598113",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 229.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-ultimate-2145645567/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146863944/17190060914710.jpg?v=638552422429100000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:55:52.446Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Futsal Umbro Action",
-  "ean": "7909943592876",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 139.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-action-2145645449/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146589553/17190038562075.jpg?v=638551544550230000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:55:55.390Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Futsal Umbro Action",
-  "ean": "7909943592784",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 139.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-action-2145645560/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146414101/17190057649102.jpg?v=638551098629670000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:55:58.733Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Campo Umbro Fifty V",
-  "ean": "7909943599790",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 249.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-fifty-v-2145645572/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146398859/17190063886639.jpg?v=638551068090630000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:02.083Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Campo Umbro Action Jr",
-  "ean": "7909943591886",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 129.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-action-jr-2145645464/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146399642/17190043291399.jpg?v=638551069339900000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:05.207Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Futsal Umbro Ultimate",
-  "ean": "7909943597826",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 229.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-ultimate-2145645635/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146607535/17190051735748.jpg?v=638551550905000000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:07.776Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Blusa Corta Vento Feminina Under Armour Launch Lightweight",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisas"
-  ],
-  "preco": 369.99,
-  "de": 699.99,
-  "url": "https://www.decathlon.com.br/blusa-corta-vento-feminina-under-armour-launch-lightweight-2145645871/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146411994/17187520768933.jpg?v=638551088531530000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:11.202Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Jaqueta Salomon Bonatti Waterproof II Impermeável Corta Vento Feminina Preto",
-  "ean": "0195751341172",
-  "marca": "SALOMON",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Jaquetas"
-  ],
-  "preco": 1069.89,
-  "de": null,
-  "url": "https://www.decathlon.com.br/jaqueta-salomon-bonatti-waterproof-ii-impermeavel-corta-vento-feminina-preto-2145645816/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146410098/17192596789494.jpg?v=638551085370470000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:14.648Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Jaqueta Salomon Bonatti Waterproof II Impermeável Corta Vento Masculina Azul",
-  "ean": "0195751357036",
-  "marca": "SALOMON",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Jaquetas"
-  ],
-  "preco": 1069.89,
-  "de": null,
-  "url": "https://www.decathlon.com.br/jaqueta-salomon-bonatti-waterproof-ii-impermeavel-corta-vento-masculina-azul-2145645817/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146404448/17192610320715.jpg?v=638551075148570000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:21.427Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta de Treino Feminina Under Armour Vanish Energy",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 134.99,
-  "de": 289.99,
-  "url": "https://www.decathlon.com.br/camiseta-de-treino-feminina-under-armour-vanish-energy-2145645868/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170010172/17581391280753.jpg?v=638937359447670000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:24.461Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Regata de Treino Feminina Under Armour Vanish Energy",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Regatas"
-  ],
-  "preco": 94.99,
-  "de": 199.99,
-  "url": "https://www.decathlon.com.br/regata-de-treino-feminina-under-armour-vanish-energy-2145645888/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170010704/17581392123632.jpg?v=638937360335630000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:27.720Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Moletom Under Armour Pride Knit",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Agasalhos e Fleeces"
-  ],
-  "preco": 504.99,
-  "de": 799.99,
-  "url": "https://www.decathlon.com.br/moletom-under-armour-pride-knit-2145645891/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146407032/17189285713419.jpg?v=638551079777500000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:31.341Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Joelheira Futsal Acolchoada Progne",
-  "ean": "7898654422551",
-  "marca": "Progne",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Acessórios",
-  "caminhoLoja": [
-   "Acessórios",
-   "Trajes",
-   "Joelheiras"
-  ],
-  "preco": 71.16,
-  "de": null,
-  "url": "https://www.decathlon.com.br/joelheira-futsal-acolchoada-progne-2145645959/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/173051063/17195113161109.jpg?v=639023779545230000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:33.198Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Joelheira Futsal Acolchoada Progne",
-  "ean": "7898654422575",
-  "marca": "Progne",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Acessórios",
-  "caminhoLoja": [
-   "Acessórios",
-   "Trajes",
-   "Kits de Proteção"
-  ],
-  "preco": 71.71,
-  "de": null,
-  "url": "https://www.decathlon.com.br/joelheira-futsal-acolchoada-progne-2145645960/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/173554606/17581429462734.jpg?v=639040133606570000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:36.191Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis Under Armour Flow FUTR x Elite",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 609.99,
-  "de": 1399.99,
-  "url": "https://www.decathlon.com.br/tenis-under-armour-flow-futr-x-elite-2145645927/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146407885/17189612497535.jpg?v=638551081724930000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:39.519Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Shorts de Treino Masculino Under Armour Baseline Printed",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Inferiores",
-   "Bermudas e Shorts"
-  ],
-  "preco": 164.99,
-  "de": 279.99,
-  "url": "https://www.decathlon.com.br/shorts-de-treino-masculino-under-armour-baseline-printed-2145645946/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170010446/17581391659291.jpg?v=638937359826530000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:42.436Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Glutamina Sports Venum - 300g",
-  "ean": "7894401124815",
-  "marca": "VENUM",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Suplementos",
-  "caminhoLoja": [
-   "Suplementos",
-   "Aminoácidos",
-   "Glutamina"
-  ],
-  "preco": 75.5,
-  "de": null,
-  "url": "https://www.decathlon.com.br/glutamina-sports-venum---300g-2145646067/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146433155/17169234796912.jpg?v=638551103478600000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:45.019Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Futsal Umbro Action",
-  "ean": "7909943593019",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 139.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-action-2145646102/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146439389/17190033642624.jpg?v=638551121946470000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:48.456Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Futsal Umbro Mutant",
-  "ean": "7909943597390",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 199.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-mutant-2145646103/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146440093/17190052381373.jpg?v=638551135693370000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:52.463Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Campo Umbro Action",
-  "ean": "7909943593675",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 139.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-action-2145646107/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146441852/17190043755003.jpg?v=638551156895900000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:55.923Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Campo Umbro Cannon",
-  "ean": "7909943592708",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 149.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-cannon-2145646106/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146441716/17190066995906.jpg?v=638551156722770000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:56:59.842Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Chuteira Society Umbro Action",
-  "ean": "7909943593354",
-  "marca": "UMBRO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Chuteiras"
-  ],
-  "preco": 139.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/chuteira-society-umbro-action-2145646153/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146605958/17190046198986.jpg?v=638551548970730000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:03.156Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Antivibrador Titan Silent Avulso Branco",
-  "ean": "7862606430673",
-  "marca": "Titan",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Acessórios",
-  "caminhoLoja": [
-   "Acessórios",
-   "Apoio",
-   "Grips, Overgrips e Antivibradores"
-  ],
-  "preco": 15.02,
-  "de": 19.9,
-  "url": "https://www.decathlon.com.br/antivibrador-titan-silent-avulso-branco-2145646209/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146784326/17186474952547.jpg?v=638552107048200000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:05.898Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Cushion Grip Gamma Ultra Textured Preto",
-  "ean": null,
-  "marca": "Gamma",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Acessórios",
-  "caminhoLoja": [
-   "Acessórios",
-   "Apoio",
-   "Grips, Overgrips e Antivibradores"
-  ],
-  "preco": 59.42,
-  "de": 69.9,
-  "url": "https://www.decathlon.com.br/cushion-grip-gamma-ultra-textured-preto-2145646207/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146784311/17151156588567.jpg?v=638552107039570000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:08.490Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Munhequeira Babolat Logo Curta com 02 Unidade Branca e Vermelha",
-  "ean": "3324922116395",
-  "marca": "Babolat",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Acessórios",
-  "caminhoLoja": [
-   "Acessórios",
-   "Trajes",
-   "Munhequeiras"
-  ],
-  "preco": 67.92,
-  "de": 79.9,
-  "url": "https://www.decathlon.com.br/munhequeira-babolat-logo-curta-com-02-unidade-branca-e-vermelha-2145646208/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146784317/17186478407413.jpg?v=638552107045670000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:13.630Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Toalha Babolat Medium Towel Marinho e Vermelho",
-  "ean": "3324922116302",
-  "marca": "Babolat",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Acessórios",
-  "caminhoLoja": [
-   "Acessórios",
-   "Apoio",
-   "Toalhas"
-  ],
-  "preco": 189.9,
-  "de": null,
-  "url": "https://www.decathlon.com.br/toalha-babolat-medium-towel-marinho-e-vermelho-2145646260/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146967945/17187339137897.jpg?v=638552714492270000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:16.802Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Moletom Hurley Canguru Block Party WT24 Masculino Vermelho",
-  "ean": "7909738808502",
-  "marca": "Hurley",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Agasalhos e Fleeces"
-  ],
-  "preco": 235.8,
-  "de": 327,
-  "url": "https://www.decathlon.com.br/moletom-hurley-canguru-block-party-wt24-masculino-vermelho-2145646581/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/148144097/17182858478809.jpg?v=638556376381930000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:20.644Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Moletom Element Canguru Vertical 280G W24 Masculino Verde",
-  "ean": "7909846381461",
-  "marca": "Element",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Agasalhos e Fleeces"
-  ],
-  "preco": 263.7,
-  "de": 367,
-  "url": "https://www.decathlon.com.br/moletom-element-canguru-vertical-280g-w24-masculino-verde-2145646614/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/147558182/17188022075766.jpg?v=638554562564770000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:25.298Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Moletom Rip Curl Circle GM 10 WT24 Masculino Preto",
-  "ean": "7908680979230",
-  "marca": "Rip Curl",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Agasalhos e Fleeces"
-  ],
-  "preco": 282.6,
-  "de": 393,
-  "url": "https://www.decathlon.com.br/moletom-rip-curl-circle-gm-10-wt24-masculino-preto-2145646497/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/147561415/17126862848141.jpg?v=638554572103930000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:28.635Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Shampoo Dermoclen de Hipismo Tea Tree 1 Litro Trot",
-  "ean": null,
-  "marca": "TROT",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Acessórios",
-  "caminhoLoja": [
-   "Acessórios",
-   "Manutenção",
-   "Tratamentos do Cavalo"
-  ],
-  "preco": 79.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/shampoo-dermoclen-de-hipismo-tea-tree-1-litro-branca-8682019-trot/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/121848909/-shampoo-dermoclean-trot-1l-no-size1.jpg?v=638469861598430000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:31.237Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Goma de Carboidrato com Cafeína e Palatinose We On Tangerina",
-  "ean": "7893595728014",
-  "marca": "WE ON",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Suplementos",
-  "caminhoLoja": [
-   "Suplementos",
-   "Nutrição",
-   "Palatinose"
-  ],
-  "preco": 19.99,
-  "de": null,
-  "url": "https://www.decathlon.com.br/gum-energy-palatinose-60g-we-on-tangerina-8682072-decathlon/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/165331585/-energy-gum-weon-60g-tangerina-no-size1.jpg?v=639258601455230000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:34.121Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis de Corrida Masculino Mizuno Wave Vitality 5",
-  "ean": "7894756276870",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 279.99,
-  "de": 499.99,
-  "url": "https://www.decathlon.com.br/tenis-de-corrida-masculino-mizuno-wave-vitality-5-2145568195/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/173357872/17581434361218.jpg?v=639034075907200000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:37.203Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Tênis de Corrida Masculino Mizuno Goya",
-  "ean": "7894756138505",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Calçados",
-  "caminhoLoja": [
-   "Calçados",
-   "Calçados",
-   "Tênis"
-  ],
-  "preco": 249.99,
-  "de": 359.99,
-  "url": "https://www.decathlon.com.br/tenis-de-corrida-masculino-mizuno-goya-2145568203/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/172880361/17581432391347.jpg?v=639019226414200000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:38.796Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta Puma Cotton Masculina",
-  "ean": "7891290009780",
-  "marca": "Puma",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 75.9,
-  "de": 94.9,
-  "url": "https://www.decathlon.com.br/camiseta-puma-cotton-masculina-2145568311/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/118476936/17081683906617.jpg?v=638458521858470000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:42.147Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta Puma Cotton Masculina",
-  "ean": "7891290041063",
-  "marca": "Puma",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 75.9,
-  "de": 94.9,
-  "url": "https://www.decathlon.com.br/camiseta-puma-cotton-masculina-2145568587/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/119053895/17081681464191.jpg?v=638460381678070000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:45.519Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta Lost Noise SM24 Masculina Branco",
-  "ean": "7908607768954",
-  "marca": "Lost",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 141.3,
-  "de": 196,
-  "url": "https://www.decathlon.com.br/camiseta-lost-noise-sm24-masculina-branco-2145568637/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/118481070/17068018762695.jpg?v=638458525280000000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:49.085Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta Quiksilver Tijuana WT24 Masculina Preto",
-  "ean": "7909846419041",
-  "marca": "Quiksilver",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 131.4,
-  "de": 183,
-  "url": "https://www.decathlon.com.br/camiseta-quiksilver-tijuana-wt24-masculina-preto-2145568641/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/118481106/17098178711123.jpg?v=638458525421070000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:52.298Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Pegador de bolas portátil - Joola Pick Up Net",
-  "ean": "4002560227213",
-  "marca": "Joola",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Acessórios",
-  "caminhoLoja": [
-   "Acessórios",
-   "Apoio",
-   "Diversos"
-  ],
-  "preco": 216,
-  "de": 228,
-  "url": "https://www.decathlon.com.br/pegador-de-bolas-portatil---joola-pick-up-net-2145568662/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/118504423/17073329956172.jpg?v=638458582119530000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:55.789Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Moletom Masculino Under Armour Curry Acid Wash",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Agasalhos e Fleeces"
-  ],
-  "preco": 419.99,
-  "de": 659.99,
-  "url": "https://www.decathlon.com.br/moletom-masculino-under-armour-curry-acid-wash-2145568837/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170025599/17581413320588.jpg?v=638937381499830000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:57:58.997Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Top de Treino Feminino Under Armour Seamless Low",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Tops e Croppeds"
-  ],
-  "preco": 179.99,
-  "de": 349.99,
-  "url": "https://www.decathlon.com.br/top-de-treino-feminino-under-armour-seamless-low-2145568843/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170025169/17581412470852.jpg?v=638937380622070000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:02.130Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta de Corrida Masculina Under Armour Streaker Run",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 129.99,
-  "de": 199.99,
-  "url": "https://www.decathlon.com.br/camiseta-de-corrida-masculina-under-armour-streaker-run-2145568822/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170022928/17581410181507.jpg?v=638937378433630000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:05.183Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta de Treino Masculina Mizuno Run Easy 4",
-  "ean": "7893659625709",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 119.99,
-  "de": 159.99,
-  "url": "https://www.decathlon.com.br/camiseta-de-treino-masculina-mizuno-run-easy-4-2145568874/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/118546984/17096699983291.jpg?v=638458723369930000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:08.849Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta de Treino Feminina Mizuno High",
-  "ean": "7893659622159",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 119.99,
-  "de": 209.99,
-  "url": "https://www.decathlon.com.br/camiseta-de-treino-feminina-mizuno-high-2145568868/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/118546765/17096699812164.jpg?v=638458723308230000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:12.210Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Camiseta de Manga Longa de Corrida Feminina Under Armour Qualifier 1/2 Zip",
-  "ean": null,
-  "marca": "UNDER ARMOUR",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Camisetas"
-  ],
-  "preco": 354.99,
-  "de": 399.99,
-  "url": "https://www.decathlon.com.br/camiseta-de-manga-longa-de-corrida-feminina-under-armour-qualifier-1-2-zip-2145568864/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/119090775/17096795052143.jpg?v=638460522952030000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:15.499Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
-  "titulo": "Top de Treino Feminino Mizuno High Support",
-  "ean": "7893659622128",
-  "marca": "MIZUNO",
-  "modelo": null,
-  "cat": null,
-  "catLoja": "Roupas",
-  "caminhoLoja": [
-   "Roupas",
-   "Superiores",
-   "Tops e Croppeds"
-  ],
-  "preco": 154.99,
-  "de": 249.99,
-  "url": "https://www.decathlon.com.br/top-de-treino-feminino-mizuno-high-support-2145568877/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170034650/17581428925528.jpg?v=638937397098470000",
-  "vendedor": {
-   "oficial": true,
-   "nome": null,
-   "reputacao": null
-  },
-  "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:18.513Z"
- },
- {
-  "fonte": "sitemap-decathlon",
-  "loja": "Decathlon",
   "titulo": "Camiseta Manga Longa de Treino Masculina Mizuno Nirvana",
   "ean": "7894929596170",
   "marca": "MIZUNO",
@@ -1484,6 +28,1462 @@
  {
   "fonte": "sitemap-decathlon",
   "loja": "Decathlon",
+  "titulo": "Camiseta Hurley Manga Longa Euro 22 WT24 Mescla Cinza",
+  "ean": "7909738882106",
+  "marca": "Hurley",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 141.3,
+  "de": 196,
+  "url": "https://www.decathlon.com.br/camiseta-hurley-manga-longa-euro-22-wt24-mescla-cinza-2145645098/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146340111/17182847971860.jpg?v=638550933166770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:52:37.960Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom RVCA Canguru Ruotolo Stack 280G WT24 Masculino Preto",
+  "ean": "7909846395383",
+  "marca": "RVCA",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 330.3,
+  "de": 459,
+  "url": "https://www.decathlon.com.br/moletom-rvca-canguru-ruotolo-stack-280g-wt24-masculino-preto-2145645097/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146340101/17187985681014.jpg?v=638550933084770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:52:42.629Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Sapatilha Quicksand para Beach Tennis Preta",
+  "ean": "6917111110358",
+  "marca": "QUICKSAND",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Sapatilhas"
+  ],
+  "preco": 56.57,
+  "de": 149.9,
+  "url": "https://www.decathlon.com.br/sapatilha-quicksand-para-beach-tennis-preta-2145645242/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146394279/17189030498289.jpg?v=638551064148000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:52:45.523Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Sapatilha Quicksand para Beach Tennis Preta e Limão",
+  "ean": "6917111110433",
+  "marca": "QUICKSAND",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Sapatilhas"
+  ],
+  "preco": 55.44,
+  "de": 66.56,
+  "url": "https://www.decathlon.com.br/sapatilha-quicksand-para-beach-tennis-preta-e-limao-2145645243/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146394285/17189030328191.jpg?v=638551064149230000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:52:48.636Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Meia Umbro Cano Curto",
+  "ean": null,
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Meias",
+   "Meias"
+  ],
+  "preco": 29.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/meia-umbro-cano-curto-2145645265/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146779480/17189137474413.jpg?v=638552044472000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:52:52.153Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Futsal Umbro Action",
+  "ean": "7909943592944",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 139.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-action-2145645288/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146410728/17190043008186.jpg?v=638551086280730000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:52:55.442Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Campo Umbro Cannon Jr",
+  "ean": "7909943590094",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 139.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-cannon-jr-2145645275/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146395112/17190049469604.jpg?v=638551066842000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:52:58.895Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Campo Umbro Cannon",
+  "ean": "7909943586615",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 149.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-cannon-2145645383/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146441942/17190043513913.jpg?v=638551157033870000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:02.575Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Society Umbro Ultimate",
+  "ean": "7909943597970",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 229.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-society-umbro-ultimate-2145645507/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146397527/17190064314088.jpg?v=638551067501100000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:05.826Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Campo Umbro Action",
+  "ean": "7909943593507",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 139.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-action-2145645413/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146400133/17190055424875.jpg?v=638551070632800000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:10.060Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Futsal Umbro Cannon",
+  "ean": "7909943592500",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 149.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-cannon-2145645530/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146397756/17190049192297.jpg?v=638551067597370000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:13.500Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Campo Umbro Ultimate",
+  "ean": "7909943598113",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 229.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-ultimate-2145645567/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146863944/17190060914710.jpg?v=638552422429100000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:16.314Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Futsal Umbro Action",
+  "ean": "7909943592876",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 139.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-action-2145645449/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146589553/17190038562075.jpg?v=638551544550230000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:19.341Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Futsal Umbro Action",
+  "ean": "7909943592784",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 139.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-action-2145645560/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146414101/17190057649102.jpg?v=638551098629670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:23.369Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Campo Umbro Fifty V",
+  "ean": "7909943599790",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 249.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-fifty-v-2145645572/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146398859/17190063886639.jpg?v=638551068090630000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:27.229Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Campo Umbro Action Jr",
+  "ean": "7909943591886",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 129.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-action-jr-2145645464/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146399642/17190043291399.jpg?v=638551069339900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:31.348Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Futsal Umbro Ultimate",
+  "ean": "7909943597826",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 229.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-ultimate-2145645635/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146607535/17190051735748.jpg?v=638551550905000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:34.800Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Blusa Corta Vento Feminina Under Armour Launch Lightweight",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisas"
+  ],
+  "preco": 369.99,
+  "de": 699.99,
+  "url": "https://www.decathlon.com.br/blusa-corta-vento-feminina-under-armour-launch-lightweight-2145645871/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146411994/17187520768933.jpg?v=638551088531530000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:38.791Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Jaqueta Salomon Bonatti Waterproof II Impermeável Corta Vento Feminina Preto",
+  "ean": "0195751341172",
+  "marca": "SALOMON",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Jaquetas"
+  ],
+  "preco": 1069.89,
+  "de": null,
+  "url": "https://www.decathlon.com.br/jaqueta-salomon-bonatti-waterproof-ii-impermeavel-corta-vento-feminina-preto-2145645816/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146410098/17192596789494.jpg?v=638551085370470000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:42.375Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Jaqueta Salomon Bonatti Waterproof II Impermeável Corta Vento Masculina Azul",
+  "ean": "0195751357036",
+  "marca": "SALOMON",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Jaquetas"
+  ],
+  "preco": 1069.89,
+  "de": null,
+  "url": "https://www.decathlon.com.br/jaqueta-salomon-bonatti-waterproof-ii-impermeavel-corta-vento-masculina-azul-2145645817/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146404448/17192610320715.jpg?v=638551075148570000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:46.739Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta de Treino Feminina Under Armour Vanish Energy",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 134.99,
+  "de": 289.99,
+  "url": "https://www.decathlon.com.br/camiseta-de-treino-feminina-under-armour-vanish-energy-2145645868/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170010172/17581391280753.jpg?v=638937359447670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:49.535Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Regata de Treino Feminina Under Armour Vanish Energy",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Regatas"
+  ],
+  "preco": 94.99,
+  "de": 199.99,
+  "url": "https://www.decathlon.com.br/regata-de-treino-feminina-under-armour-vanish-energy-2145645888/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170010704/17581392123632.jpg?v=638937360335630000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:52.330Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom Under Armour Pride Knit",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 504.99,
+  "de": 799.99,
+  "url": "https://www.decathlon.com.br/moletom-under-armour-pride-knit-2145645891/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146407032/17189285713419.jpg?v=638551079777500000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:56.919Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Joelheira Futsal Acolchoada Progne",
+  "ean": "7898654422551",
+  "marca": "Progne",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Joelheiras"
+  ],
+  "preco": 71.16,
+  "de": null,
+  "url": "https://www.decathlon.com.br/joelheira-futsal-acolchoada-progne-2145645959/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/173051063/17195113161109.jpg?v=639023779545230000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:53:59.726Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Joelheira Futsal Acolchoada Progne",
+  "ean": "7898654422575",
+  "marca": "Progne",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Kits de Proteção"
+  ],
+  "preco": 71.71,
+  "de": null,
+  "url": "https://www.decathlon.com.br/joelheira-futsal-acolchoada-progne-2145645960/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/173554606/17581429462734.jpg?v=639040133606570000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:02.969Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis Under Armour Flow FUTR x Elite",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 609.99,
+  "de": 1399.99,
+  "url": "https://www.decathlon.com.br/tenis-under-armour-flow-futr-x-elite-2145645927/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146407885/17189612497535.jpg?v=638551081724930000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:06.639Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Shorts de Treino Masculino Under Armour Baseline Printed",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Inferiores",
+   "Bermudas e Shorts"
+  ],
+  "preco": 164.99,
+  "de": 279.99,
+  "url": "https://www.decathlon.com.br/shorts-de-treino-masculino-under-armour-baseline-printed-2145645946/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170010446/17581391659291.jpg?v=638937359826530000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:09.914Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Glutamina Sports Venum - 300g",
+  "ean": "7894401124815",
+  "marca": "VENUM",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Aminoácidos",
+   "Glutamina"
+  ],
+  "preco": 75.5,
+  "de": null,
+  "url": "https://www.decathlon.com.br/glutamina-sports-venum---300g-2145646067/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146433155/17169234796912.jpg?v=638551103478600000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:12.877Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Futsal Umbro Action",
+  "ean": "7909943593019",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 139.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-action-2145646102/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146439389/17190033642624.jpg?v=638551121946470000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:15.916Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Futsal Umbro Mutant",
+  "ean": "7909943597390",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 199.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-futsal-umbro-mutant-2145646103/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146440093/17190052381373.jpg?v=638551135693370000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:19.793Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Campo Umbro Action",
+  "ean": "7909943593675",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 139.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-action-2145646107/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146441852/17190043755003.jpg?v=638551156895900000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:22.449Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Campo Umbro Cannon",
+  "ean": "7909943592708",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 149.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-campo-umbro-cannon-2145646106/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146441716/17190066995906.jpg?v=638551156722770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:25.827Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Chuteira Society Umbro Action",
+  "ean": "7909943593354",
+  "marca": "UMBRO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Chuteiras"
+  ],
+  "preco": 139.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/chuteira-society-umbro-action-2145646153/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146605958/17190046198986.jpg?v=638551548970730000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:30.402Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Antivibrador Titan Silent Avulso Branco",
+  "ean": "7862606430673",
+  "marca": "Titan",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Grips, Overgrips e Antivibradores"
+  ],
+  "preco": 15.02,
+  "de": 19.9,
+  "url": "https://www.decathlon.com.br/antivibrador-titan-silent-avulso-branco-2145646209/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146784326/17186474952547.jpg?v=638552107048200000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:33.934Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Cushion Grip Gamma Ultra Textured Preto",
+  "ean": null,
+  "marca": "Gamma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Grips, Overgrips e Antivibradores"
+  ],
+  "preco": 59.42,
+  "de": 69.9,
+  "url": "https://www.decathlon.com.br/cushion-grip-gamma-ultra-textured-preto-2145646207/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146784311/17151156588567.jpg?v=638552107039570000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:38.130Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Munhequeira Babolat Logo Curta com 02 Unidade Branca e Vermelha",
+  "ean": "3324922116395",
+  "marca": "Babolat",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Trajes",
+   "Munhequeiras"
+  ],
+  "preco": 67.92,
+  "de": 79.9,
+  "url": "https://www.decathlon.com.br/munhequeira-babolat-logo-curta-com-02-unidade-branca-e-vermelha-2145646208/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146784317/17186478407413.jpg?v=638552107045670000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:42.562Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Toalha Babolat Medium Towel Marinho e Vermelho",
+  "ean": "3324922116302",
+  "marca": "Babolat",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Toalhas"
+  ],
+  "preco": 189.9,
+  "de": null,
+  "url": "https://www.decathlon.com.br/toalha-babolat-medium-towel-marinho-e-vermelho-2145646260/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/146967945/17187339137897.jpg?v=638552714492270000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:45.433Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom Hurley Canguru Block Party WT24 Masculino Vermelho",
+  "ean": "7909738808502",
+  "marca": "Hurley",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 235.8,
+  "de": 327,
+  "url": "https://www.decathlon.com.br/moletom-hurley-canguru-block-party-wt24-masculino-vermelho-2145646581/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/148144097/17182858478809.jpg?v=638556376381930000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:48.762Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom Element Canguru Vertical 280G W24 Masculino Verde",
+  "ean": "7909846381461",
+  "marca": "Element",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 263.7,
+  "de": 367,
+  "url": "https://www.decathlon.com.br/moletom-element-canguru-vertical-280g-w24-masculino-verde-2145646614/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/147558182/17188022075766.jpg?v=638554562564770000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:51.744Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom Rip Curl Circle GM 10 WT24 Masculino Preto",
+  "ean": "7908680979230",
+  "marca": "Rip Curl",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 282.6,
+  "de": 393,
+  "url": "https://www.decathlon.com.br/moletom-rip-curl-circle-gm-10-wt24-masculino-preto-2145646497/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/147561415/17126862848141.jpg?v=638554572103930000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:54.990Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Shampoo Dermoclen de Hipismo Tea Tree 1 Litro Trot",
+  "ean": null,
+  "marca": "TROT",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Manutenção",
+   "Tratamentos do Cavalo"
+  ],
+  "preco": 79.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/shampoo-dermoclen-de-hipismo-tea-tree-1-litro-branca-8682019-trot/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/121848909/-shampoo-dermoclean-trot-1l-no-size1.jpg?v=638469861598430000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:54:58.132Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Goma de Carboidrato com Cafeína e Palatinose We On Tangerina",
+  "ean": "7893595728014",
+  "marca": "WE ON",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Suplementos",
+  "caminhoLoja": [
+   "Suplementos",
+   "Nutrição",
+   "Palatinose"
+  ],
+  "preco": 19.99,
+  "de": null,
+  "url": "https://www.decathlon.com.br/gum-energy-palatinose-60g-we-on-tangerina-8682072-decathlon/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/165331585/-energy-gum-weon-60g-tangerina-no-size1.jpg?v=639258601455230000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:55:00.926Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis de Corrida Masculino Mizuno Wave Vitality 5",
+  "ean": "7894756276870",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 279.99,
+  "de": 499.99,
+  "url": "https://www.decathlon.com.br/tenis-de-corrida-masculino-mizuno-wave-vitality-5-2145568195/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/173357872/17581434361218.jpg?v=639034075907200000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:55:04.256Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Tênis de Corrida Masculino Mizuno Goya",
+  "ean": "7894756138505",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Calçados",
+  "caminhoLoja": [
+   "Calçados",
+   "Calçados",
+   "Tênis"
+  ],
+  "preco": 249.99,
+  "de": 359.99,
+  "url": "https://www.decathlon.com.br/tenis-de-corrida-masculino-mizuno-goya-2145568203/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/172880361/17581432391347.jpg?v=639019226414200000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:55:07.314Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Puma Cotton Masculina",
+  "ean": "7891290009780",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 75.9,
+  "de": 94.9,
+  "url": "https://www.decathlon.com.br/camiseta-puma-cotton-masculina-2145568311/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/118476936/17081683906617.jpg?v=638458521858470000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:55:10.616Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Puma Cotton Masculina",
+  "ean": "7891290041063",
+  "marca": "Puma",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 75.9,
+  "de": 94.9,
+  "url": "https://www.decathlon.com.br/camiseta-puma-cotton-masculina-2145568587/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/119053895/17081681464191.jpg?v=638460381678070000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:55:14.467Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Lost Noise SM24 Masculina Branco",
+  "ean": "7908607768954",
+  "marca": "Lost",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 141.3,
+  "de": 196,
+  "url": "https://www.decathlon.com.br/camiseta-lost-noise-sm24-masculina-branco-2145568637/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/118481070/17068018762695.jpg?v=638458525280000000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:55:18.265Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta Quiksilver Tijuana WT24 Masculina Preto",
+  "ean": "7909846419041",
+  "marca": "Quiksilver",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 131.4,
+  "de": 183,
+  "url": "https://www.decathlon.com.br/camiseta-quiksilver-tijuana-wt24-masculina-preto-2145568641/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/118481106/17098178711123.jpg?v=638458525421070000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:55:21.247Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Pegador de bolas portátil - Joola Pick Up Net",
+  "ean": "4002560227213",
+  "marca": "Joola",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Acessórios",
+  "caminhoLoja": [
+   "Acessórios",
+   "Apoio",
+   "Diversos"
+  ],
+  "preco": 216,
+  "de": 228,
+  "url": "https://www.decathlon.com.br/pegador-de-bolas-portatil---joola-pick-up-net-2145568662/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/118504423/17073329956172.jpg?v=638458582119530000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:55:24.206Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Moletom Masculino Under Armour Curry Acid Wash",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Agasalhos e Fleeces"
+  ],
+  "preco": 419.99,
+  "de": 659.99,
+  "url": "https://www.decathlon.com.br/moletom-masculino-under-armour-curry-acid-wash-2145568837/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170025599/17581413320588.jpg?v=638937381499830000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:55:27.636Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Top de Treino Feminino Under Armour Seamless Low",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Tops e Croppeds"
+  ],
+  "preco": 179.99,
+  "de": 349.99,
+  "url": "https://www.decathlon.com.br/top-de-treino-feminino-under-armour-seamless-low-2145568843/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170025169/17581412470852.jpg?v=638937380622070000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:55:30.430Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta de Corrida Masculina Under Armour Streaker Run",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 129.99,
+  "de": 199.99,
+  "url": "https://www.decathlon.com.br/camiseta-de-corrida-masculina-under-armour-streaker-run-2145568822/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170022928/17581410181507.jpg?v=638937378433630000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:55:33.704Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta de Treino Masculina Mizuno Run Easy 4",
+  "ean": "7893659625709",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 119.99,
+  "de": 159.99,
+  "url": "https://www.decathlon.com.br/camiseta-de-treino-masculina-mizuno-run-easy-4-2145568874/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/118546984/17096699983291.jpg?v=638458723369930000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:55:36.738Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta de Treino Feminina Mizuno High",
+  "ean": "7893659622159",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 119.99,
+  "de": 209.99,
+  "url": "https://www.decathlon.com.br/camiseta-de-treino-feminina-mizuno-high-2145568868/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/118546765/17096699812164.jpg?v=638458723308230000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:55:39.573Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Camiseta de Manga Longa de Corrida Feminina Under Armour Qualifier 1/2 Zip",
+  "ean": null,
+  "marca": "UNDER ARMOUR",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Camisetas"
+  ],
+  "preco": 354.99,
+  "de": 399.99,
+  "url": "https://www.decathlon.com.br/camiseta-de-manga-longa-de-corrida-feminina-under-armour-qualifier-1-2-zip-2145568864/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/119090775/17096795052143.jpg?v=638460522952030000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:55:43.188Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
+  "titulo": "Top de Treino Feminino Mizuno High Support",
+  "ean": "7893659622128",
+  "marca": "MIZUNO",
+  "modelo": null,
+  "cat": null,
+  "catLoja": "Roupas",
+  "caminhoLoja": [
+   "Roupas",
+   "Superiores",
+   "Tops e Croppeds"
+  ],
+  "preco": 154.99,
+  "de": 249.99,
+  "url": "https://www.decathlon.com.br/top-de-treino-feminino-mizuno-high-support-2145568877/p",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/170034650/17581428925528.jpg?v=638937397098470000",
+  "vendedor": {
+   "oficial": true,
+   "nome": null,
+   "reputacao": null
+  },
+  "disponivel": true,
+  "coletadoEm": "2027-01-01T22:55:46.447Z"
+ },
+ {
+  "fonte": "sitemap-decathlon",
+  "loja": "Decathlon",
   "titulo": "Camiseta de Treino Masculina Mizuno Run Spark",
   "ean": "7894756442862",
   "marca": "MIZUNO",
@@ -1505,7 +1505,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:24.807Z"
+  "coletadoEm": "2027-01-01T22:55:51.722Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1531,7 +1531,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:26.394Z"
+  "coletadoEm": "2027-01-01T22:55:54.825Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1556,7 +1556,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:29.089Z"
+  "coletadoEm": "2027-01-01T22:55:57.498Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1582,7 +1582,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:32.388Z"
+  "coletadoEm": "2027-01-01T22:56:00.258Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1608,7 +1608,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:35.401Z"
+  "coletadoEm": "2027-01-01T22:56:03.399Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1634,7 +1634,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:39.100Z"
+  "coletadoEm": "2027-01-01T22:56:06.707Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1660,7 +1660,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:42.286Z"
+  "coletadoEm": "2027-01-01T22:56:09.193Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1686,7 +1686,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:45.931Z"
+  "coletadoEm": "2027-01-01T22:56:12.366Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1712,7 +1712,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:49.235Z"
+  "coletadoEm": "2027-01-01T22:56:15.168Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1738,7 +1738,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:51.818Z"
+  "coletadoEm": "2027-01-01T22:56:18.063Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1764,7 +1764,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:55.394Z"
+  "coletadoEm": "2027-01-01T22:56:21.224Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1790,7 +1790,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:58:59.110Z"
+  "coletadoEm": "2027-01-01T22:56:24.049Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1816,7 +1816,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:02.400Z"
+  "coletadoEm": "2027-01-01T22:56:26.956Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1842,7 +1842,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:05.624Z"
+  "coletadoEm": "2027-01-01T22:56:29.729Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1868,7 +1868,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:10.673Z"
+  "coletadoEm": "2027-01-01T22:56:32.915Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1893,7 +1893,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:13.657Z"
+  "coletadoEm": "2027-01-01T22:56:34.543Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1919,7 +1919,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:16.946Z"
+  "coletadoEm": "2027-01-01T22:56:37.727Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1945,7 +1945,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:20.381Z"
+  "coletadoEm": "2027-01-01T22:56:40.954Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1971,7 +1971,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:23.323Z"
+  "coletadoEm": "2027-01-01T22:56:43.834Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -1997,7 +1997,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:26.288Z"
+  "coletadoEm": "2027-01-01T22:56:47.182Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2023,7 +2023,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:30.038Z"
+  "coletadoEm": "2027-01-01T22:56:50.286Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2049,7 +2049,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:32.942Z"
+  "coletadoEm": "2027-01-01T22:56:53.114Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2075,7 +2075,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:36.534Z"
+  "coletadoEm": "2027-01-01T22:56:56.219Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2101,7 +2101,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:39.519Z"
+  "coletadoEm": "2027-01-01T22:57:00.368Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2127,7 +2127,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:42.764Z"
+  "coletadoEm": "2027-01-01T22:57:03.583Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2153,7 +2153,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:47.499Z"
+  "coletadoEm": "2027-01-01T22:57:07.134Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2179,7 +2179,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:50.087Z"
+  "coletadoEm": "2027-01-01T22:57:08.706Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2205,7 +2205,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:53.573Z"
+  "coletadoEm": "2027-01-01T22:57:11.614Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2231,7 +2231,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:56.492Z"
+  "coletadoEm": "2027-01-01T22:57:14.824Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2257,7 +2257,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T13:59:59.569Z"
+  "coletadoEm": "2027-01-01T22:57:18.395Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2283,7 +2283,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:02.691Z"
+  "coletadoEm": "2027-01-01T22:57:21.539Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2309,7 +2309,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:06.767Z"
+  "coletadoEm": "2027-01-01T22:57:24.641Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2335,7 +2335,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:10.960Z"
+  "coletadoEm": "2027-01-01T22:57:28.313Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2360,7 +2360,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:13.907Z"
+  "coletadoEm": "2027-01-01T22:57:30.745Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2386,7 +2386,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:17.414Z"
+  "coletadoEm": "2027-01-01T22:57:33.792Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2411,7 +2411,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:20.792Z"
+  "coletadoEm": "2027-01-01T22:57:36.811Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2437,7 +2437,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:23.886Z"
+  "coletadoEm": "2027-01-01T22:57:40.002Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2463,7 +2463,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:27.526Z"
+  "coletadoEm": "2027-01-01T22:57:42.841Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2489,7 +2489,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:31.148Z"
+  "coletadoEm": "2027-01-01T22:57:45.463Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2515,7 +2515,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:32.739Z"
+  "coletadoEm": "2027-01-01T22:57:48.559Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2541,7 +2541,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:36.266Z"
+  "coletadoEm": "2027-01-01T22:57:53.025Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2567,7 +2567,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:40.130Z"
+  "coletadoEm": "2027-01-01T22:57:54.600Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2593,7 +2593,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:43.284Z"
+  "coletadoEm": "2027-01-01T22:57:57.549Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2619,7 +2619,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:46.193Z"
+  "coletadoEm": "2027-01-01T22:58:00.580Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2645,7 +2645,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:48.968Z"
+  "coletadoEm": "2027-01-01T22:58:04.047Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2671,7 +2671,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:51.463Z"
+  "coletadoEm": "2027-01-01T22:58:07.092Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2697,7 +2697,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:54.725Z"
+  "coletadoEm": "2027-01-01T22:58:10.698Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2723,7 +2723,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:00:57.719Z"
+  "coletadoEm": "2027-01-01T22:58:13.900Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2749,7 +2749,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:01.280Z"
+  "coletadoEm": "2027-01-01T22:58:16.977Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2775,7 +2775,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:04.560Z"
+  "coletadoEm": "2027-01-01T22:58:21.190Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2801,7 +2801,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:07.385Z"
+  "coletadoEm": "2027-01-01T22:58:24.878Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2827,7 +2827,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:10.671Z"
+  "coletadoEm": "2027-01-01T22:58:28.787Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2853,7 +2853,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:14.446Z"
+  "coletadoEm": "2027-01-01T22:58:31.769Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2879,7 +2879,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:17.409Z"
+  "coletadoEm": "2027-01-01T22:58:36.355Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2904,7 +2904,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:20.795Z"
+  "coletadoEm": "2027-01-01T22:58:39.107Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2930,7 +2930,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:25.315Z"
+  "coletadoEm": "2027-01-01T22:58:42.942Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2955,7 +2955,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:28.453Z"
+  "coletadoEm": "2027-01-01T22:58:46.235Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -2981,7 +2981,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:32.483Z"
+  "coletadoEm": "2027-01-01T22:58:49.110Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3007,7 +3007,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:35.667Z"
+  "coletadoEm": "2027-01-01T22:58:52.668Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3033,7 +3033,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:38.383Z"
+  "coletadoEm": "2027-01-01T22:58:55.820Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3059,7 +3059,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:41.552Z"
+  "coletadoEm": "2027-01-01T22:58:59.064Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3085,7 +3085,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:44.775Z"
+  "coletadoEm": "2027-01-01T22:59:01.979Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3111,7 +3111,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:47.514Z"
+  "coletadoEm": "2027-01-01T22:59:05.171Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3137,7 +3137,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:53.817Z"
+  "coletadoEm": "2027-01-01T22:59:11.760Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3163,7 +3163,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:01:57.510Z"
+  "coletadoEm": "2027-01-01T22:59:15.127Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3189,7 +3189,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:00.637Z"
+  "coletadoEm": "2027-01-01T22:59:17.755Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3215,7 +3215,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:05.181Z"
+  "coletadoEm": "2027-01-01T22:59:21.389Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3241,7 +3241,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:07.845Z"
+  "coletadoEm": "2027-01-01T22:59:24.874Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3266,7 +3266,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:10.489Z"
+  "coletadoEm": "2027-01-01T22:59:27.898Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3292,7 +3292,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:13.773Z"
+  "coletadoEm": "2027-01-01T22:59:30.758Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3318,7 +3318,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:17.527Z"
+  "coletadoEm": "2027-01-01T22:59:33.747Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3344,7 +3344,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:20.958Z"
+  "coletadoEm": "2027-01-01T22:59:38.332Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3370,7 +3370,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:24.370Z"
+  "coletadoEm": "2027-01-01T22:59:41.719Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3396,7 +3396,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:26.228Z"
+  "coletadoEm": "2027-01-01T22:59:45.138Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3422,7 +3422,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:29.244Z"
+  "coletadoEm": "2027-01-01T22:59:48.941Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3448,7 +3448,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:32.830Z"
+  "coletadoEm": "2027-01-01T22:59:52.467Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3474,7 +3474,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:36.475Z"
+  "coletadoEm": "2027-01-01T22:59:56.204Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3500,7 +3500,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:38.303Z"
+  "coletadoEm": "2027-01-01T22:59:59.341Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3526,7 +3526,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:41.275Z"
+  "coletadoEm": "2027-01-01T23:00:02.276Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3551,7 +3551,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:44.262Z"
+  "coletadoEm": "2027-01-01T23:00:05.352Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3576,7 +3576,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:47.682Z"
+  "coletadoEm": "2027-01-01T23:00:09.131Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3602,7 +3602,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:51.628Z"
+  "coletadoEm": "2027-01-01T23:00:13.694Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3628,7 +3628,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:54.782Z"
+  "coletadoEm": "2027-01-01T23:00:16.756Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3653,7 +3653,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:02:58.541Z"
+  "coletadoEm": "2027-01-01T23:00:19.425Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3679,7 +3679,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:01.960Z"
+  "coletadoEm": "2027-01-01T23:00:23.092Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3704,7 +3704,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:07.809Z"
+  "coletadoEm": "2027-01-01T23:00:30.804Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3729,7 +3729,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:11.547Z"
+  "coletadoEm": "2027-01-01T23:00:35.406Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3755,7 +3755,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:14.489Z"
+  "coletadoEm": "2027-01-01T23:00:38.533Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3781,7 +3781,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:18.303Z"
+  "coletadoEm": "2027-01-01T23:00:41.592Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3807,7 +3807,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:21.439Z"
+  "coletadoEm": "2027-01-01T23:00:44.915Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3833,7 +3833,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:24.758Z"
+  "coletadoEm": "2027-01-01T23:00:48.330Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3859,7 +3859,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:28.748Z"
+  "coletadoEm": "2027-01-01T23:00:51.035Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3885,7 +3885,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:31.889Z"
+  "coletadoEm": "2027-01-01T23:00:54.042Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3911,7 +3911,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:35.111Z"
+  "coletadoEm": "2027-01-01T23:00:56.831Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3937,7 +3937,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:38.486Z"
+  "coletadoEm": "2027-01-01T23:00:59.832Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3963,7 +3963,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:41.875Z"
+  "coletadoEm": "2027-01-01T23:01:04.524Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -3989,7 +3989,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:45.072Z"
+  "coletadoEm": "2027-01-01T23:01:07.656Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4015,7 +4015,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:48.620Z"
+  "coletadoEm": "2027-01-01T23:01:10.018Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4041,7 +4041,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:51.331Z"
+  "coletadoEm": "2027-01-01T23:01:12.533Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4066,7 +4066,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:54.704Z"
+  "coletadoEm": "2027-01-01T23:01:15.181Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4092,7 +4092,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:03:57.636Z"
+  "coletadoEm": "2027-01-01T23:01:17.838Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4118,7 +4118,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:00.572Z"
+  "coletadoEm": "2027-01-01T23:01:21.370Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4144,7 +4144,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:03.679Z"
+  "coletadoEm": "2027-01-01T23:01:25.259Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4170,7 +4170,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:06.892Z"
+  "coletadoEm": "2027-01-01T23:01:27.911Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4196,7 +4196,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:10.553Z"
+  "coletadoEm": "2027-01-01T23:01:30.874Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4222,7 +4222,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:14.400Z"
+  "coletadoEm": "2027-01-01T23:01:33.497Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4248,7 +4248,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:17.477Z"
+  "coletadoEm": "2027-01-01T23:01:36.185Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4274,7 +4274,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:20.468Z"
+  "coletadoEm": "2027-01-01T23:01:39.478Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4300,7 +4300,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:23.323Z"
+  "coletadoEm": "2027-01-01T23:01:42.988Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4326,7 +4326,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:26.528Z"
+  "coletadoEm": "2027-01-01T23:01:45.904Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4352,7 +4352,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:30.548Z"
+  "coletadoEm": "2027-01-01T23:01:48.480Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4378,7 +4378,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:35.044Z"
+  "coletadoEm": "2027-01-01T23:01:51.093Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4404,7 +4404,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:38.289Z"
+  "coletadoEm": "2027-01-01T23:01:54.791Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4430,7 +4430,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:41.048Z"
+  "coletadoEm": "2027-01-01T23:01:57.499Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4456,7 +4456,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:44.067Z"
+  "coletadoEm": "2027-01-01T23:02:00.493Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4482,7 +4482,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:46.705Z"
+  "coletadoEm": "2027-01-01T23:02:03.769Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4508,7 +4508,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:49.864Z"
+  "coletadoEm": "2027-01-01T23:02:06.992Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4534,7 +4534,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:52.670Z"
+  "coletadoEm": "2027-01-01T23:02:09.868Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4560,7 +4560,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:04:56.092Z"
+  "coletadoEm": "2027-01-01T23:02:13.072Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4586,7 +4586,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:00.188Z"
+  "coletadoEm": "2027-01-01T23:02:15.650Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4612,7 +4612,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:03.799Z"
+  "coletadoEm": "2027-01-01T23:02:18.384Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4638,7 +4638,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:08.435Z"
+  "coletadoEm": "2027-01-01T23:02:22.140Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4664,7 +4664,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:11.697Z"
+  "coletadoEm": "2027-01-01T23:02:25.061Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4690,7 +4690,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:14.887Z"
+  "coletadoEm": "2027-01-01T23:02:28.285Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4716,7 +4716,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:18.499Z"
+  "coletadoEm": "2027-01-01T23:02:31.439Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4742,7 +4742,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:21.831Z"
+  "coletadoEm": "2027-01-01T23:02:34.504Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4768,7 +4768,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:24.692Z"
+  "coletadoEm": "2027-01-01T23:02:37.472Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4794,7 +4794,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:27.816Z"
+  "coletadoEm": "2027-01-01T23:02:40.828Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4820,7 +4820,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:31.075Z"
+  "coletadoEm": "2027-01-01T23:02:44.246Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4846,7 +4846,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:34.371Z"
+  "coletadoEm": "2027-01-01T23:02:47.658Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4872,7 +4872,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:37.500Z"
+  "coletadoEm": "2027-01-01T23:02:50.612Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4898,7 +4898,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:40.564Z"
+  "coletadoEm": "2027-01-01T23:02:53.549Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4924,7 +4924,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:43.791Z"
+  "coletadoEm": "2027-01-01T23:02:56.305Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4950,7 +4950,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:48.244Z"
+  "coletadoEm": "2027-01-01T23:02:59.289Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -4976,7 +4976,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:52.424Z"
+  "coletadoEm": "2027-01-01T23:03:02.788Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5002,7 +5002,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:56.234Z"
+  "coletadoEm": "2027-01-01T23:03:06.960Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5028,7 +5028,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:05:59.473Z"
+  "coletadoEm": "2027-01-01T23:03:09.986Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5054,7 +5054,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:02.386Z"
+  "coletadoEm": "2027-01-01T23:03:12.762Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5080,7 +5080,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:05.932Z"
+  "coletadoEm": "2027-01-01T23:03:15.699Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5106,7 +5106,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:09.321Z"
+  "coletadoEm": "2027-01-01T23:03:21.136Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5132,7 +5132,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:13.470Z"
+  "coletadoEm": "2027-01-01T23:03:24.313Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5158,7 +5158,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:17.187Z"
+  "coletadoEm": "2027-01-01T23:03:27.052Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5184,7 +5184,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:20.603Z"
+  "coletadoEm": "2027-01-01T23:03:30.828Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5210,7 +5210,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:24.680Z"
+  "coletadoEm": "2027-01-01T23:03:35.954Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5236,7 +5236,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:28.283Z"
+  "coletadoEm": "2027-01-01T23:03:41.214Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5262,7 +5262,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:31.077Z"
+  "coletadoEm": "2027-01-01T23:03:44.162Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5288,7 +5288,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:34.550Z"
+  "coletadoEm": "2027-01-01T23:03:46.941Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5314,7 +5314,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:38.263Z"
+  "coletadoEm": "2027-01-01T23:03:49.932Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5340,7 +5340,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:41.109Z"
+  "coletadoEm": "2027-01-01T23:03:52.853Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5366,7 +5366,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:44.253Z"
+  "coletadoEm": "2027-01-01T23:03:55.480Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5392,7 +5392,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:47.067Z"
+  "coletadoEm": "2027-01-01T23:04:00.533Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5418,7 +5418,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:51.707Z"
+  "coletadoEm": "2027-01-01T23:04:03.576Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5444,7 +5444,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:54.992Z"
+  "coletadoEm": "2027-01-01T23:04:06.743Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5470,7 +5470,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:06:58.263Z"
+  "coletadoEm": "2027-01-01T23:04:09.793Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5496,7 +5496,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:01.282Z"
+  "coletadoEm": "2027-01-01T23:04:12.778Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5522,7 +5522,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:04.739Z"
+  "coletadoEm": "2027-01-01T23:04:16.052Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5548,7 +5548,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:07.537Z"
+  "coletadoEm": "2027-01-01T23:04:18.828Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5574,7 +5574,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:11.532Z"
+  "coletadoEm": "2027-01-01T23:04:21.901Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5600,7 +5600,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:14.190Z"
+  "coletadoEm": "2027-01-01T23:04:24.835Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5626,7 +5626,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:17.290Z"
+  "coletadoEm": "2027-01-01T23:04:29.570Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5652,7 +5652,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:20.293Z"
+  "coletadoEm": "2027-01-01T23:04:32.180Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5678,7 +5678,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:23.763Z"
+  "coletadoEm": "2027-01-01T23:04:35.331Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5704,7 +5704,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:27.410Z"
+  "coletadoEm": "2027-01-01T23:04:38.367Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5730,7 +5730,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:30.409Z"
+  "coletadoEm": "2027-01-01T23:04:41.531Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5756,7 +5756,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:32.986Z"
+  "coletadoEm": "2027-01-01T23:04:44.859Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5782,7 +5782,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:36.305Z"
+  "coletadoEm": "2027-01-01T23:04:48.521Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5808,7 +5808,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:40.083Z"
+  "coletadoEm": "2027-01-01T23:04:51.365Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5834,7 +5834,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:43.518Z"
+  "coletadoEm": "2027-01-01T23:04:54.034Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5860,7 +5860,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:46.328Z"
+  "coletadoEm": "2027-01-01T23:04:56.999Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5886,7 +5886,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:49.777Z"
+  "coletadoEm": "2027-01-01T23:05:00.787Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5912,7 +5912,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:51.655Z"
+  "coletadoEm": "2027-01-01T23:05:03.654Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5938,7 +5938,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:55.129Z"
+  "coletadoEm": "2027-01-01T23:05:07.292Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5963,7 +5963,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:07:58.102Z"
+  "coletadoEm": "2027-01-01T23:05:10.244Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -5988,7 +5988,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:01.083Z"
+  "coletadoEm": "2027-01-01T23:05:13.208Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6014,7 +6014,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:04.691Z"
+  "coletadoEm": "2027-01-01T23:05:16.686Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6040,7 +6040,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:07.541Z"
+  "coletadoEm": "2027-01-01T23:05:19.734Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6065,7 +6065,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:10.721Z"
+  "coletadoEm": "2027-01-01T23:05:21.335Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6091,13 +6091,13 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:14.152Z"
+  "coletadoEm": "2027-01-01T23:05:24.650Z"
  },
  {
   "fonte": "sitemap-decathlon",
   "loja": "Decathlon",
   "titulo": "Tênis Asics Novablast 6 Senna Unissex",
-  "ean": "4573690272454",
+  "ean": "4573690272478",
   "marca": "ASICS",
   "modelo": null,
   "cat": null,
@@ -6110,14 +6110,14 @@
   "preco": 979.9,
   "de": 1099.9,
   "url": "https://www.decathlon.com.br/tenis-asics-novablast-6-senna-unissex-2146078201/p",
-  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183697020/17978720561830.jpg?v=639336358473570000",
+  "img": "https://decathlonstore.vtexassets.com/arquivos/ids/183697305/17978719863441.jpg?v=639336358732130000",
   "vendedor": {
    "oficial": true,
    "nome": null,
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:17.235Z"
+  "coletadoEm": "2027-01-01T23:05:27.927Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6143,7 +6143,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:22.272Z"
+  "coletadoEm": "2027-01-01T23:05:33.594Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6169,7 +6169,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:26.423Z"
+  "coletadoEm": "2027-01-01T23:05:37.438Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6195,7 +6195,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:29.602Z"
+  "coletadoEm": "2027-01-01T23:05:40.644Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6221,7 +6221,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:32.808Z"
+  "coletadoEm": "2027-01-01T23:05:42.954Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6247,7 +6247,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:35.371Z"
+  "coletadoEm": "2027-01-01T23:05:45.847Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6273,7 +6273,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:38.676Z"
+  "coletadoEm": "2027-01-01T23:05:49.064Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6299,7 +6299,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:41.701Z"
+  "coletadoEm": "2027-01-01T23:05:52.036Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6325,7 +6325,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:44.700Z"
+  "coletadoEm": "2027-01-01T23:05:54.933Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6351,7 +6351,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:48.242Z"
+  "coletadoEm": "2027-01-01T23:05:58.202Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6377,7 +6377,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:51.019Z"
+  "coletadoEm": "2027-01-01T23:06:01.795Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6403,7 +6403,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:54.273Z"
+  "coletadoEm": "2027-01-01T23:06:04.684Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6429,7 +6429,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:08:57.382Z"
+  "coletadoEm": "2027-01-01T23:06:08.073Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6455,7 +6455,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:01.280Z"
+  "coletadoEm": "2027-01-01T23:06:10.598Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6481,7 +6481,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:05.321Z"
+  "coletadoEm": "2027-01-01T23:06:13.938Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6507,7 +6507,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:08.212Z"
+  "coletadoEm": "2027-01-01T23:06:17.149Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6533,7 +6533,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:10.953Z"
+  "coletadoEm": "2027-01-01T23:06:20.062Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6559,7 +6559,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:14.016Z"
+  "coletadoEm": "2027-01-01T23:06:23.241Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6585,7 +6585,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:17.039Z"
+  "coletadoEm": "2027-01-01T23:06:26.978Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6611,7 +6611,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:19.758Z"
+  "coletadoEm": "2027-01-01T23:06:29.843Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6637,7 +6637,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:22.766Z"
+  "coletadoEm": "2027-01-01T23:06:33.726Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6663,7 +6663,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:25.427Z"
+  "coletadoEm": "2027-01-01T23:06:36.825Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6689,7 +6689,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:29.382Z"
+  "coletadoEm": "2027-01-01T23:06:40.062Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6715,7 +6715,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:32.890Z"
+  "coletadoEm": "2027-01-01T23:06:43.045Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6741,7 +6741,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:36.087Z"
+  "coletadoEm": "2027-01-01T23:06:47.248Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6767,7 +6767,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:39.779Z"
+  "coletadoEm": "2027-01-01T23:06:50.053Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6793,7 +6793,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:44.064Z"
+  "coletadoEm": "2027-01-01T23:06:53.494Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6819,7 +6819,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:49.470Z"
+  "coletadoEm": "2027-01-01T23:06:56.978Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6845,7 +6845,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:53.422Z"
+  "coletadoEm": "2027-01-01T23:06:59.922Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6871,7 +6871,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:09:56.484Z"
+  "coletadoEm": "2027-01-01T23:07:03.100Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6897,7 +6897,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:00.222Z"
+  "coletadoEm": "2027-01-01T23:07:06.166Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6923,7 +6923,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:03.893Z"
+  "coletadoEm": "2027-01-01T23:07:09.443Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6948,7 +6948,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:06.786Z"
+  "coletadoEm": "2027-01-01T23:07:12.387Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -6974,7 +6974,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:11.426Z"
+  "coletadoEm": "2027-01-01T23:07:15.443Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7000,7 +7000,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:14.789Z"
+  "coletadoEm": "2027-01-01T23:07:18.883Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7026,7 +7026,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:18.241Z"
+  "coletadoEm": "2027-01-01T23:07:22.551Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7052,7 +7052,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:23.182Z"
+  "coletadoEm": "2027-01-01T23:07:25.889Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7078,7 +7078,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:26.544Z"
+  "coletadoEm": "2027-01-01T23:07:28.825Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7104,7 +7104,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:29.703Z"
+  "coletadoEm": "2027-01-01T23:07:31.599Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7130,7 +7130,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:33.495Z"
+  "coletadoEm": "2027-01-01T23:07:34.712Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7156,7 +7156,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:36.624Z"
+  "coletadoEm": "2027-01-01T23:07:37.981Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7182,7 +7182,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:39.961Z"
+  "coletadoEm": "2027-01-01T23:07:41.187Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7208,7 +7208,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:43.643Z"
+  "coletadoEm": "2027-01-01T23:07:44.277Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7234,7 +7234,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:46.621Z"
+  "coletadoEm": "2027-01-01T23:07:47.577Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7260,7 +7260,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:49.648Z"
+  "coletadoEm": "2027-01-01T23:07:50.424Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7286,7 +7286,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:52.477Z"
+  "coletadoEm": "2027-01-01T23:07:53.385Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7312,7 +7312,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:55.745Z"
+  "coletadoEm": "2027-01-01T23:07:57.668Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7338,7 +7338,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:10:59.052Z"
+  "coletadoEm": "2027-01-01T23:08:01.541Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7364,7 +7364,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:11:02.358Z"
+  "coletadoEm": "2027-01-01T23:08:04.536Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7390,7 +7390,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:11:05.490Z"
+  "coletadoEm": "2027-01-01T23:08:07.493Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7416,7 +7416,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:11:08.071Z"
+  "coletadoEm": "2027-01-01T23:08:10.880Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7442,7 +7442,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:11:11.526Z"
+  "coletadoEm": "2027-01-01T23:08:13.900Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7468,7 +7468,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:11:14.970Z"
+  "coletadoEm": "2027-01-01T23:08:18.025Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7494,7 +7494,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:11:18.142Z"
+  "coletadoEm": "2027-01-01T23:08:21.795Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7520,7 +7520,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:11:21.643Z"
+  "coletadoEm": "2027-01-01T23:08:24.719Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7546,7 +7546,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:11:24.928Z"
+  "coletadoEm": "2027-01-01T23:08:27.806Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7572,7 +7572,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:11:28.874Z"
+  "coletadoEm": "2027-01-01T23:08:30.896Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7598,7 +7598,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:11:32.254Z"
+  "coletadoEm": "2027-01-01T23:08:34.845Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7624,7 +7624,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:11:35.079Z"
+  "coletadoEm": "2027-01-01T23:08:38.301Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7650,7 +7650,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:11:38.280Z"
+  "coletadoEm": "2027-01-01T23:08:41.390Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7676,7 +7676,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:11:41.058Z"
+  "coletadoEm": "2027-01-01T23:08:45.397Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7702,7 +7702,7 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:11:43.962Z"
+  "coletadoEm": "2027-01-01T23:08:49.688Z"
  },
  {
   "fonte": "sitemap-decathlon",
@@ -7728,6 +7728,6 @@
    "reputacao": null
   },
   "disponivel": true,
-  "coletadoEm": "2027-01-01T14:11:47.614Z"
+  "coletadoEm": "2027-01-01T23:08:52.881Z"
  }
 ]
